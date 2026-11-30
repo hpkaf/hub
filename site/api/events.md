@@ -1,7 +1,7 @@
 # AI 赛事雷达 · 赛事清单
 
-> 更新：2026-11-29 08:09（构建时间，Asia/Shanghai）
-> 共 63 条（在架 + 近 90 天）；报名/奖金以主办方官方页为准。
+> 更新：2026-11-30 08:07（构建时间，Asia/Shanghai）
+> 共 58 条（在架 + 近 90 天）；报名/奖金以主办方官方页为准。
 > JSON: https://race.howfun.cn/api/events.json · 许可: CC BY 4.0
 
 ## 2026 Qoder 高校创造力大赛
@@ -77,7 +77,7 @@
 ## 2023年第二届粤港澳大湾区（黄埔）国际算法算例大赛
 - 状态: 待确认 | AI: other
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-11-29
+- 截止: 待确认 | 比赛: ? → 2026-11-30
 - 奖金: ￥10,000,000
 - 报名: https://www.heywhale.com/u/heywhale_comp
 
@@ -189,14 +189,14 @@
 ## 中国气象服务协会首届青年AI气象应用创意作品征集与交流主题活动
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-11-29
+- 截止: 待确认 | 比赛: ? → 2026-11-30
 - 奖金: ￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化
 - 报名: http://activity.chinamsa.org/youthCreate/home
 
 ## 人工智能气象预报大模型示范计划（AIM-FDP）
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-11-29
+- 截止: 待确认 | 比赛: ? → 2026-11-30
 - 奖金: 国家气象部门合作机会
 - 报名: http://aimfdp.nmc.cn/
 
@@ -386,13 +386,6 @@
 - 奖金: 7250 USD
 - 报名: https://dorahacks.io/hackathon/delphi-agent-competition2
 
-## AI新睿人才“星探计划”
-- 状态: 已截止 | AI: core
-- 形式: 线上
-- 截止: 2026-04-07 | 比赛: 2026-04-07 → 2026-08-31
-- 奖金: 90,000元
-- 报名: https://www.datafountain.cn/competitions/1169
-
 ## MICCAI2026 Challenge: GAVE2
 - 状态: 已截止 | AI: core
 - 形式: 线上
@@ -400,37 +393,9 @@
 - 奖金: 1000 USD
 - 报名: https://aistudio.baidu.com/competition/detail/1463/0/introduction
 
-## “猎鹰·微波智探”—雷达多目标智能探测与识别挑战
-- 状态: 已截止 | AI: platform
-- 形式: 线上
-- 截止: 2026-03-16 | 比赛: 2026-03-16 → 2026-08-31
-- 奖金: 145,000元
-- 报名: https://www.datafountain.cn/competitions/1166
-
-## 具有多模态能力的客服智能体设计
-- 状态: 已截止 | AI: core
-- 形式: 线上
-- 截止: 2026-03-16 | 比赛: 2026-03-16 → 2026-08-31
-- 奖金: 145,000元
-- 报名: https://www.datafountain.cn/competitions/1165
-
 ## 华硕 A+ 青年 Creator Lab
 - 状态: 已截止 | AI: track
 - 形式: 线下
 - 截止: 2026-11-21 | 比赛: 2026-11-21 → 2026-11-22
 - 报名: https://events.waytoagi.com/events/%E5%8D%8E%E7%A1%95-a-%E9%9D%92%E5%B9%B4-creator-lab-e_c2f243437e
-
-## 挑战赛B榜-2026中国软件杯大学生软件设计大赛——文心小汪赛道
-- 状态: 已截止 | AI: platform
-- 形式: 线上
-- 截止: 2026-03-26 | 比赛: 2026-03-26 → 2026-08-31
-- 奖金: 榜单国赛
-- 报名: https://aistudio.baidu.com/competition/detail/1468/0/introduction
-
-## 百度商业AI技术创新大赛-生成式推荐广告排序推理性能优化
-- 状态: 已截止 | AI: core
-- 形式: 线上
-- 截止: 2026-05-06 | 比赛: 2026-05-06 → 2026-08-31
-- 奖金: ￥19W (含NV-DGX-Spark)
-- 报名: https://aistudio.baidu.com/competition/detail/1461/0/introduction
 

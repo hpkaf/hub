@@ -565,22 +565,23 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,Bittensor子网,激励机制设计; 地址=报名后可查看详细地址; 状态=4"
   },
   {
-    "title": "探索AI黑客松 × 非视觉拼搭无障碍体验工坊",
-    "organizer": "派誉文化科技",
+    "title": "光年AI黑客松：如何做一个卖货的智能体",
+    "organizer": "光年AI",
     "mode": "offline",
-    "city": "静安",
-    "start_date": "2025-05-10",
-    "end_date": "2025-05-10",
+    "city": "杭州",
+    "start_date": "2026-01-10",
+    "end_date": "2026-01-10",
     "deadline": null,
     "prize": null,
     "tracks": [
-      "人工智能",
-      "无障碍科技",
-      "社会创新"
+      "AI智能体",
+      "电商卖货",
+      "黑客松",
+      "AI增长"
     ],
-    "url": "https://www.huodongxing.com/event/6802129395500",
+    "url": "https://www.huodongxing.com/event/5840452724500",
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=人工智能,无障碍科技,社会创新; 地址=报名后可查看详细地址; 状态=4"
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI智能体,电商卖货,黑客松,AI增长; 地址=具体地址待定(报名成功后客服将加您统一通知); 状态=4"
   }
 ]

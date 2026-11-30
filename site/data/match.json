@@ -1032,24 +1032,6 @@
     "summary": ""
   },
   {
-    "id": "59a629172564",
-    "title": "AI新睿人才“星探计划”",
-    "organizer": "烟台睿创微纳技术股份有限公司",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "图像分割"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm"
-    ],
-    "summary": ""
-  },
-  {
     "id": "ea6b6bc9088d",
     "title": "MICCAI2026 Challenge: GAVE2",
     "organizer": null,
@@ -1065,43 +1047,6 @@
       "other"
     ],
     "summary": "MICCAI2026 Challenge: Generalized Analysis of Vessels in Eye Edition 2 (GAVE2)｜CV"
-  },
-  {
-    "id": "c4cc7b8c077f",
-    "title": "“猎鹰·微波智探”—雷达多目标智能探测与识别挑战",
-    "organizer": "中国电子学会&睿创微纳",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "人工智能"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "19f3973c4ad3",
-    "title": "具有多模态能力的客服智能体设计",
-    "organizer": "中国电子学会&睿创微纳",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "多模态"
-    ],
-    "directions": [
-      "agent",
-      "multimodal",
-      "algorithm"
-    ],
-    "summary": ""
   },
   {
     "id": "ee8e836e4cee",
@@ -1121,44 +1066,5 @@
       "vertical"
     ],
     "summary": "华硕 A+ 青年 Creator Lab 正式开启报名！这是一场专为年轻人打造的 48 小时 AI 创作实验，旨在通过 AI 技术让创造变得触手可及，将灵感转化为现实。 无论你是技术玩家，还是来自设计、商科、传媒、法律、医学等不同专业的学生，都可以参与其中。你可以带着成熟的 De"
-  },
-  {
-    "id": "936661a1f359",
-    "title": "挑战赛B榜-2026中国软件杯大学生软件设计大赛——文心小汪赛道",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "CV与多模态大模型"
-    ],
-    "directions": [
-      "llm",
-      "embodied",
-      "multimodal"
-    ],
-    "summary": "中国软件杯——基于文心大模型和飞桨的智能四足机器狗消防侦察和救援系统开发赛，将引导参赛团队基于飞桨与四足仿生机器人，结合多模态大模型，打造融技术、产业和竞技于一体的高水平赛事。｜CV与多模态大模型"
-  },
-  {
-    "id": "60c4ebefaca4",
-    "title": "百度商业AI技术创新大赛-生成式推荐广告排序推理性能优化",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "生成式推荐",
-      "推理"
-    ],
-    "directions": [
-      "aigc",
-      "algorithm",
-      "compute"
-    ],
-    "summary": "百度商业AI技术创新大赛（简称CTI），首届创办于2023年，是一项面向全社会开放，高等院校、科研单位、互联网企业等人员均可参与的全国性技术创新大赛，旨在探索商业前沿技术，挖掘和培育优秀的人才。2026年大赛升级为极客夏令营形式，通过报名邀请制，最终招募100支热衷AI技术、有热情有创新的人才入营，共同与百度及英伟达技术大咖交流学习。在夏令营中，各团队将聚焦“生成式推荐广告排序推理性能优化”。｜生成式推荐、推理"
   }
 ]
