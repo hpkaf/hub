@@ -258,5 +258,15 @@
     "status": "pending",
     "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
     "first_seen": "2026-11-27T08:02:13"
+  },
+  {
+    "title": "「相遇」主题周日黑客松 ｜Ship it Sunday #016",
+    "city": "上海",
+    "url": "https://lianpu.com/event/ship-it-sunday-016-meeting-theme",
+    "source": "lianpu",
+    "source_url": "https://lianpu.com/topics/shanghai-ai",
+    "status": "pending",
+    "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
+    "first_seen": "2026-12-01T08:04:36"
   }
 ]

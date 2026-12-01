@@ -451,25 +451,6 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=AI戏剧共创,AIGC,黑客松; 地址=光明区马术中心·骑士之家; 状态=1"
   },
   {
-    "title": "河南青少年AI黑客松实战营",
-    "organizer": "AI黄埔学院",
-    "mode": "offline",
-    "city": "郑州",
-    "start_date": "2026-08-22",
-    "end_date": "2026-08-23",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI黑客松",
-      "青少年编程",
-      "AI实战营"
-    ],
-    "url": "https://www.huodongxing.com/event/9873641087600",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,青少年编程,AI实战营; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
     "title": "奥林匹斯青少年AI黑客松训练营",
     "organizer": "小威鸽",
     "mode": "offline",
@@ -487,6 +468,25 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI,黑客松,AIGC创作; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "河南青少年AI黑客松实战营",
+    "organizer": "AI黄埔学院",
+    "mode": "offline",
+    "city": "郑州",
+    "start_date": "2026-08-22",
+    "end_date": "2026-08-23",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "AI黑客松",
+      "青少年编程",
+      "AI实战营"
+    ],
+    "url": "https://www.huodongxing.com/event/9873641087600",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,青少年编程,AI实战营; 地址=报名后可查看详细地址; 状态=4"
   },
   {
     "title": "24小时极限开发“AI黑客松助力OPC创业”",
@@ -546,25 +546,6 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI教育,AI黑客松,编程实战; 地址=报名后可查看详细地址; 状态=4"
   },
   {
-    "title": "2.5W奖金池｜10小时小白友好 AI 黑客松@上海",
-    "organizer": "HackQuest",
-    "mode": "offline",
-    "city": "浦东",
-    "start_date": "2026-05-23",
-    "end_date": "2026-05-23",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI黑客松",
-      "Bittensor子网",
-      "激励机制设计"
-    ],
-    "url": "https://www.huodongxing.com/event/5860088194200",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,Bittensor子网,激励机制设计; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
     "title": "光年AI黑客松：如何做一个卖货的智能体",
     "organizer": "光年AI",
     "mode": "offline",
@@ -583,5 +564,24 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=AI智能体,电商卖货,黑客松,AI增长; 地址=具体地址待定(报名成功后客服将加您统一通知); 状态=4"
+  },
+  {
+    "title": "光年AI黑客松：如何做一个卖货的智能体（跨境版）",
+    "organizer": "光年AI",
+    "mode": "offline",
+    "city": "深圳",
+    "start_date": "2026-01-17",
+    "end_date": "2026-01-17",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "AI智能体",
+      "跨境电商",
+      "增长黑客"
+    ],
+    "url": "https://www.huodongxing.com/event/2840597803511",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI智能体,跨境电商,增长黑客; 地址=具体地址待定(报名成功后将统一通知); 状态=4"
   }
 ]

@@ -5,28 +5,7 @@
     <link>https://race.howfun.cn/</link>
     <description>每一场都经过人工核验：官方链接、报名截止、线上 / 线下，点开就能报名。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:07:44 +0000</lastBuildDate>
-    <item>
-      <title>2026 Qoder 高校创造力大赛</title>
-      <link>https://race.howfun.cn/race/c6d27accef22.html</link>
-      <guid isPermaLink="false">c6d27accef22</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>即将截止 · 截止 2026-11-30 · https://tianchi.aliyun.com/competition/entrance/532536</description>
-    </item>
-    <item>
-      <title>48H和真实世界碰一碰｜首届地瓜机器人黑客松</title>
-      <link>https://race.howfun.cn/race/1fe2ff118454.html</link>
-      <guid isPermaLink="false">1fe2ff118454</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>即将截止 · 地瓜机器人 · 截止 2026-11-30 · https://modelscope.cn/events/416/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B</description>
-    </item>
-    <item>
-      <title>余震预测技术国际大赛</title>
-      <link>https://race.howfun.cn/race/f0227a006b6d.html</link>
-      <guid isPermaLink="false">f0227a006b6d</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>即将截止 · 截止 2026-11-30 · https://tianchi.aliyun.com/competition/entrance/532460</description>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 00:05:44 +0000</lastBuildDate>
     <item>
       <title>AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期</title>
       <link>https://race.howfun.cn/race/72fe5f5ee153.html</link>
@@ -77,6 +56,20 @@
       <description>报名中 · Rokid 乐奇（灵伴科技） · 截止 2027-01-28 · https://spatialjoy.rokid.com/2026</description>
     </item>
     <item>
+      <title>第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）</title>
+      <link>https://race.howfun.cn/race/dff3692c8b13.html</link>
+      <guid isPermaLink="false">dff3692c8b13</guid>
+      <pubDate>Tue, 01 Dec 2026 08:05:44 +0800</pubDate>
+      <description>报名中 · 华建集团 · 截止 2027-02-15 · https://tianchi.aliyun.com/competition/entrance/532538</description>
+    </item>
+    <item>
+      <title>第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）</title>
+      <link>https://race.howfun.cn/race/1811bbe1bd7d.html</link>
+      <guid isPermaLink="false">1811bbe1bd7d</guid>
+      <pubDate>Tue, 01 Dec 2026 08:05:44 +0800</pubDate>
+      <description>报名中 · 华建集团 · 截止 2027-02-15 · https://tianchi.aliyun.com/competition/entrance/532537</description>
+    </item>
+    <item>
       <title>2023年第二届粤港澳大湾区（黄埔）国际算法算例大赛</title>
       <link>https://race.howfun.cn/race/95ebc2bd22c1.html</link>
       <guid isPermaLink="false">95ebc2bd22c1</guid>
@@ -103,13 +96,6 @@
       <guid isPermaLink="false">f1a5e296d879</guid>
       <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
       <description>待确认 · 科大讯飞、中国信息协会 · 截止待确认 · https://challenge.xfyun.cn/competition</description>
-    </item>
-    <item>
-      <title>2026-具身极限挑战赛</title>
-      <link>https://race.howfun.cn/race/4519d308a943.html</link>
-      <guid isPermaLink="false">4519d308a943</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>报名中 · 截止待确认 · https://tianchi.aliyun.com/competition/entrance/41</description>
     </item>
     <item>
       <title>2026CCKS系列赛</title>
@@ -172,7 +158,7 @@
       <link>https://race.howfun.cn/race/bcd4b4ade563.html</link>
       <guid isPermaLink="false">bcd4b4ade563</guid>
       <pubDate>Wed, 18 Nov 2026 08:05:53 +0800</pubDate>
-      <description>即将开始 · ModelHub AI创客松 · 截止待确认 · https://www.huodongxing.com/event/5887680202100</description>
+      <description>报名中 · ModelHub AI创客松 · 截止待确认 · https://www.huodongxing.com/event/5887680202100</description>
     </item>
     <item>
       <title>Terminal 3 Build+Scale Agent Micro Grant</title>
@@ -208,6 +194,13 @@
       <guid isPermaLink="false">5602055a7732</guid>
       <pubDate>Fri, 06 Nov 2026 17:53:05 +0800</pubDate>
       <description>待确认 · 截止待确认 · http://aimfdp.nmc.cn/</description>
+    </item>
+    <item>
+      <title>余震预测技术国际大赛</title>
+      <link>https://race.howfun.cn/race/f0227a006b6d.html</link>
+      <guid isPermaLink="false">f0227a006b6d</guid>
+      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
+      <description>报名中 · 截止待确认 · https://tianchi.aliyun.com/competition/entrance/532460</description>
     </item>
     <item>
       <title>复杂工业场景异常检测算法挑战赛</title>
@@ -322,13 +315,6 @@
       <description>SMP 2026 大模型图网络决策挑战赛 一、赛事简介 第十四届全国社会媒体处理大会（SMP 2026）将于 2026 年 11 月 12 日至 15 日在北京召开。本届大会的主题是“大模型驱动人机共生” · 已截止 · 中国中文信息学会社会媒体处理专委会（中国传媒大学、北京邮电大学承办） · 截止 2026-09-30 · http://smp2026.cips-smp.org/ji-shu-ping-ce</description>
     </item>
     <item>
-      <title>2026-跨本体具身认知极限联合挑战赛</title>
-      <link>https://race.howfun.cn/race/e020b4265bb8.html</link>
-      <guid isPermaLink="false">e020b4265bb8</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>已截止 · 截止 2026-10-21 · https://tianchi.aliyun.com/competition/entrance/532508</description>
-    </item>
-    <item>
       <title>回到未来的 3D 创作｜Ship it Sunday #015</title>
       <link>https://race.howfun.cn/race/3d0e7fb3cd2f.html</link>
       <guid isPermaLink="false">3d0e7fb3cd2f</guid>
@@ -397,6 +383,20 @@
       <guid isPermaLink="false">17ce50173bb1</guid>
       <pubDate>Sat, 14 Nov 2026 08:05:56 +0800</pubDate>
       <description>已截止 · Gensyn · 截止 2026-11-25 · https://dorahacks.io/hackathon/delphi-agent-competition2</description>
+    </item>
+    <item>
+      <title>2026 Qoder 高校创造力大赛</title>
+      <link>https://race.howfun.cn/race/c6d27accef22.html</link>
+      <guid isPermaLink="false">c6d27accef22</guid>
+      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
+      <description>已截止 · 截止 2026-11-30 · https://tianchi.aliyun.com/competition/entrance/532536</description>
+    </item>
+    <item>
+      <title>48H和真实世界碰一碰｜首届地瓜机器人黑客松</title>
+      <link>https://race.howfun.cn/race/1fe2ff118454.html</link>
+      <guid isPermaLink="false">1fe2ff118454</guid>
+      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
+      <description>已截止 · 地瓜机器人 · 截止 2026-11-30 · https://modelscope.cn/events/416/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B</description>
     </item>
     <item>
       <title>MICCAI2026 Challenge: GAVE2</title>

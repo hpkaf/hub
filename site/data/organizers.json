@@ -11,6 +11,17 @@
     ]
   },
   {
+    "name": "华建集团",
+    "slug": "org-cb764dfc",
+    "cities": [],
+    "website": "",
+    "intro": "已收录 2 场 AI 赛事（在架 2 / 往届 0），形式：线上；最近一场：第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM），报名截止 2027-02-15。",
+    "events": [
+      "dff3692c8b13",
+      "1811bbe1bd7d"
+    ]
+  },
+  {
     "name": "支付宝",
     "slug": "alipay",
     "cities": [],
@@ -63,16 +74,6 @@
     "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线下；最近一场：GO WEST. SCALE UP. 「2027 AI 出海创新交流」。",
     "events": [
       "bcd4b4ade563"
-    ]
-  },
-  {
-    "name": "QDay",
-    "slug": "qday",
-    "cities": [],
-    "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：Aevum Builder Challenge #1，报名截止 2026-11-16。",
-    "events": [
-      "878465bc4362"
     ]
   },
   {
@@ -294,6 +295,16 @@
     "intro": "AI Hacker House 与 Hi3D 联合组织的 AI 黑客松与社区活动。",
     "events": [
       "3d0e7fb3cd2f"
+    ]
+  },
+  {
+    "name": "QDay",
+    "slug": "qday",
+    "cities": [],
+    "website": "",
+    "intro": "已收录 1 场 AI 赛事（在架 0 / 往届 1），形式：线上；最近一场：Aevum Builder Challenge #1，报名截止 2026-11-16。",
+    "events": [
+      "878465bc4362"
     ]
   },
   {

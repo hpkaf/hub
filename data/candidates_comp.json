@@ -168,7 +168,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/550/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 184 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 185 人"
   },
   {
     "title": "野生动物目标检测挑战赛",
@@ -186,7 +186,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 382 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 387 人"
   },
   {
     "title": "多模态感知融合增强的具身自主抓取任务挑战",
@@ -290,24 +290,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532512",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 641 支队伍"
-  },
-  {
-    "title": "2026-跨本体具身认知极限联合挑战赛",
-    "organizer": null,
-    "mode": null,
-    "city": null,
-    "start_date": "2026-07-30",
-    "end_date": "2026-11-30",
-    "deadline": "2026-10-21",
-    "prize": "100,000元",
-    "tracks": [
-      "机器人"
-    ],
-    "url": "https://tianchi.aliyun.com/competition/entrance/532508",
-    "source": "tianchi",
-    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 251 支队伍"
+    "notes": "天池 · AI大模型赛 · 644 支队伍"
   },
   {
     "title": "2026 Qoder 高校创造力大赛",
@@ -325,24 +308,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532536",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 17252 支队伍"
-  },
-  {
-    "title": "2026-具身极限挑战赛",
-    "organizer": null,
-    "mode": null,
-    "city": null,
-    "start_date": "2026-08-06",
-    "end_date": "2026-11-30",
-    "deadline": null,
-    "prize": "300,000元",
-    "tracks": [
-      "机器人"
-    ],
-    "url": "https://tianchi.aliyun.com/competition/entrance/41",
-    "source": "tianchi",
-    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 709 支队伍"
+    "notes": "天池 · AI大模型赛 · 17456 支队伍"
   },
   {
     "title": "余震预测技术国际大赛",
@@ -351,7 +317,7 @@
     "city": null,
     "start_date": "2026-01-28",
     "end_date": "2026-12-20",
-    "deadline": "2026-11-30",
+    "deadline": null,
     "prize": "30,000元",
     "tracks": [
       "地质科学",
@@ -361,25 +327,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532460",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 数据算法赛 · 931 支队伍"
-  },
-  {
-    "title": "【天池经典打榜赛】赛道六-评论观点挖掘赛",
-    "organizer": null,
-    "mode": null,
-    "city": null,
-    "start_date": "2025-08-26",
-    "end_date": "2026-11-30",
-    "deadline": "2026-11-30",
-    "prize": null,
-    "tracks": [
-      "电商",
-      "阿里云竞赛"
-    ],
-    "url": "https://tianchi.aliyun.com/competition/entrance/532421",
-    "source": "tianchi",
-    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 日常学习赛 · 1187 支队伍"
+    "notes": "天池 · 数据算法赛 · 940 支队伍"
   },
   {
     "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
@@ -397,7 +345,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532510",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3002 支队伍"
+    "notes": "天池 · AI大模型赛 · 3048 支队伍"
   },
   {
     "title": "2026CCKS系列赛",
@@ -452,7 +400,41 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532515",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 工程开发赛 · 363 支队伍"
+    "notes": "天池 · 工程开发赛 · 376 支队伍"
+  },
+  {
+    "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
+    "organizer": "华建集团",
+    "mode": null,
+    "city": null,
+    "start_date": "2026-11-30",
+    "end_date": "2027-03-02",
+    "deadline": "2027-02-15",
+    "prize": "50,000元",
+    "tracks": [
+      "AI大模型赛"
+    ],
+    "url": "https://tianchi.aliyun.com/competition/entrance/532537",
+    "source": "tianchi",
+    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
+    "notes": "天池 · AI大模型赛 · 1 支队伍"
+  },
+  {
+    "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
+    "organizer": "华建集团",
+    "mode": null,
+    "city": null,
+    "start_date": "2026-11-30",
+    "end_date": "2027-03-02",
+    "deadline": "2027-02-15",
+    "prize": "50,000元",
+    "tracks": [
+      "AI大模型赛"
+    ],
+    "url": "https://tianchi.aliyun.com/competition/entrance/532538",
+    "source": "tianchi",
+    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
+    "notes": "天池 · AI大模型赛 · ? 支队伍"
   },
   {
     "title": "资金流入流出预测-挑战Baseline",
@@ -469,7 +451,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/231573",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 日常学习赛 · 16330 支队伍"
+    "notes": "天池 · 日常学习赛 · 16358 支队伍"
   },
   {
     "title": "【打榜赛】CCL25-Eval 任务2：第三届汉语框架语义解析评测",
@@ -486,7 +468,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532338",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 715 支队伍"
+    "notes": "天池 · AI大模型赛 · 718 支队伍"
   },
   {
     "title": "CCL25-Eval 打榜赛系列赛",
@@ -503,7 +485,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/19",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3109 支队伍"
+    "notes": "天池 · AI大模型赛 · 3112 支队伍"
   },
   {
     "title": "Q力星期四",
@@ -862,7 +844,7 @@
     "url": "https://challenge.xfyun.cn/topic/info?type=Train-pet",
     "source": "xfyun",
     "source_url": "https://challenge.xfyun.cn/competition",
-    "notes": "讯飞AI开发者大赛 · 练习赛 · 参赛团队 85"
+    "notes": "讯飞AI开发者大赛 · 练习赛 · 参赛团队 86"
   },
   {
     "title": "基于论文摘要的文本分类与关键词抽取练手赛",

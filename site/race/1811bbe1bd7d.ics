@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AI Race Radar//CN//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI 赛事雷达
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1811bbe1bd7d@ai-race-radar
+DTSTAMP:20261201T000544Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20270303
+SUMMARY:第二届国际工程智能大赛-工程智能图模CAD+赛道：
+ 工程图纸矢量重建（PNG2SVG）
+DESCRIPTION:主办方：华建集团；报名截止：2027-02-15；奖金
+ ：50\,000元；报名：https://tianchi.aliyun.com/competition/entrance
+ /532537；收录：AI 赛事雷达（2026-12-01T08:05:44 核验）
+URL:https://tianchi.aliyun.com/competition/entrance/532537
+LOCATION:线上
+END:VEVENT
+BEGIN:VEVENT
+UID:1811bbe1bd7d-deadline@ai-race-radar
+DTSTAMP:20261201T000544Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:⏰ 报名截止：第二届国际工程智能大赛-工程智能
+ 图模CAD+赛道：工程图纸矢量重建（PNG2SVG）
+DESCRIPTION:报名：https://tianchi.aliyun.com/competition/entrance/5325
+ 37
+URL:https://tianchi.aliyun.com/competition/entrance/532537
+END:VEVENT
+END:VCALENDAR

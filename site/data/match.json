@@ -1,62 +1,5 @@
 [
   {
-    "id": "c6d27accef22",
-    "title": "2026 Qoder 高校创造力大赛",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "closing",
-    "deadline": "2026-11-30",
-    "ai_level": "platform",
-    "tracks": [
-      "信息技术",
-      "教育"
-    ],
-    "directions": [
-      "llm",
-      "vertical"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "1fe2ff118454",
-    "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
-    "organizer": "地瓜机器人",
-    "mode": "online",
-    "city": null,
-    "status": "closing",
-    "deadline": "2026-11-30",
-    "ai_level": "core",
-    "tracks": [
-      "黑客松",
-      "具身智能",
-      "机器人"
-    ],
-    "directions": [
-      "embodied"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "f0227a006b6d",
-    "title": "余震预测技术国际大赛",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "closing",
-    "deadline": "2026-11-30",
-    "ai_level": "platform",
-    "tracks": [
-      "地质科学",
-      "地震学",
-      "地球物理学"
-    ],
-    "directions": [
-      "algorithm"
-    ],
-    "summary": ""
-  },
-  {
     "id": "72fe5f5ee153",
     "title": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
     "organizer": "魔搭社区（ModelScope）",
@@ -188,6 +131,40 @@
     "summary": ""
   },
   {
+    "id": "dff3692c8b13",
+    "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
+    "organizer": "华建集团",
+    "mode": "online",
+    "city": null,
+    "status": "open",
+    "deadline": "2027-02-15",
+    "ai_level": "platform",
+    "tracks": [
+      "AI大模型赛"
+    ],
+    "directions": [
+      "llm"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "1811bbe1bd7d",
+    "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
+    "organizer": "华建集团",
+    "mode": "online",
+    "city": null,
+    "status": "open",
+    "deadline": "2027-02-15",
+    "ai_level": "platform",
+    "tracks": [
+      "AI大模型赛"
+    ],
+    "directions": [
+      "llm"
+    ],
+    "summary": ""
+  },
+  {
     "id": "95ebc2bd22c1",
     "title": "2023年第二届粤港澳大湾区（黄埔）国际算法算例大赛",
     "organizer": null,
@@ -250,24 +227,6 @@
     ],
     "directions": [
       "algorithm"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "4519d308a943",
-    "title": "2026-具身极限挑战赛",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "机器人"
-    ],
-    "directions": [
-      "llm",
-      "embodied"
     ],
     "summary": ""
   },
@@ -424,7 +383,7 @@
     "organizer": "ModelHub AI创客松",
     "mode": "offline",
     "city": "深圳",
-    "status": "upcoming",
+    "status": "open",
     "deadline": null,
     "ai_level": "core",
     "tracks": [
@@ -512,6 +471,25 @@
     "directions": [
       "llm",
       "vertical"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "f0227a006b6d",
+    "title": "余震预测技术国际大赛",
+    "organizer": null,
+    "mode": "online",
+    "city": null,
+    "status": "open",
+    "deadline": null,
+    "ai_level": "platform",
+    "tracks": [
+      "地质科学",
+      "地震学",
+      "地球物理学"
+    ],
+    "directions": [
+      "algorithm"
     ],
     "summary": ""
   },
@@ -824,24 +802,6 @@
     "summary": "SMP 2026 大模型图网络决策挑战赛 一、赛事简介 第十四届全国社会媒体处理大会（SMP 2026）将于 2026 年 11 月 12 日至 15 日在北京召开。本届大会的主题是“大模型驱动人机共生”"
   },
   {
-    "id": "e020b4265bb8",
-    "title": "2026-跨本体具身认知极限联合挑战赛",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-10-21",
-    "ai_level": "core",
-    "tracks": [
-      "机器人"
-    ],
-    "directions": [
-      "llm",
-      "embodied"
-    ],
-    "summary": ""
-  },
-  {
     "id": "3d0e7fb3cd2f",
     "title": "回到未来的 3D 创作｜Ship it Sunday #015",
     "organizer": "AI Hacker House × Hi3D",
@@ -1028,6 +988,44 @@
     ],
     "directions": [
       "agent"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "c6d27accef22",
+    "title": "2026 Qoder 高校创造力大赛",
+    "organizer": null,
+    "mode": "online",
+    "city": null,
+    "status": "closed",
+    "deadline": "2026-11-30",
+    "ai_level": "platform",
+    "tracks": [
+      "信息技术",
+      "教育"
+    ],
+    "directions": [
+      "llm",
+      "vertical"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "1fe2ff118454",
+    "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
+    "organizer": "地瓜机器人",
+    "mode": "online",
+    "city": null,
+    "status": "closed",
+    "deadline": "2026-11-30",
+    "ai_level": "core",
+    "tracks": [
+      "黑客松",
+      "具身智能",
+      "机器人"
+    ],
+    "directions": [
+      "embodied"
     ],
     "summary": ""
   },
