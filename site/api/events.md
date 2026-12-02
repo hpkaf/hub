@@ -1,22 +1,8 @@
 # AI 赛事雷达 · 赛事清单
 
-> 更新：2026-12-01 08:05（构建时间，Asia/Shanghai）
+> 更新：2026-12-02 08:05（构建时间，Asia/Shanghai）
 > 共 58 条（在架 + 近 90 天）；报名/奖金以主办方官方页为准。
 > JSON: https://race.howfun.cn/api/events.json · 许可: CC BY 4.0
-
-## AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期
-- 状态: 即将截止 | AI: core
-- 形式: 线上
-- 截止: 2026-12-01 | 比赛: ? → ?
-- 奖金: 万元奖金+硬件大奖
-- 报名: https://modelscope.cn/events/394/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D
-
-## 支付宝AI付年度黑客松
-- 状态: 即将截止 | AI: core
-- 形式: 线上
-- 截止: 2026-12-01 | 比赛: ? → ?
-- 奖金: 总奖池¥200,000
-- 报名: https://modelscope.cn/events/380/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D
 
 ## 知乎黑客松 S3 湾区共创季
 - 状态: 即将截止 | AI: track
@@ -57,20 +43,20 @@
 - 状态: 报名中 | AI: platform
 - 形式: 线上
 - 截止: 2027-02-15 | 比赛: 2026-11-30 → 2027-03-02
-- 奖金: 50,000元
+- 奖金: 100,000元
 - 报名: https://tianchi.aliyun.com/competition/entrance/532538
 
 ## 第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）
 - 状态: 报名中 | AI: platform
 - 形式: 线上
 - 截止: 2027-02-15 | 比赛: 2026-11-30 → 2027-03-02
-- 奖金: 50,000元
+- 奖金: 100,000元
 - 报名: https://tianchi.aliyun.com/competition/entrance/532537
 
 ## 2023年第二届粤港澳大湾区（黄埔）国际算法算例大赛
 - 状态: 待确认 | AI: other
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-01
+- 截止: 待确认 | 比赛: ? → 2026-12-02
 - 奖金: ￥10,000,000
 - 报名: https://www.heywhale.com/u/heywhale_comp
 
@@ -127,6 +113,12 @@
 - 截止: 待确认 | 比赛: ? → ?
 - 报名: https://tianchi.aliyun.com/specials/promotion/ai2026
 
+## 2W奖金池 | 10小时AI黑客松@muShenzhen
+- 状态: 即将开始 | AI: core
+- 形式: 线下 · 深圳
+- 截止: 2026-12-13 | 比赛: 2026-12-13 → 2026-12-13
+- 报名: https://www.huodongxing.com/event/1889594556200
+
 ## AFAC2026金融智能创新大赛
 - 状态: 待确认 | AI: other
 - 形式: 线上
@@ -145,12 +137,6 @@
 - 形式: 线下 · 海淀
 - 截止: 2026-12-09 | 比赛: 2026-12-09 → 2026-12-10
 - 报名: https://www.huodongxing.com/event/1888890912800
-
-## GO WEST. SCALE UP. 「2027 AI 出海创新交流」
-- 状态: 报名中 | AI: core
-- 形式: 线下 · 深圳
-- 截止: 2026-12-01 | 比赛: 2026-12-01 → 2026-12-01
-- 报名: https://www.huodongxing.com/event/5887680202100
 
 ## Terminal 3 Build+Scale Agent Micro Grant
 - 状态: 报名中 | AI: core
@@ -175,14 +161,14 @@
 ## 中国气象服务协会首届青年AI气象应用创意作品征集与交流主题活动
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-01
+- 截止: 待确认 | 比赛: ? → 2026-12-02
 - 奖金: ￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化
 - 报名: http://activity.chinamsa.org/youthCreate/home
 
 ## 人工智能气象预报大模型示范计划（AIM-FDP）
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-01
+- 截止: 待确认 | 比赛: ? → 2026-12-02
 - 奖金: 国家气象部门合作机会
 - 报名: http://aimfdp.nmc.cn/
 
@@ -385,6 +371,20 @@
 - 截止: 2026-11-30 | 比赛: ? → ?
 - 奖金: 30W现金奖池
 - 报名: https://modelscope.cn/events/416/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B
+
+## AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期
+- 状态: 已截止 | AI: core
+- 形式: 线上
+- 截止: 2026-12-01 | 比赛: ? → ?
+- 奖金: 万元奖金+硬件大奖
+- 报名: https://modelscope.cn/events/394/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D
+
+## 支付宝AI付年度黑客松
+- 状态: 已截止 | AI: core
+- 形式: 线上
+- 截止: 2026-12-01 | 比赛: ? → ?
+- 奖金: 总奖池¥200,000
+- 报名: https://modelscope.cn/events/380/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D
 
 ## MICCAI2026 Challenge: GAVE2
 - 状态: 已截止 | AI: core

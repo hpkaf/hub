@@ -186,7 +186,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 387 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 388 人"
   },
   {
     "title": "多模态感知融合增强的具身自主抓取任务挑战",
@@ -290,7 +290,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532512",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 644 支队伍"
+    "notes": "天池 · AI大模型赛 · 647 支队伍"
   },
   {
     "title": "2026 Qoder 高校创造力大赛",
@@ -308,7 +308,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532536",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 17456 支队伍"
+    "notes": "天池 · AI大模型赛 · 17449 支队伍"
   },
   {
     "title": "余震预测技术国际大赛",
@@ -345,7 +345,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532510",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3048 支队伍"
+    "notes": "天池 · AI大模型赛 · 3087 支队伍"
   },
   {
     "title": "2026CCKS系列赛",
@@ -400,41 +400,41 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532515",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 工程开发赛 · 376 支队伍"
+    "notes": "天池 · 工程开发赛 · 390 支队伍"
   },
   {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
-    "organizer": "华建集团",
+    "organizer": null,
     "mode": null,
     "city": null,
     "start_date": "2026-11-30",
     "end_date": "2027-03-02",
     "deadline": "2027-02-15",
-    "prize": "50,000元",
+    "prize": "100,000元",
     "tracks": [
       "AI大模型赛"
     ],
     "url": "https://tianchi.aliyun.com/competition/entrance/532537",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 1 支队伍"
+    "notes": "天池 · AI大模型赛 · 10 支队伍"
   },
   {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
-    "organizer": "华建集团",
+    "organizer": null,
     "mode": null,
     "city": null,
     "start_date": "2026-11-30",
     "end_date": "2027-03-02",
     "deadline": "2027-02-15",
-    "prize": "50,000元",
+    "prize": "100,000元",
     "tracks": [
       "AI大模型赛"
     ],
     "url": "https://tianchi.aliyun.com/competition/entrance/532538",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · ? 支队伍"
+    "notes": "天池 · AI大模型赛 · 8 支队伍"
   },
   {
     "title": "资金流入流出预测-挑战Baseline",
@@ -451,7 +451,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/231573",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 日常学习赛 · 16358 支队伍"
+    "notes": "天池 · 日常学习赛 · 16460 支队伍"
   },
   {
     "title": "【打榜赛】CCL25-Eval 任务2：第三届汉语框架语义解析评测",
@@ -844,7 +844,7 @@
     "url": "https://challenge.xfyun.cn/topic/info?type=Train-pet",
     "source": "xfyun",
     "source_url": "https://challenge.xfyun.cn/competition",
-    "notes": "讯飞AI开发者大赛 · 练习赛 · 参赛团队 86"
+    "notes": "讯飞AI开发者大赛 · 练习赛 · 参赛团队 89"
   },
   {
     "title": "基于论文摘要的文本分类与关键词抽取练手赛",

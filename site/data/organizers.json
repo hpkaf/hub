@@ -11,25 +11,14 @@
     ]
   },
   {
-    "name": "华建集团",
-    "slug": "org-cb764dfc",
-    "cities": [],
-    "website": "",
-    "intro": "已收录 2 场 AI 赛事（在架 2 / 往届 0），形式：线上；最近一场：第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM），报名截止 2027-02-15。",
-    "events": [
-      "dff3692c8b13",
-      "1811bbe1bd7d"
-    ]
-  },
-  {
     "name": "支付宝",
     "slug": "alipay",
     "cities": [],
     "website": "https://www.alipay.com",
     "intro": "支付宝是蚂蚁集团旗下的数字支付与生活服务平台，主办 AI 付 PAYATHON、智能体涌现奖等赛事。",
     "events": [
-      "c23a3e9cad51",
-      "0f21cf92282d"
+      "0f21cf92282d",
+      "c23a3e9cad51"
     ]
   },
   {
@@ -65,15 +54,15 @@
     ]
   },
   {
-    "name": "ModelHub AI创客松",
-    "slug": "modelhub-ai",
+    "name": "HackQuest",
+    "slug": "hackquest",
     "cities": [
       "深圳"
     ],
     "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线下；最近一场：GO WEST. SCALE UP. 「2027 AI 出海创新交流」。",
+    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线下；最近一场：2W奖金池 | 10小时AI黑客松@muShenzhen。",
     "events": [
-      "bcd4b4ade563"
+      "a03cf4b9cd2f"
     ]
   },
   {

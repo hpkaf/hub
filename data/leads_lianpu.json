@@ -268,5 +268,25 @@
     "status": "pending",
     "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
     "first_seen": "2026-12-01T08:04:36"
+  },
+  {
+    "title": "Rebuild-Z × GEIA AI 与具身智能黑客松北京场",
+    "city": "北京",
+    "url": "https://lianpu.com/event/rebuild-z-geia-ai-embodied-intelligence-hackathon-beijing",
+    "source": "lianpu",
+    "source_url": "https://lianpu.com/topics/beijing-ai",
+    "status": "pending",
+    "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
+    "first_seen": "2026-12-02T08:04:38"
+  },
+  {
+    "title": "We Love AI 创新创业大赛",
+    "city": "杭州",
+    "url": "https://lianpu.com/event/we-love-ai-chuang-xin-chuang-ye-da-sai",
+    "source": "lianpu",
+    "source_url": "https://lianpu.com/topics/hangzhou-ai",
+    "status": "pending",
+    "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
+    "first_seen": "2026-12-02T08:04:45"
   }
 ]

@@ -1,42 +1,5 @@
 [
   {
-    "id": "72fe5f5ee153",
-    "title": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
-    "organizer": "魔搭社区（ModelScope）",
-    "mode": "online",
-    "city": null,
-    "status": "closing",
-    "deadline": "2026-12-01",
-    "ai_level": "core",
-    "tracks": [
-      "应用开发赛",
-      "AI 游戏创作",
-      "魔搭创空间"
-    ],
-    "directions": [
-      "other"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "c23a3e9cad51",
-    "title": "支付宝AI付年度黑客松",
-    "organizer": "支付宝",
-    "mode": "online",
-    "city": null,
-    "status": "closing",
-    "deadline": "2026-12-01",
-    "ai_level": "core",
-    "tracks": [
-      "黑客松",
-      "AI 商业闭环"
-    ],
-    "directions": [
-      "other"
-    ],
-    "summary": ""
-  },
-  {
     "id": "54230fde8632",
     "title": "知乎黑客松 S3 湾区共创季",
     "organizer": "知乎",
@@ -133,7 +96,7 @@
   {
     "id": "dff3692c8b13",
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
-    "organizer": "华建集团",
+    "organizer": null,
     "mode": "online",
     "city": null,
     "status": "open",
@@ -150,7 +113,7 @@
   {
     "id": "1811bbe1bd7d",
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
-    "organizer": "华建集团",
+    "organizer": null,
     "mode": "online",
     "city": null,
     "status": "open",
@@ -320,6 +283,25 @@
     "summary": "2026阿里云Data+AI工程师全球大奖赛，是由阿里云主办、NVIDIA协办，阿里云大数据AI平台联合天池平台共同承办的高规格、工业级Data+AI融合创新赛事。大赛主题为“寻找AI全能王”，面向全球高校学生、企业开发者及科研团队开展。"
   },
   {
+    "id": "a03cf4b9cd2f",
+    "title": "2W奖金池 | 10小时AI黑客松@muShenzhen",
+    "organizer": "HackQuest",
+    "mode": "offline",
+    "city": "深圳",
+    "status": "upcoming",
+    "deadline": null,
+    "ai_level": "core",
+    "tracks": [
+      "Bittensor",
+      "子网原型",
+      "机制设计"
+    ],
+    "directions": [
+      "other"
+    ],
+    "summary": ""
+  },
+  {
     "id": "459842ff0003",
     "title": "AFAC2026金融智能创新大赛",
     "organizer": "蚂蚁集团",
@@ -374,25 +356,6 @@
     ],
     "directions": [
       "embodied"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "bcd4b4ade563",
-    "title": "GO WEST. SCALE UP. 「2027 AI 出海创新交流」",
-    "organizer": "ModelHub AI创客松",
-    "mode": "offline",
-    "city": "深圳",
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "AI出海",
-      "海外市场拓展",
-      "Infra"
-    ],
-    "directions": [
-      "vertical"
     ],
     "summary": ""
   },
@@ -1026,6 +989,43 @@
     ],
     "directions": [
       "embodied"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "72fe5f5ee153",
+    "title": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
+    "organizer": "魔搭社区（ModelScope）",
+    "mode": "online",
+    "city": null,
+    "status": "closed",
+    "deadline": "2026-12-01",
+    "ai_level": "core",
+    "tracks": [
+      "应用开发赛",
+      "AI 游戏创作",
+      "魔搭创空间"
+    ],
+    "directions": [
+      "other"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "c23a3e9cad51",
+    "title": "支付宝AI付年度黑客松",
+    "organizer": "支付宝",
+    "mode": "online",
+    "city": null,
+    "status": "closed",
+    "deadline": "2026-12-01",
+    "ai_level": "core",
+    "tracks": [
+      "黑客松",
+      "AI 商业闭环"
+    ],
+    "directions": [
+      "other"
     ],
     "summary": ""
   },
