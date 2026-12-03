@@ -6,10 +6,10 @@
     "mode": "online",
     "city": null,
     "deadline": "2026-12-04",
-    "days": 2,
-    "when": "2 天后截止",
+    "days": 1,
+    "when": "明天截止",
     "prize": "总奖金池 ¥120,000（一等奖 ¥30,000）",
-    "reason": "2 天后截止 · 总奖金池 ¥120,000（一等奖 ¥30,000） · 知乎",
+    "reason": "明天截止 · 总奖金池 ¥120,000（一等奖 ¥30,000） · 知乎",
     "url": "https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3"
   },
   {
@@ -19,10 +19,10 @@
     "mode": null,
     "city": null,
     "deadline": "2026-12-27",
-    "days": 25,
-    "when": "25 天后截止",
+    "days": 24,
+    "when": "24 天后截止",
     "prize": "0",
-    "reason": "25 天后截止 · 0 · 主办方待确认",
+    "reason": "24 天后截止 · 0 · 主办方待确认",
     "url": "https://modelscope.cn/events/444/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list"
   },
   {
@@ -32,10 +32,10 @@
     "mode": "online",
     "city": null,
     "deadline": "2026-12-31",
-    "days": 29,
-    "when": "29 天后截止",
+    "days": 28,
+    "when": "28 天后截止",
     "prize": "500,000元",
-    "reason": "29 天后截止 · 500,000元 · 开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
+    "reason": "28 天后截止 · 500,000元 · 开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
     "url": "https://tianchi.aliyun.com/competition/entrance/532515"
   },
   {
@@ -45,10 +45,10 @@
     "mode": "online",
     "city": null,
     "deadline": "2026-12-31",
-    "days": 29,
-    "when": "29 天后截止",
+    "days": 28,
+    "when": "28 天后截止",
     "prize": "20,000元",
-    "reason": "29 天后截止 · 20,000元 · 主办方待确认",
+    "reason": "28 天后截止 · 20,000元 · 主办方待确认",
     "url": "https://tianchi.aliyun.com/competition/entrance/532510"
   }
 ]
