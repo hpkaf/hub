@@ -5,14 +5,7 @@
     <link>https://race.howfun.cn/</link>
     <description>每一场都经过人工核验：官方链接、报名截止、线上 / 线下，点开就能报名。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:05:39 +0000</lastBuildDate>
-    <item>
-      <title>知乎黑客松 S3 湾区共创季</title>
-      <link>https://race.howfun.cn/race/54230fde8632.html</link>
-      <guid isPermaLink="false">54230fde8632</guid>
-      <pubDate>Fri, 06 Nov 2026 17:04:00 +0800</pubDate>
-      <description>即将截止 · 知乎 · 截止 2026-12-04 · https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3</description>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 00:07:21 +0000</lastBuildDate>
     <item>
       <title>2026 高德空间智能开发者大赛正式开启！</title>
       <link>https://race.howfun.cn/race/d58263384dac.html</link>
@@ -152,13 +145,6 @@
       <guid isPermaLink="false">57507797734e</guid>
       <pubDate>Thu, 12 Nov 2026 08:06:21 +0800</pubDate>
       <description>报名中 · Terminal 3 · 截止待确认 · https://dorahacks.io/hackathon/t3-build-scale-grant</description>
-    </item>
-    <item>
-      <title>「相遇」主题周日黑客松｜Ship it Sunday #016</title>
-      <link>https://race.howfun.cn/race/e13ec5dd29b8.html</link>
-      <guid isPermaLink="false">e13ec5dd29b8</guid>
-      <pubDate>Sat, 28 Nov 2026 08:04:23 +0800</pubDate>
-      <description>即将开始 · AI Hacker House · 截止待确认 · https://luma.com/3us80woi</description>
     </item>
     <item>
       <title>东莞市2025年工业AI应用创新挑战“百景大赛”</title>
@@ -399,11 +385,25 @@
       <description>已截止 · 支付宝 · 截止 2026-12-01 · https://modelscope.cn/events/380/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D</description>
     </item>
     <item>
+      <title>知乎黑客松 S3 湾区共创季</title>
+      <link>https://race.howfun.cn/race/54230fde8632.html</link>
+      <guid isPermaLink="false">54230fde8632</guid>
+      <pubDate>Fri, 06 Nov 2026 17:04:00 +0800</pubDate>
+      <description>已截止 · 知乎 · 截止 2026-12-04 · https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3</description>
+    </item>
+    <item>
       <title>MICCAI2026 Challenge: GAVE2</title>
       <link>https://race.howfun.cn/race/ea6b6bc9088d.html</link>
       <guid isPermaLink="false">ea6b6bc9088d</guid>
       <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
       <description>MICCAI2026 Challenge: Generalized Analysis of Vessels in Eye Edition 2 (GAVE2)｜CV · 已截止 · 截止待确认 · https://aistudio.baidu.com/competition/detail/1463/0/introduction</description>
+    </item>
+    <item>
+      <title>「相遇」主题周日黑客松｜Ship it Sunday #016</title>
+      <link>https://race.howfun.cn/race/e13ec5dd29b8.html</link>
+      <guid isPermaLink="false">e13ec5dd29b8</guid>
+      <pubDate>Sat, 28 Nov 2026 08:04:23 +0800</pubDate>
+      <description>已截止 · AI Hacker House · 截止待确认 · https://luma.com/3us80woi</description>
     </item>
     <item>
       <title>华硕 A+ 青年 Creator Lab</title>

@@ -1,28 +1,15 @@
 [
   {
-    "id": "54230fde8632",
-    "title": "知乎黑客松 S3 湾区共创季",
-    "organizer": "知乎",
-    "mode": "online",
-    "city": null,
-    "deadline": "2026-12-04",
-    "days": 0,
-    "when": "今天截止",
-    "prize": "总奖金池 ¥120,000（一等奖 ¥30,000）",
-    "reason": "今天截止 · 总奖金池 ¥120,000（一等奖 ¥30,000） · 知乎",
-    "url": "https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3"
-  },
-  {
     "id": "d58263384dac",
     "title": "2026 高德空间智能开发者大赛正式开启！",
     "organizer": null,
     "mode": null,
     "city": null,
     "deadline": "2026-12-27",
-    "days": 23,
-    "when": "23 天后截止",
+    "days": 22,
+    "when": "22 天后截止",
     "prize": "0",
-    "reason": "23 天后截止 · 0 · 主办方待确认",
+    "reason": "22 天后截止 · 0 · 主办方待确认",
     "url": "https://modelscope.cn/events/444/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list"
   },
   {
@@ -32,10 +19,10 @@
     "mode": "online",
     "city": null,
     "deadline": "2026-12-31",
-    "days": 27,
-    "when": "27 天后截止",
+    "days": 26,
+    "when": "26 天后截止",
     "prize": "500,000元",
-    "reason": "27 天后截止 · 500,000元 · 开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
+    "reason": "26 天后截止 · 500,000元 · 开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
     "url": "https://tianchi.aliyun.com/competition/entrance/532515"
   },
   {
@@ -45,10 +32,10 @@
     "mode": "online",
     "city": null,
     "deadline": "2026-12-31",
-    "days": 27,
-    "when": "27 天后截止",
+    "days": 26,
+    "when": "26 天后截止",
     "prize": "20,000元",
-    "reason": "27 天后截止 · 20,000元 · 主办方待确认",
+    "reason": "26 天后截止 · 20,000元 · 主办方待确认",
     "url": "https://tianchi.aliyun.com/competition/entrance/532510"
   }
 ]

@@ -1,24 +1,5 @@
 [
   {
-    "id": "54230fde8632",
-    "title": "知乎黑客松 S3 湾区共创季",
-    "organizer": "知乎",
-    "mode": "online",
-    "city": null,
-    "status": "closing",
-    "deadline": "2026-12-04",
-    "ai_level": "track",
-    "tracks": [
-      "AI × 知识与探索",
-      "AI × 陪伴与交互",
-      "AI × 出海"
-    ],
-    "directions": [
-      "vertical"
-    ],
-    "summary": ""
-  },
-  {
     "id": "d58263384dac",
     "title": "2026 高德空间智能开发者大赛正式开启！",
     "organizer": null,
@@ -373,21 +354,6 @@
     ],
     "directions": [
       "agent"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "e13ec5dd29b8",
-    "title": "「相遇」主题周日黑客松｜Ship it Sunday #016",
-    "organizer": "AI Hacker House",
-    "mode": "offline",
-    "city": "上海",
-    "status": "upcoming",
-    "deadline": null,
-    "ai_level": "other",
-    "tracks": [],
-    "directions": [
-      "other"
     ],
     "summary": ""
   },
@@ -1030,6 +996,25 @@
     "summary": ""
   },
   {
+    "id": "54230fde8632",
+    "title": "知乎黑客松 S3 湾区共创季",
+    "organizer": "知乎",
+    "mode": "online",
+    "city": null,
+    "status": "closed",
+    "deadline": "2026-12-04",
+    "ai_level": "track",
+    "tracks": [
+      "AI × 知识与探索",
+      "AI × 陪伴与交互",
+      "AI × 出海"
+    ],
+    "directions": [
+      "vertical"
+    ],
+    "summary": ""
+  },
+  {
     "id": "ea6b6bc9088d",
     "title": "MICCAI2026 Challenge: GAVE2",
     "organizer": null,
@@ -1045,6 +1030,21 @@
       "other"
     ],
     "summary": "MICCAI2026 Challenge: Generalized Analysis of Vessels in Eye Edition 2 (GAVE2)｜CV"
+  },
+  {
+    "id": "e13ec5dd29b8",
+    "title": "「相遇」主题周日黑客松｜Ship it Sunday #016",
+    "organizer": "AI Hacker House",
+    "mode": "offline",
+    "city": "上海",
+    "status": "closed",
+    "deadline": null,
+    "ai_level": "other",
+    "tracks": [],
+    "directions": [
+      "other"
+    ],
+    "summary": ""
   },
   {
     "id": "ee8e836e4cee",
