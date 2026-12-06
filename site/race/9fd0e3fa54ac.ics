@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AI Race Radar//CN//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI 赛事雷达
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:9fd0e3fa54ac@ai-race-radar
+DTSTAMP:20261206T000727Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:21000101
+SUMMARY:多语言混合模型机器翻译挑战赛
+DESCRIPTION:主办方：中国计算机学会；奖金：CCF权威证书
+ ；报名：https://www.datafountain.cn/competitions/980；收录：AI 
+ 赛事雷达（2026-12-06T08:07:27 核验）
+URL:https://www.datafountain.cn/competitions/980
+LOCATION:线上
+END:VEVENT
+END:VCALENDAR

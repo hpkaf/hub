@@ -168,7 +168,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/550/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 193 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 194 人"
   },
   {
     "title": "野生动物目标检测挑战赛",
@@ -186,7 +186,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 397 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 399 人"
   },
   {
     "title": "多模态感知融合增强的具身自主抓取任务挑战",
@@ -274,6 +274,106 @@
     "notes": "DataFountain · 智能算法 · 状态：OUT_SERVICE"
   },
   {
+    "title": "多模态多方对话场景下的发言人识别",
+    "organizer": "中国计算机学会",
+    "mode": null,
+    "city": null,
+    "start_date": "2023-10-14",
+    "end_date": "2099-12-31",
+    "deadline": null,
+    "prize": "CCF权威证书",
+    "tracks": [],
+    "url": "https://www.datafountain.cn/competitions/983",
+    "source": "datafountain",
+    "source_url": "https://www.datafountain.cn/competitions",
+    "notes": "DataFountain · 入门赛 · 状态：IN_SERVICE"
+  },
+  {
+    "title": "基于书籍文本属性与链接关系的类别预测信息收集",
+    "organizer": "中国计算机学会",
+    "mode": null,
+    "city": null,
+    "start_date": "2023-10-14",
+    "end_date": "2099-12-31",
+    "deadline": null,
+    "prize": "CCF权威证书",
+    "tracks": [
+      "分类问题"
+    ],
+    "url": "https://www.datafountain.cn/competitions/982",
+    "source": "datafountain",
+    "source_url": "https://www.datafountain.cn/competitions",
+    "notes": "DataFountain · 入门赛 · 状态：IN_SERVICE"
+  },
+  {
+    "title": "多模态会话情感分析",
+    "organizer": "中国计算机学会",
+    "mode": null,
+    "city": null,
+    "start_date": "2023-10-14",
+    "end_date": "2099-12-31",
+    "deadline": null,
+    "prize": "CCF权威证书",
+    "tracks": [
+      "情感分析"
+    ],
+    "url": "https://www.datafountain.cn/competitions/981",
+    "source": "datafountain",
+    "source_url": "https://www.datafountain.cn/competitions",
+    "notes": "DataFountain · 入门赛 · 状态：IN_SERVICE"
+  },
+  {
+    "title": "多语言混合模型机器翻译挑战赛",
+    "organizer": "中国计算机学会",
+    "mode": null,
+    "city": null,
+    "start_date": "2023-10-14",
+    "end_date": "2099-12-31",
+    "deadline": null,
+    "prize": "CCF权威证书",
+    "tracks": [
+      "机器翻译"
+    ],
+    "url": "https://www.datafountain.cn/competitions/980",
+    "source": "datafountain",
+    "source_url": "https://www.datafountain.cn/competitions",
+    "notes": "DataFountain · 入门赛 · 状态：IN_SERVICE"
+  },
+  {
+    "title": "大型多人在线角色扮演游戏中玩家充值金额预测",
+    "organizer": "中国计算机学会",
+    "mode": null,
+    "city": null,
+    "start_date": "2023-10-14",
+    "end_date": "2099-12-31",
+    "deadline": null,
+    "prize": "CCF权威证书",
+    "tracks": [
+      "回归预测"
+    ],
+    "url": "https://www.datafountain.cn/competitions/970",
+    "source": "datafountain",
+    "source_url": "https://www.datafountain.cn/competitions",
+    "notes": "DataFountain · 入门赛 · 状态：IN_SERVICE"
+  },
+  {
+    "title": "锂电池健康状态识别",
+    "organizer": "DataFountain",
+    "mode": null,
+    "city": null,
+    "start_date": "2023-09-01",
+    "end_date": "2099-12-31",
+    "deadline": null,
+    "prize": "无奖励",
+    "tracks": [
+      "聚类问题"
+    ],
+    "url": "https://www.datafountain.cn/competitions/971",
+    "source": "datafountain",
+    "source_url": "https://www.datafountain.cn/competitions",
+    "notes": "DataFountain · 入门赛 · 状态：IN_SERVICE"
+  },
+  {
     "title": "面向生物医学全文的特定患者表型概念识别任务-赛后评测",
     "organizer": null,
     "mode": null,
@@ -290,7 +390,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532512",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 660 支队伍"
+    "notes": "天池 · AI大模型赛 · 665 支队伍"
   },
   {
     "title": "2026 Qoder 高校创造力大赛",
@@ -345,7 +445,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532510",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3200 支队伍"
+    "notes": "天池 · AI大模型赛 · 3221 支队伍"
   },
   {
     "title": "2026CCKS系列赛",
@@ -400,7 +500,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532515",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 工程开发赛 · 417 支队伍"
+    "notes": "天池 · 工程开发赛 · 423 支队伍"
   },
   {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
@@ -417,7 +517,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532537",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 83 支队伍"
+    "notes": "天池 · AI大模型赛 · 89 支队伍"
   },
   {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
@@ -434,7 +534,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532538",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 40 支队伍"
+    "notes": "天池 · AI大模型赛 · 44 支队伍"
   },
   {
     "title": "资金流入流出预测-挑战Baseline",
@@ -451,7 +551,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/231573",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 日常学习赛 · 16614 支队伍"
+    "notes": "天池 · 日常学习赛 · 16641 支队伍"
   },
   {
     "title": "【打榜赛】CCL25-Eval 任务2：第三届汉语框架语义解析评测",
@@ -468,7 +568,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532338",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 739 支队伍"
+    "notes": "天池 · AI大模型赛 · 740 支队伍"
   },
   {
     "title": "CCL25-Eval 打榜赛系列赛",
@@ -485,7 +585,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/19",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3133 支队伍"
+    "notes": "天池 · AI大模型赛 · 3134 支队伍"
   },
   {
     "title": "Q力星期四",

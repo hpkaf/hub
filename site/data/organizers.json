@@ -1,5 +1,19 @@
 [
   {
+    "name": "中国计算机学会",
+    "slug": "org-e2814056",
+    "cities": [],
+    "website": "",
+    "intro": "已收录 5 场 AI 赛事（在架 5 / 往届 0），形式：线上；最近一场：基于书籍文本属性与链接关系的类别预测信息收集。",
+    "events": [
+      "3dc246128741",
+      "dd2dd28fb73b",
+      "a33b90366e24",
+      "9fd0e3fa54ac",
+      "3256638511f3"
+    ]
+  },
+  {
     "name": "华为",
     "slug": "huawei",
     "cities": [],
@@ -41,6 +55,16 @@
     "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：AlgoBharat Regional Hackathons。",
     "events": [
       "5dabc3dc90a5"
+    ]
+  },
+  {
+    "name": "DataFountain",
+    "slug": "datafountain",
+    "cities": [],
+    "website": "",
+    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：锂电池健康状态识别。",
+    "events": [
+      "efc2fce92067"
     ]
   },
   {

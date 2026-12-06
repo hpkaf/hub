@@ -2,9 +2,9 @@
   "site": "AI 赛事雷达",
   "homepage": "https://race.howfun.cn/",
   "description": "每一场都经过人工核验：官方链接、报名截止、线上 / 线下，点开就能报名。 含近 90 天已结束赛事（status=closed），供检索与存档。",
-  "updated": "2026-12-05T00:07:21Z",
+  "updated": "2026-12-06T00:07:27Z",
   "cadence": "daily 08:00 Asia/Shanghai",
-  "count": 58,
+  "count": 64,
   "license": "CC BY 4.0 (attribution: AI 赛事雷达)",
   "attribution": "数据来自 AI 赛事雷达，报名与奖金以主办方官方页面为准",
   "fields": {
@@ -55,10 +55,10 @@
       ],
       "status": "open",
       "ai_level": "other",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-28T08:04:23",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "cf5b09f6b87b",
@@ -87,10 +87,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "c2e042442ff6",
@@ -118,10 +118,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "acdd6a7080e1",
@@ -149,10 +149,10 @@
       ],
       "status": "open",
       "ai_level": "track",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:39:23",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "dff3692c8b13",
@@ -178,10 +178,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-12-01T08:05:44",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "1811bbe1bd7d",
@@ -207,10 +207,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-12-01T08:05:44",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "95ebc2bd22c1",
@@ -219,7 +219,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-05",
+      "end_date": "2026-12-06",
       "deadline": null,
       "prize": "￥10,000,000",
       "tracks": [],
@@ -234,10 +234,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "cbca4a1eae45",
@@ -262,10 +262,10 @@
       ],
       "status": "open",
       "ai_level": "other",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "c8e2acd7a03e",
@@ -290,10 +290,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "f1a5e296d879",
@@ -321,10 +321,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "51f61f4f129e",
@@ -352,10 +352,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "e7dffd72a861",
@@ -381,10 +381,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "04ea79cafa53",
@@ -408,10 +408,10 @@
       ],
       "status": "open",
       "ai_level": "other",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "db0d1dfbf7f0",
@@ -439,10 +439,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "fe67b063dfb9",
@@ -470,10 +470,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "a03cf4b9cd2f",
@@ -501,10 +501,10 @@
       ],
       "status": "upcoming",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-12-02T08:05:41",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "459842ff0003",
@@ -533,10 +533,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "5dabc3dc90a5",
@@ -564,10 +564,10 @@
       ],
       "status": "open",
       "ai_level": "track",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "6d1c247e7ebf",
@@ -595,10 +595,10 @@
       ],
       "status": "upcoming",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-27T08:03:20",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "57507797734e",
@@ -624,10 +624,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-12T08:06:21",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "262785fdd6f9",
@@ -651,10 +651,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "05ce2b5f7d65",
@@ -663,7 +663,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-05",
+      "end_date": "2026-12-06",
       "deadline": null,
       "prize": "￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化",
       "tracks": [],
@@ -678,10 +678,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "5602055a7732",
@@ -690,7 +690,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-05",
+      "end_date": "2026-12-06",
       "deadline": null,
       "prize": "国家气象部门合作机会",
       "tracks": [],
@@ -706,10 +706,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "f0227a006b6d",
@@ -737,10 +737,39 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
+    },
+    {
+      "id": "3dc246128741",
+      "title": "基于书籍文本属性与链接关系的类别预测信息收集",
+      "organizer": "中国计算机学会",
+      "mode": "online",
+      "city": null,
+      "start_date": "2023-10-14",
+      "end_date": "2099-12-31",
+      "deadline": null,
+      "prize": "CCF权威证书",
+      "tracks": [
+        "分类问题"
+      ],
+      "summary": "",
+      "directions": [
+        "algorithm"
+      ],
+      "url": "https://www.datafountain.cn/competitions/982",
+      "source": "datafountain",
+      "sources": [
+        "datafountain"
+      ],
+      "status": "open",
+      "ai_level": "platform",
+      "verified_at": "2026-12-06T08:07:27",
+      "verify_code": 200,
+      "first_seen": "2026-12-06T08:07:27",
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "094f5bca46a6",
@@ -768,10 +797,124 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
+    },
+    {
+      "id": "dd2dd28fb73b",
+      "title": "多模态会话情感分析",
+      "organizer": "中国计算机学会",
+      "mode": "online",
+      "city": null,
+      "start_date": "2023-10-14",
+      "end_date": "2099-12-31",
+      "deadline": null,
+      "prize": "CCF权威证书",
+      "tracks": [
+        "情感分析"
+      ],
+      "summary": "",
+      "directions": [
+        "multimodal"
+      ],
+      "url": "https://www.datafountain.cn/competitions/981",
+      "source": "datafountain",
+      "sources": [
+        "datafountain"
+      ],
+      "status": "open",
+      "ai_level": "core",
+      "verified_at": "2026-12-06T08:07:27",
+      "verify_code": 200,
+      "first_seen": "2026-12-06T08:07:27",
+      "last_seen": "2026-12-06T08:07:27"
+    },
+    {
+      "id": "a33b90366e24",
+      "title": "多模态多方对话场景下的发言人识别",
+      "organizer": "中国计算机学会",
+      "mode": "online",
+      "city": null,
+      "start_date": "2023-10-14",
+      "end_date": "2099-12-31",
+      "deadline": null,
+      "prize": "CCF权威证书",
+      "tracks": [],
+      "summary": "",
+      "directions": [
+        "multimodal"
+      ],
+      "url": "https://www.datafountain.cn/competitions/983",
+      "source": "datafountain",
+      "sources": [
+        "datafountain"
+      ],
+      "status": "open",
+      "ai_level": "core",
+      "verified_at": "2026-12-06T08:07:27",
+      "verify_code": 200,
+      "first_seen": "2026-12-06T08:07:27",
+      "last_seen": "2026-12-06T08:07:27"
+    },
+    {
+      "id": "9fd0e3fa54ac",
+      "title": "多语言混合模型机器翻译挑战赛",
+      "organizer": "中国计算机学会",
+      "mode": "online",
+      "city": null,
+      "start_date": "2023-10-14",
+      "end_date": "2099-12-31",
+      "deadline": null,
+      "prize": "CCF权威证书",
+      "tracks": [
+        "机器翻译"
+      ],
+      "summary": "",
+      "directions": [
+        "other"
+      ],
+      "url": "https://www.datafountain.cn/competitions/980",
+      "source": "datafountain",
+      "sources": [
+        "datafountain"
+      ],
+      "status": "open",
+      "ai_level": "platform",
+      "verified_at": "2026-12-06T08:07:27",
+      "verify_code": 200,
+      "first_seen": "2026-12-06T08:07:27",
+      "last_seen": "2026-12-06T08:07:27"
+    },
+    {
+      "id": "3256638511f3",
+      "title": "大型多人在线角色扮演游戏中玩家充值金额预测",
+      "organizer": "中国计算机学会",
+      "mode": "online",
+      "city": null,
+      "start_date": "2023-10-14",
+      "end_date": "2099-12-31",
+      "deadline": null,
+      "prize": "CCF权威证书",
+      "tracks": [
+        "回归预测"
+      ],
+      "summary": "",
+      "directions": [
+        "algorithm"
+      ],
+      "url": "https://www.datafountain.cn/competitions/970",
+      "source": "datafountain",
+      "sources": [
+        "datafountain"
+      ],
+      "status": "open",
+      "ai_level": "platform",
+      "verified_at": "2026-12-06T08:07:27",
+      "verify_code": 200,
+      "first_seen": "2026-12-06T08:07:27",
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "384ec6224bd6",
@@ -798,10 +941,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "7461baf67a94",
@@ -829,10 +972,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-20T08:05:59",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "bfd3aecdcbab",
@@ -859,10 +1002,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "1f4f5ff53ed4",
@@ -891,10 +1034,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "bcad4c1c92d9",
@@ -923,10 +1066,39 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
+    },
+    {
+      "id": "efc2fce92067",
+      "title": "锂电池健康状态识别",
+      "organizer": "DataFountain",
+      "mode": "online",
+      "city": null,
+      "start_date": "2023-09-01",
+      "end_date": "2099-12-31",
+      "deadline": null,
+      "prize": "无奖励",
+      "tracks": [
+        "聚类问题"
+      ],
+      "summary": "",
+      "directions": [
+        "multimodal"
+      ],
+      "url": "https://www.datafountain.cn/competitions/971",
+      "source": "datafountain",
+      "sources": [
+        "datafountain"
+      ],
+      "status": "open",
+      "ai_level": "platform",
+      "verified_at": "2026-12-06T08:07:27",
+      "verify_code": 200,
+      "first_seen": "2026-12-06T08:07:27",
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "10fea0fb7e83",
@@ -954,10 +1126,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "8541cb1e0341",
@@ -986,10 +1158,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "5b1041241f12",
@@ -1018,10 +1190,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "9f5f60216c05",
@@ -1049,10 +1221,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "c60e42bd1ffe",
@@ -1081,10 +1253,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "21454fa7efac",
@@ -1112,10 +1284,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "1712b226ef79",
@@ -1143,10 +1315,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "69ae8f54528a",
@@ -1174,10 +1346,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "babe69fb0ddb",
@@ -1205,10 +1377,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "0e5440864541",
@@ -1237,10 +1409,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "3d0e7fb3cd2f",
@@ -1266,10 +1438,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T18:34:04",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "312063dc7ec9",
@@ -1296,10 +1468,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "4ada71681515",
@@ -1326,10 +1498,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "0f21cf92282d",
@@ -1356,10 +1528,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "18d9e2649373",
@@ -1388,10 +1560,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "9d1e77a417ba",
@@ -1419,10 +1591,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "878465bc4362",
@@ -1455,10 +1627,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "625b5a71ebac",
@@ -1487,10 +1659,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "3770f5a44e8f",
@@ -1518,10 +1690,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "17ce50173bb1",
@@ -1547,10 +1719,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-14T08:05:56",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "c6d27accef22",
@@ -1578,10 +1750,10 @@
       ],
       "status": "closed",
       "ai_level": "platform",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "1fe2ff118454",
@@ -1609,10 +1781,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "72fe5f5ee153",
@@ -1640,10 +1812,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "c23a3e9cad51",
@@ -1670,10 +1842,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "54230fde8632",
@@ -1701,10 +1873,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:04:00",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "ea6b6bc9088d",
@@ -1730,10 +1902,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "e13ec5dd29b8",
@@ -1757,10 +1929,10 @@
       ],
       "status": "closed",
       "ai_level": "other",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-28T08:04:23",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     },
     {
       "id": "ee8e836e4cee",
@@ -1788,10 +1960,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-05T08:07:20",
+      "verified_at": "2026-12-06T08:07:27",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-05T08:07:20"
+      "last_seen": "2026-12-06T08:07:27"
     }
   ]
 }

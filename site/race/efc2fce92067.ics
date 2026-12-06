@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AI Race Radar//CN//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI 赛事雷达
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:efc2fce92067@ai-race-radar
+DTSTAMP:20261206T000727Z
+DTSTART;VALUE=DATE:20230901
+DTEND;VALUE=DATE:21000101
+SUMMARY:锂电池健康状态识别
+DESCRIPTION:主办方：DataFountain；奖金：无奖励；报名：http
+ s://www.datafountain.cn/competitions/971；收录：AI 赛事雷达（20
+ 26-12-06T08:07:27 核验）
+URL:https://www.datafountain.cn/competitions/971
+LOCATION:线上
+END:VEVENT
+END:VCALENDAR
