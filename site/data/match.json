@@ -423,23 +423,6 @@
     "summary": ""
   },
   {
-    "id": "3dc246128741",
-    "title": "基于书籍文本属性与链接关系的类别预测信息收集",
-    "organizer": "中国计算机学会",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "分类问题"
-    ],
-    "directions": [
-      "algorithm"
-    ],
-    "summary": ""
-  },
-  {
     "id": "094f5bca46a6",
     "title": "复杂工业场景异常检测算法挑战赛",
     "organizer": "天池（阿里云）+CSIG",
@@ -455,72 +438,6 @@
     "directions": [
       "algorithm",
       "vertical"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "dd2dd28fb73b",
-    "title": "多模态会话情感分析",
-    "organizer": "中国计算机学会",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "情感分析"
-    ],
-    "directions": [
-      "multimodal"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "a33b90366e24",
-    "title": "多模态多方对话场景下的发言人识别",
-    "organizer": "中国计算机学会",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [],
-    "directions": [
-      "multimodal"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "9fd0e3fa54ac",
-    "title": "多语言混合模型机器翻译挑战赛",
-    "organizer": "中国计算机学会",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "机器翻译"
-    ],
-    "directions": [
-      "other"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "3256638511f3",
-    "title": "大型多人在线角色扮演游戏中玩家充值金额预测",
-    "organizer": "中国计算机学会",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "回归预测"
-    ],
-    "directions": [
-      "algorithm"
     ],
     "summary": ""
   },
@@ -618,23 +535,6 @@
       "compute"
     ],
     "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测"
-  },
-  {
-    "id": "efc2fce92067",
-    "title": "锂电池健康状态识别",
-    "organizer": "DataFountain",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "聚类问题"
-    ],
-    "directions": [
-      "multimodal"
-    ],
-    "summary": ""
   },
   {
     "id": "10fea0fb7e83",
