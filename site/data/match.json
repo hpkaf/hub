@@ -109,6 +109,27 @@
     "summary": ""
   },
   {
+    "id": "844cce87824f",
+    "title": "面向生物医学全文的特定患者表型概念识别任务-赛后评测",
+    "organizer": null,
+    "mode": "online",
+    "city": null,
+    "status": "open",
+    "deadline": "2027-09-30",
+    "ai_level": "platform",
+    "tracks": [
+      "‌医疗健康",
+      "自然语言处理",
+      "大语言模型"
+    ],
+    "directions": [
+      "llm",
+      "multimodal",
+      "vertical"
+    ],
+    "summary": ""
+  },
+  {
     "id": "95ebc2bd22c1",
     "title": "2023年第二届粤港澳大湾区（黄埔）国际算法算例大赛",
     "organizer": null,
@@ -322,6 +343,25 @@
     "summary": "Empowering Builders Through Algorand-Powered Hackathons AlgoBharat Regional Hackathon Sponsorship Program is designed to enable Web3 communities, colleges, developers and builders across India to..."
   },
   {
+    "id": "eeed81a38d64",
+    "title": "FDT·X LAB「流动世代」黑客松 2.0｜72小时跨专业共创，探索AI时代的职业新可能",
+    "organizer": "星极多模",
+    "mode": "offline",
+    "city": "杭州",
+    "status": "upcoming",
+    "deadline": null,
+    "ai_level": "core",
+    "tracks": [
+      "黑客松",
+      "AI应用",
+      "跨专业共创"
+    ],
+    "directions": [
+      "other"
+    ],
+    "summary": ""
+  },
+  {
     "id": "6d1c247e7ebf",
     "title": "GEIA具身智能创新周暨 RebuildZxGEIA黑客松|游客报名",
     "organizer": "Rebuild-Z",
@@ -354,6 +394,25 @@
     ],
     "directions": [
       "agent"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "e44428b047bc",
+    "title": "【AI新青年OPC】亦庄青客松",
+    "organizer": "极新小秘书",
+    "mode": "offline",
+    "city": "通州",
+    "status": "upcoming",
+    "deadline": null,
+    "ai_level": "core",
+    "tracks": [
+      "AI亲子体验",
+      "儿童AI创作",
+      "小游戏/小程序"
+    ],
+    "directions": [
+      "other"
     ],
     "summary": ""
   },

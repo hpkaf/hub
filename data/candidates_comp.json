@@ -168,7 +168,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/550/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 195 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 198 人"
   },
   {
     "title": "野生动物目标检测挑战赛",
@@ -186,7 +186,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 399 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 400 人"
   },
   {
     "title": "多模态感知融合增强的具身自主抓取任务挑战",
@@ -274,25 +274,6 @@
     "notes": "DataFountain · 智能算法 · 状态：OUT_SERVICE"
   },
   {
-    "title": "面向生物医学全文的特定患者表型概念识别任务-赛后评测",
-    "organizer": null,
-    "mode": null,
-    "city": null,
-    "start_date": "2026-08-20",
-    "end_date": "2027-09-30",
-    "deadline": "2026-08-19",
-    "prize": null,
-    "tracks": [
-      "‌医疗健康",
-      "自然语言处理",
-      "大语言模型"
-    ],
-    "url": "https://tianchi.aliyun.com/competition/entrance/532512",
-    "source": "tianchi",
-    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 665 支队伍"
-  },
-  {
     "title": "2026 Qoder 高校创造力大赛",
     "organizer": null,
     "mode": null,
@@ -308,7 +289,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532536",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 17441 支队伍"
+    "notes": "天池 · AI大模型赛 · 17439 支队伍"
   },
   {
     "title": "余震预测技术国际大赛",
@@ -345,7 +326,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532510",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3260 支队伍"
+    "notes": "天池 · AI大模型赛 · 3324 支队伍"
   },
   {
     "title": "2026CCKS系列赛",
@@ -400,7 +381,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532515",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 工程开发赛 · 433 支队伍"
+    "notes": "天池 · 工程开发赛 · 448 支队伍"
   },
   {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
@@ -417,7 +398,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532537",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 103 支队伍"
+    "notes": "天池 · AI大模型赛 · 157 支队伍"
   },
   {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
@@ -434,7 +415,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532538",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 55 支队伍"
+    "notes": "天池 · AI大模型赛 · 100 支队伍"
   },
   {
     "title": "资金流入流出预测-挑战Baseline",
@@ -451,7 +432,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/231573",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 日常学习赛 · 16672 支队伍"
+    "notes": "天池 · 日常学习赛 · 16731 支队伍"
   },
   {
     "title": "【打榜赛】CCL25-Eval 任务2：第三届汉语框架语义解析评测",
@@ -468,7 +449,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532338",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 740 支队伍"
+    "notes": "天池 · AI大模型赛 · 742 支队伍"
   },
   {
     "title": "CCL25-Eval 打榜赛系列赛",
@@ -485,7 +466,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/19",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3134 支队伍"
+    "notes": "天池 · AI大模型赛 · 3136 支队伍"
   },
   {
     "title": "Q力星期四",
@@ -503,6 +484,25 @@
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
     "notes": "天池 · AI大模型赛 · 471 支队伍"
+  },
+  {
+    "title": "面向生物医学全文的特定患者表型概念识别任务-赛后评测",
+    "organizer": null,
+    "mode": null,
+    "city": null,
+    "start_date": "2026-08-20",
+    "end_date": "2027-09-30",
+    "deadline": "2027-09-30",
+    "prize": null,
+    "tracks": [
+      "‌医疗健康",
+      "自然语言处理",
+      "大语言模型"
+    ],
+    "url": "https://tianchi.aliyun.com/competition/entrance/532512",
+    "source": "tianchi",
+    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
+    "notes": "天池 · AI大模型赛 · 667 支队伍"
   },
   {
     "title": "高分辨率遥感影像变电站识别挑战赛",
@@ -844,7 +844,7 @@
     "url": "https://challenge.xfyun.cn/topic/info?type=Train-pet",
     "source": "xfyun",
     "source_url": "https://challenge.xfyun.cn/competition",
-    "notes": "讯飞AI开发者大赛 · 练习赛 · 参赛团队 90"
+    "notes": "讯飞AI开发者大赛 · 练习赛 · 参赛团队 89"
   },
   {
     "title": "基于论文摘要的文本分类与关键词抽取练手赛",

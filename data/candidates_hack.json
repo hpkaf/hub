@@ -396,6 +396,25 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=Bittensor,子网原型,机制设计; 地址=报名后可查看详细地址; 状态=1"
   },
   {
+    "title": "【AI新青年OPC】亦庄青客松",
+    "organizer": "极新小秘书",
+    "mode": "offline",
+    "city": "通州",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "AI亲子体验",
+      "儿童AI创作",
+      "小游戏/小程序"
+    ],
+    "url": "https://www.huodongxing.com/event/5890557170700",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI亲子体验,儿童AI创作,小游戏/小程序; 地址=报名后可查看详细地址; 状态=1"
+  },
+  {
     "title": "GEIA具身智能创新周暨 RebuildZxGEIA黑客松|游客报名",
     "organizer": "Rebuild-Z",
     "mode": "offline",
@@ -432,6 +451,25 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=AI戏剧共创,AIGC,黑客松; 地址=光明区马术中心·骑士之家; 状态=1"
+  },
+  {
+    "title": "FDT·X LAB「流动世代」黑客松 2.0｜72小时跨专业共创，探索AI时代的职业新可能",
+    "organizer": "星极多模",
+    "mode": "offline",
+    "city": "杭州",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-20",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "黑客松",
+      "AI应用",
+      "跨专业共创"
+    ],
+    "url": "https://www.huodongxing.com/event/3890558898800",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=黑客松,AI应用,跨专业共创; 地址=报名成功后通知; 状态=1"
   },
   {
     "title": "奥林匹斯青少年AI黑客松训练营",
@@ -527,44 +565,5 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI教育,AI黑客松,编程实战; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
-    "title": "光年AI黑客松：如何做一个卖货的智能体",
-    "organizer": "光年AI",
-    "mode": "offline",
-    "city": "杭州",
-    "start_date": "2026-01-10",
-    "end_date": "2026-01-10",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI智能体",
-      "电商卖货",
-      "黑客松",
-      "AI增长"
-    ],
-    "url": "https://www.huodongxing.com/event/5840452724500",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI智能体,电商卖货,黑客松,AI增长; 地址=具体地址待定(报名成功后客服将加您统一通知); 状态=4"
-  },
-  {
-    "title": "光年AI黑客松：如何做一个卖货的智能体（跨境版）",
-    "organizer": "光年AI",
-    "mode": "offline",
-    "city": "深圳",
-    "start_date": "2026-01-17",
-    "end_date": "2026-01-17",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI智能体",
-      "跨境电商",
-      "增长黑客"
-    ],
-    "url": "https://www.huodongxing.com/event/2840597803511",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI智能体,跨境电商,增长黑客; 地址=具体地址待定(报名成功后将统一通知); 状态=4"
   }
 ]
