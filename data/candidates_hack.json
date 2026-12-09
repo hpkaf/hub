@@ -491,25 +491,6 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI,黑客松,AIGC创作; 地址=报名后可查看详细地址; 状态=4"
   },
   {
-    "title": "河南青少年AI黑客松实战营",
-    "organizer": "AI黄埔学院",
-    "mode": "offline",
-    "city": "郑州",
-    "start_date": "2026-08-22",
-    "end_date": "2026-08-23",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI黑客松",
-      "青少年编程",
-      "AI实战营"
-    ],
-    "url": "https://www.huodongxing.com/event/9873641087600",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,青少年编程,AI实战营; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
     "title": "24小时极限开发“AI黑客松助力OPC创业”",
     "organizer": "粤港澳青年创业协会",
     "mode": "offline",
@@ -565,5 +546,24 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI教育,AI黑客松,编程实战; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "河南青少年AI黑客松实战营",
+    "organizer": "AI黄埔学院",
+    "mode": "offline",
+    "city": "郑州",
+    "start_date": "2026-08-22",
+    "end_date": "2026-08-23",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "AI黑客松",
+      "青少年编程",
+      "AI实战营"
+    ],
+    "url": "https://www.huodongxing.com/event/9873641087600",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,青少年编程,AI实战营; 地址=报名后可查看详细地址; 状态=4"
   }
 ]

@@ -367,7 +367,7 @@
     "organizer": "Rebuild-Z",
     "mode": "offline",
     "city": "海淀",
-    "status": "upcoming",
+    "status": "open",
     "deadline": null,
     "ai_level": "core",
     "tracks": [
@@ -1089,21 +1089,6 @@
       "other"
     ],
     "summary": "MICCAI2026 Challenge: Generalized Analysis of Vessels in Eye Edition 2 (GAVE2)｜CV"
-  },
-  {
-    "id": "e13ec5dd29b8",
-    "title": "「相遇」主题周日黑客松｜Ship it Sunday #016",
-    "organizer": "AI Hacker House",
-    "mode": "offline",
-    "city": "上海",
-    "status": "closed",
-    "deadline": null,
-    "ai_level": "other",
-    "tracks": [],
-    "directions": [
-      "other"
-    ],
-    "summary": ""
   },
   {
     "id": "ee8e836e4cee",
