@@ -17,26 +17,6 @@
     "summary": ""
   },
   {
-    "id": "cf5b09f6b87b",
-    "title": "OpenLET 具身智能挑战赛",
-    "organizer": "开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": "2026-12-31",
-    "ai_level": "core",
-    "tracks": [
-      "机器人",
-      "工业制造",
-      "第三方竞赛"
-    ],
-    "directions": [
-      "embodied",
-      "vertical"
-    ],
-    "summary": ""
-  },
-  {
     "id": "c2e042442ff6",
     "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
     "organizer": null,
@@ -105,6 +85,26 @@
     ],
     "directions": [
       "llm"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "cf5b09f6b87b",
+    "title": "OpenLET 具身智能挑战赛",
+    "organizer": "开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
+    "mode": "online",
+    "city": null,
+    "status": "open",
+    "deadline": "2027-05-31",
+    "ai_level": "core",
+    "tracks": [
+      "机器人",
+      "工业制造",
+      "第三方竞赛"
+    ],
+    "directions": [
+      "embodied",
+      "vertical"
     ],
     "summary": ""
   },
@@ -296,7 +296,7 @@
     "tracks": [
       "Bittensor",
       "子网原型",
-      "机制设计"
+      "黑客松"
     ],
     "directions": [
       "other"
@@ -407,9 +407,9 @@
     "deadline": null,
     "ai_level": "core",
     "tracks": [
-      "AI亲子体验",
-      "儿童AI创作",
-      "小游戏/小程序"
+      "AI新青年",
+      "小游戏与动画",
+      "亦庄信创园"
     ],
     "directions": [
       "other"
@@ -528,7 +528,7 @@
     "deadline": null,
     "ai_level": "core",
     "tracks": [
-      "AI戏剧共创",
+      "AI戏剧",
       "AIGC",
       "黑客松"
     ],

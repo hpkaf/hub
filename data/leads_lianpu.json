@@ -288,5 +288,15 @@
     "status": "pending",
     "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
     "first_seen": "2026-12-02T08:04:45"
+  },
+  {
+    "title": "AI 灵感快闪营 · 智造谷共创黑客松",
+    "city": "杭州",
+    "url": "https://lianpu.com/event/ai-inspiration-popup-camp-zhitao-valley-hackathon",
+    "source": "lianpu",
+    "source_url": "https://lianpu.com/topics/hangzhou-ai",
+    "status": "pending",
+    "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
+    "first_seen": "2026-12-10T08:04:33"
   }
 ]

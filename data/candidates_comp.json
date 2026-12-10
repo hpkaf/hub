@@ -186,7 +186,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 400 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 401 人"
   },
   {
     "title": "多模态感知融合增强的具身自主抓取任务挑战",
@@ -289,7 +289,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532536",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 17438 支队伍"
+    "notes": "天池 · AI大模型赛 · 17434 支队伍"
   },
   {
     "title": "余震预测技术国际大赛",
@@ -326,7 +326,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532510",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3355 支队伍"
+    "notes": "天池 · AI大模型赛 · 3403 支队伍"
   },
   {
     "title": "2026CCKS系列赛",
@@ -365,25 +365,6 @@
     "notes": "天池 · AI大模型赛 · 1938 支队伍"
   },
   {
-    "title": "OpenLET 具身智能挑战赛",
-    "organizer": "开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
-    "mode": null,
-    "city": null,
-    "start_date": "2026-09-23",
-    "end_date": "2026-12-31",
-    "deadline": "2026-12-31",
-    "prize": "500,000元",
-    "tracks": [
-      "机器人",
-      "工业制造",
-      "第三方竞赛"
-    ],
-    "url": "https://tianchi.aliyun.com/competition/entrance/532515",
-    "source": "tianchi",
-    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 工程开发赛 · 454 支队伍"
-  },
-  {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
     "organizer": null,
     "mode": null,
@@ -398,7 +379,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532537",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 192 支队伍"
+    "notes": "天池 · AI大模型赛 · 235 支队伍"
   },
   {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
@@ -415,7 +396,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532538",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 126 支队伍"
+    "notes": "天池 · AI大模型赛 · 147 支队伍"
   },
   {
     "title": "资金流入流出预测-挑战Baseline",
@@ -432,7 +413,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/231573",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 日常学习赛 · 16754 支队伍"
+    "notes": "天池 · 日常学习赛 · 16809 支队伍"
   },
   {
     "title": "【打榜赛】CCL25-Eval 任务2：第三届汉语框架语义解析评测",
@@ -449,7 +430,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532338",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 742 支队伍"
+    "notes": "天池 · AI大模型赛 · 744 支队伍"
   },
   {
     "title": "CCL25-Eval 打榜赛系列赛",
@@ -466,7 +447,26 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/19",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3136 支队伍"
+    "notes": "天池 · AI大模型赛 · 3138 支队伍"
+  },
+  {
+    "title": "OpenLET 具身智能挑战赛",
+    "organizer": "开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
+    "mode": null,
+    "city": null,
+    "start_date": "2026-09-23",
+    "end_date": "2027-05-31",
+    "deadline": "2027-05-31",
+    "prize": "500,000元",
+    "tracks": [
+      "机器人",
+      "工业制造",
+      "第三方竞赛"
+    ],
+    "url": "https://tianchi.aliyun.com/competition/entrance/532515",
+    "source": "tianchi",
+    "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
+    "notes": "天池 · 工程开发赛 · 461 支队伍"
   },
   {
     "title": "Q力星期四",
@@ -502,7 +502,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532512",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 668 支队伍"
+    "notes": "天池 · AI大模型赛 · 673 支队伍"
   },
   {
     "title": "高分辨率遥感影像变电站识别挑战赛",

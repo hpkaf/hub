@@ -32,16 +32,6 @@
     ]
   },
   {
-    "name": "Gensyn",
-    "slug": "gensyn",
-    "cities": [],
-    "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：Agent Arena Competition: Evidence Mining，报名截止 2026-11-25。",
-    "events": [
-      "17ce50173bb1"
-    ]
-  },
-  {
     "name": "HackQuest",
     "slug": "hackquest",
     "cities": [
@@ -142,7 +132,7 @@
     "slug": "openlet",
     "cities": [],
     "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：OpenLET 具身智能挑战赛，报名截止 2026-12-31。",
+    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：OpenLET 具身智能挑战赛，报名截止 2027-05-31。",
     "events": [
       "cf5b09f6b87b"
     ]
@@ -266,6 +256,16 @@
     "intro": "AI Hacker House 与 Hi3D 联合组织的 AI 黑客松与社区活动。",
     "events": [
       "3d0e7fb3cd2f"
+    ]
+  },
+  {
+    "name": "Gensyn",
+    "slug": "gensyn",
+    "cities": [],
+    "website": "",
+    "intro": "已收录 1 场 AI 赛事（在架 0 / 往届 1），形式：线上；最近一场：Agent Arena Competition: Evidence Mining，报名截止 2026-11-25。",
+    "events": [
+      "17ce50173bb1"
     ]
   },
   {

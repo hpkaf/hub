@@ -5,20 +5,13 @@
     <link>https://race.howfun.cn/</link>
     <description>每一场都经过人工核验：官方链接、报名截止、线上 / 线下，点开就能报名。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:03:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:05:34 +0000</lastBuildDate>
     <item>
       <title>2026 高德空间智能开发者大赛正式开启！</title>
       <link>https://race.howfun.cn/race/d58263384dac.html</link>
       <guid isPermaLink="false">d58263384dac</guid>
       <pubDate>Sat, 28 Nov 2026 08:04:23 +0800</pubDate>
       <description>报名中 · 截止 2026-12-27 · https://modelscope.cn/events/444/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list</description>
-    </item>
-    <item>
-      <title>OpenLET 具身智能挑战赛</title>
-      <link>https://race.howfun.cn/race/cf5b09f6b87b.html</link>
-      <guid isPermaLink="false">cf5b09f6b87b</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>报名中 · 开放原子开源基金会丨OpenLET 具身智能开源数据集社区 · 截止 2026-12-31 · https://tianchi.aliyun.com/competition/entrance/532515</description>
     </item>
     <item>
       <title>知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解</title>
@@ -47,6 +40,13 @@
       <guid isPermaLink="false">1811bbe1bd7d</guid>
       <pubDate>Tue, 01 Dec 2026 08:05:44 +0800</pubDate>
       <description>报名中 · 截止 2027-02-15 · https://tianchi.aliyun.com/competition/entrance/532537</description>
+    </item>
+    <item>
+      <title>OpenLET 具身智能挑战赛</title>
+      <link>https://race.howfun.cn/race/cf5b09f6b87b.html</link>
+      <guid isPermaLink="false">cf5b09f6b87b</guid>
+      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
+      <description>报名中 · 开放原子开源基金会丨OpenLET 具身智能开源数据集社区 · 截止 2027-05-31 · https://tianchi.aliyun.com/competition/entrance/532515</description>
     </item>
     <item>
       <title>面向生物医学全文的特定患者表型概念识别任务-赛后评测</title>

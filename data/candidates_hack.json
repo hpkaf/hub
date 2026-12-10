@@ -388,12 +388,12 @@
     "tracks": [
       "Bittensor",
       "子网原型",
-      "机制设计"
+      "黑客松"
     ],
     "url": "https://www.huodongxing.com/event/1889594556200",
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=Bittensor,子网原型,机制设计; 地址=报名后可查看详细地址; 状态=1"
+    "notes": "活动行详情内嵌 ativityJson; 标签=Bittensor,子网原型,黑客松; 地址=报名后可查看详细地址; 状态=1"
   },
   {
     "title": "【AI新青年OPC】亦庄青客松",
@@ -405,14 +405,14 @@
     "deadline": null,
     "prize": null,
     "tracks": [
-      "AI亲子体验",
-      "儿童AI创作",
-      "小游戏/小程序"
+      "AI新青年",
+      "小游戏与动画",
+      "亦庄信创园"
     ],
     "url": "https://www.huodongxing.com/event/5890557170700",
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI亲子体验,儿童AI创作,小游戏/小程序; 地址=报名后可查看详细地址; 状态=1"
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI新青年,小游戏与动画,亦庄信创园; 地址=报名后可查看详细地址; 状态=1"
   },
   {
     "title": "GEIA具身智能创新周暨 RebuildZxGEIA黑客松|游客报名",
@@ -443,14 +443,14 @@
     "deadline": null,
     "prize": null,
     "tracks": [
-      "AI戏剧共创",
+      "AI戏剧",
       "AIGC",
       "黑客松"
     ],
     "url": "https://www.huodongxing.com/event/6887876169600",
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI戏剧共创,AIGC,黑客松; 地址=光明区马术中心·骑士之家; 状态=1"
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI戏剧,AIGC,黑客松; 地址=光明区马术中心·骑士之家; 状态=1"
   },
   {
     "title": "FDT·X LAB「流动世代」黑客松 2.0｜72小时跨专业共创，探索AI时代的职业新可能",
