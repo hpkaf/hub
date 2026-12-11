@@ -44,18 +44,6 @@
     ]
   },
   {
-    "name": "Rebuild-Z",
-    "slug": "rebuild-z",
-    "cities": [
-      "海淀"
-    ],
-    "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线下；最近一场：GEIA具身智能创新周暨 RebuildZxGEIA黑客松|游客报名。",
-    "events": [
-      "6d1c247e7ebf"
-    ]
-  },
-  {
     "name": "Rokid 乐奇（灵伴科技）",
     "slug": "rokid",
     "cities": [],
@@ -138,15 +126,15 @@
     ]
   },
   {
-    "name": "星极多模",
-    "slug": "org-801a7002",
+    "name": "早树VC",
+    "slug": "org-960e473f",
     "cities": [
-      "杭州"
+      "朝阳"
     ],
     "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线下；最近一场：FDT·X LAB「流动世代」黑客松 2.0｜72小时跨专业共创，探索AI时代的职业新可能。",
+    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线下；最近一场：奥林匹斯青少年AI黑客松活动。",
     "events": [
-      "eeed81a38d64"
+      "b35ca2ba7b8e"
     ]
   },
   {

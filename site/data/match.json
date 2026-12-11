@@ -343,44 +343,6 @@
     "summary": "Empowering Builders Through Algorand-Powered Hackathons AlgoBharat Regional Hackathon Sponsorship Program is designed to enable Web3 communities, colleges, developers and builders across India to..."
   },
   {
-    "id": "eeed81a38d64",
-    "title": "FDT·X LAB「流动世代」黑客松 2.0｜72小时跨专业共创，探索AI时代的职业新可能",
-    "organizer": "星极多模",
-    "mode": "offline",
-    "city": "杭州",
-    "status": "upcoming",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "黑客松",
-      "AI应用",
-      "跨专业共创"
-    ],
-    "directions": [
-      "other"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "6d1c247e7ebf",
-    "title": "GEIA具身智能创新周暨 RebuildZxGEIA黑客松|游客报名",
-    "organizer": "Rebuild-Z",
-    "mode": "offline",
-    "city": "海淀",
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "具身智能",
-      "人形机器人",
-      "黑客松"
-    ],
-    "directions": [
-      "embodied"
-    ],
-    "summary": ""
-  },
-  {
     "id": "57507797734e",
     "title": "Terminal 3 Build+Scale Agent Micro Grant",
     "organizer": "Terminal 3",
@@ -517,6 +479,25 @@
       "agent"
     ],
     "summary": "天工计划·鸿蒙智能体开发者激励（下称“计划”或“天工计划”）是由华为发起的开发者支持项目，旨在鼓励开发者参与AI生态创新，推动鸿蒙AI生态的建设和繁荣发展。"
+  },
+  {
+    "id": "b35ca2ba7b8e",
+    "title": "奥林匹斯青少年AI黑客松活动",
+    "organizer": "早树VC",
+    "mode": "offline",
+    "city": "朝阳",
+    "status": "upcoming",
+    "deadline": null,
+    "ai_level": "core",
+    "tracks": [
+      "AI黑客松",
+      "AIGC创客营",
+      "科技特长生"
+    ],
+    "directions": [
+      "aigc"
+    ],
+    "summary": ""
   },
   {
     "id": "7461baf67a94",
