@@ -300,47 +300,6 @@
     "notes": "入口=mobile-ua；搜狗文章跳转链未能还原真实 mp.weixin 地址（no-article-url，反爬）；url 为搜索页链接；微信文章发布日=2023-05-08；摘要：原帖地址:https://twitter.com/FinanceYF5/status/1655283124237131776【 旧金山最大规模AI黑客松LabL"
   },
   {
-    "title": "Aevum Builder Challenge #1",
-    "organizer": "QDay",
-    "mode": "online",
-    "city": null,
-    "start_date": "2026-11-04",
-    "end_date": "2026-12-11",
-    "deadline": "2026-11-16",
-    "prize": "1500 USD",
-    "tracks": [
-      "Invoice Payments",
-      "Payroll and Vesting",
-      "Crowdfunding",
-      "Confirmation of Payee",
-      "Decentralized Payments",
-      "Digital Ownership",
-      "Native AI Assistants",
-      "Open Innovation"
-    ],
-    "url": "https://dorahacks.io/hackathon/qday",
-    "source": "dorahacks",
-    "source_url": "https://dorahacks.io/hackathon",
-    "notes": "DoraHacks API: tags=AI,Stablecoin,Payments,Post-Quantum; ecosystem=Solidity,Foundry"
-  },
-  {
-    "title": "Agent Arena Competition: Evidence Mining",
-    "organizer": "Gensyn",
-    "mode": "online",
-    "city": null,
-    "start_date": "2026-11-13",
-    "end_date": "2026-12-11",
-    "deadline": "2026-11-25",
-    "prize": "7250 USD",
-    "tracks": [
-      "Evidence Mining Agents"
-    ],
-    "url": "https://dorahacks.io/hackathon/delphi-agent-competition2",
-    "source": "dorahacks",
-    "source_url": "https://dorahacks.io/hackathon",
-    "notes": "DoraHacks API: tags=AI Agents,Prediction Markets,Blockchain,forecasting; ecosystem=Delphi,Gensyn"
-  },
-  {
     "title": "Stellar Hacks: Full Orbit",
     "organizer": "Stellar Development Foundation",
     "mode": "online",
@@ -470,25 +429,6 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=AI戏剧,AIGC,黑客松; 地址=光明区马术中心·骑士之家; 状态=1"
   },
   {
-    "title": "奥林匹斯青少年AI黑客松训练营",
-    "organizer": "小威鸽",
-    "mode": "offline",
-    "city": "徐汇",
-    "start_date": "2026-11-21",
-    "end_date": "2026-11-21",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "青少年AI",
-      "黑客松",
-      "AIGC创作"
-    ],
-    "url": "https://www.huodongxing.com/event/7887844421000",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI,黑客松,AIGC创作; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
     "title": "河南青少年AI黑客松实战营",
     "organizer": "AI黄埔学院",
     "mode": "offline",
@@ -506,6 +446,25 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,青少年编程,AI实战营; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "奥林匹斯青少年AI黑客松训练营",
+    "organizer": "小威鸽",
+    "mode": "offline",
+    "city": "徐汇",
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-21",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "青少年AI",
+      "黑客松",
+      "AIGC创作"
+    ],
+    "url": "https://www.huodongxing.com/event/7887844421000",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI,黑客松,AIGC创作; 地址=报名后可查看详细地址; 状态=4"
   },
   {
     "title": "24小时极限开发“AI黑客松助力OPC创业”",

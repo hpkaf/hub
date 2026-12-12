@@ -365,7 +365,7 @@
     "organizer": "极新小秘书",
     "mode": "offline",
     "city": "通州",
-    "status": "upcoming",
+    "status": "open",
     "deadline": null,
     "ai_level": "core",
     "tracks": [
@@ -881,30 +881,6 @@
     "summary": ""
   },
   {
-    "id": "878465bc4362",
-    "title": "Aevum Builder Challenge #1",
-    "organizer": "QDay",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-11-16",
-    "ai_level": "track",
-    "tracks": [
-      "Invoice Payments",
-      "Payroll and Vesting",
-      "Crowdfunding",
-      "Confirmation of Payee",
-      "Decentralized Payments",
-      "Digital Ownership",
-      "Native AI Assistants",
-      "Open Innovation"
-    ],
-    "directions": [
-      "other"
-    ],
-    "summary": "Introduction Aevum Builder Challenge 1 is a free, online hackathon for developers worldwide. Builders are challenged to ship practical stablecoin payment related applications on the Aevum testnet..."
-  },
-  {
     "id": "625b5a71ebac",
     "title": "全新升级！第二届具亮计划·全球具身智能黑客松",
     "organizer": "具亮计划",
@@ -940,23 +916,6 @@
     ],
     "directions": [
       "aigc"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "17ce50173bb1",
-    "title": "Agent Arena Competition: Evidence Mining",
-    "organizer": "Gensyn",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-11-25",
-    "ai_level": "core",
-    "tracks": [
-      "Evidence Mining Agents"
-    ],
-    "directions": [
-      "agent"
     ],
     "summary": ""
   },
