@@ -290,7 +290,7 @@
     "organizer": "HackQuest",
     "mode": "offline",
     "city": "深圳",
-    "status": "upcoming",
+    "status": "open",
     "deadline": null,
     "ai_level": "core",
     "tracks": [
@@ -356,25 +356,6 @@
     ],
     "directions": [
       "agent"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "e44428b047bc",
-    "title": "【AI新青年OPC】亦庄青客松",
-    "organizer": "极新小秘书",
-    "mode": "offline",
-    "city": "通州",
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "AI新青年",
-      "小游戏与动画",
-      "亦庄信创园"
-    ],
-    "directions": [
-      "other"
     ],
     "summary": ""
   },
@@ -486,7 +467,7 @@
     "organizer": "早树VC",
     "mode": "offline",
     "city": "朝阳",
-    "status": "upcoming",
+    "status": "open",
     "deadline": null,
     "ai_level": "core",
     "tracks": [

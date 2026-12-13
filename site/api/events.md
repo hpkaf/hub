@@ -1,7 +1,7 @@
 # AI 赛事雷达 · 赛事清单
 
-> 更新：2026-12-12 08:03（构建时间，Asia/Shanghai）
-> 共 57 条（在架 + 近 90 天）；报名/奖金以主办方官方页为准。
+> 更新：2026-12-13 08:04（构建时间，Asia/Shanghai）
+> 共 56 条（在架 + 近 90 天）；报名/奖金以主办方官方页为准。
 > JSON: https://race.howfun.cn/api/events.json · 许可: CC BY 4.0
 
 ## 2026 高德空间智能开发者大赛正式开启！
@@ -55,7 +55,7 @@
 ## 2023年第二届粤港澳大湾区（黄埔）国际算法算例大赛
 - 状态: 待确认 | AI: other
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-12
+- 截止: 待确认 | 比赛: ? → 2026-12-13
 - 奖金: ￥10,000,000
 - 报名: https://www.heywhale.com/u/heywhale_comp
 
@@ -113,7 +113,7 @@
 - 报名: https://tianchi.aliyun.com/specials/promotion/ai2026
 
 ## 2W奖金池 | 10小时AI黑客松@muShenzhen
-- 状态: 即将开始 | AI: core
+- 状态: 报名中 | AI: core
 - 形式: 线下 · 深圳
 - 截止: 2026-12-13 | 比赛: 2026-12-13 → 2026-12-13
 - 报名: https://www.huodongxing.com/event/1889594556200
@@ -138,12 +138,6 @@
 - 奖金: 1800 USD
 - 报名: https://dorahacks.io/hackathon/t3-build-scale-grant
 
-## 【AI新青年OPC】亦庄青客松
-- 状态: 报名中 | AI: core
-- 形式: 线下 · 通州
-- 截止: 2026-12-12 | 比赛: 2026-12-12 → 2026-12-12
-- 报名: https://www.huodongxing.com/event/5890557170700
-
 ## 东莞市2025年工业AI应用创新挑战“百景大赛”
 - 状态: 报名中 | AI: core
 - 形式: 待确认
@@ -154,14 +148,14 @@
 ## 中国气象服务协会首届青年AI气象应用创意作品征集与交流主题活动
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-12
+- 截止: 待确认 | 比赛: ? → 2026-12-13
 - 奖金: ￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化
 - 报名: http://activity.chinamsa.org/youthCreate/home
 
 ## 人工智能气象预报大模型示范计划（AIM-FDP）
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-12
+- 截止: 待确认 | 比赛: ? → 2026-12-13
 - 奖金: 国家气象部门合作机会
 - 报名: http://aimfdp.nmc.cn/
 
@@ -187,7 +181,7 @@
 - 报名: https://developer.huawei.com/consumer/cn/activity/incentive/ai
 
 ## 奥林匹斯青少年AI黑客松活动
-- 状态: 即将开始 | AI: core
+- 状态: 报名中 | AI: core
 - 形式: 线下 · 朝阳
 - 截止: 2026-12-13 | 比赛: 2026-12-13 → 2026-12-13
 - 报名: https://www.huodongxing.com/event/1890916177000
