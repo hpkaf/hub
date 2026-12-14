@@ -285,25 +285,6 @@
     "summary": "2026阿里云Data+AI工程师全球大奖赛，是由阿里云主办、NVIDIA协办，阿里云大数据AI平台联合天池平台共同承办的高规格、工业级Data+AI融合创新赛事。大赛主题为“寻找AI全能王”，面向全球高校学生、企业开发者及科研团队开展。"
   },
   {
-    "id": "a03cf4b9cd2f",
-    "title": "2W奖金池 | 10小时AI黑客松@muShenzhen",
-    "organizer": "HackQuest",
-    "mode": "offline",
-    "city": "深圳",
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "Bittensor",
-      "子网原型",
-      "黑客松"
-    ],
-    "directions": [
-      "other"
-    ],
-    "summary": ""
-  },
-  {
     "id": "459842ff0003",
     "title": "AFAC2026金融智能创新大赛",
     "organizer": "蚂蚁集团",
@@ -460,25 +441,6 @@
       "agent"
     ],
     "summary": "天工计划·鸿蒙智能体开发者激励（下称“计划”或“天工计划”）是由华为发起的开发者支持项目，旨在鼓励开发者参与AI生态创新，推动鸿蒙AI生态的建设和繁荣发展。"
-  },
-  {
-    "id": "b35ca2ba7b8e",
-    "title": "奥林匹斯青少年AI黑客松活动",
-    "organizer": "早树VC",
-    "mode": "offline",
-    "city": "朝阳",
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "AI黑客松",
-      "AIGC创客营",
-      "科技特长生"
-    ],
-    "directions": [
-      "aigc"
-    ],
-    "summary": ""
   },
   {
     "id": "7461baf67a94",
@@ -995,6 +957,25 @@
     "summary": ""
   },
   {
+    "id": "a03cf4b9cd2f",
+    "title": "2W奖金池 | 10小时AI黑客松@muShenzhen",
+    "organizer": "HackQuest",
+    "mode": "offline",
+    "city": "深圳",
+    "status": "closed",
+    "deadline": null,
+    "ai_level": "core",
+    "tracks": [
+      "Bittensor",
+      "子网原型",
+      "黑客松"
+    ],
+    "directions": [
+      "other"
+    ],
+    "summary": ""
+  },
+  {
     "id": "ea6b6bc9088d",
     "title": "MICCAI2026 Challenge: GAVE2",
     "organizer": null,
@@ -1029,5 +1010,24 @@
       "vertical"
     ],
     "summary": "华硕 A+ 青年 Creator Lab 正式开启报名！这是一场专为年轻人打造的 48 小时 AI 创作实验，旨在通过 AI 技术让创造变得触手可及，将灵感转化为现实。 无论你是技术玩家，还是来自设计、商科、传媒、法律、医学等不同专业的学生，都可以参与其中。你可以带着成熟的 De"
+  },
+  {
+    "id": "b35ca2ba7b8e",
+    "title": "奥林匹斯青少年AI黑客松活动",
+    "organizer": "早树VC",
+    "mode": "offline",
+    "city": "朝阳",
+    "status": "closed",
+    "deadline": null,
+    "ai_level": "core",
+    "tracks": [
+      "AI黑客松",
+      "AIGC创客营",
+      "科技特长生"
+    ],
+    "directions": [
+      "aigc"
+    ],
+    "summary": ""
   }
 ]

@@ -1,6 +1,6 @@
 # AI 赛事雷达 · 赛事清单
 
-> 更新：2026-12-13 08:04（构建时间，Asia/Shanghai）
+> 更新：2026-12-14 08:02（构建时间，Asia/Shanghai）
 > 共 56 条（在架 + 近 90 天）；报名/奖金以主办方官方页为准。
 > JSON: https://race.howfun.cn/api/events.json · 许可: CC BY 4.0
 
@@ -55,7 +55,7 @@
 ## 2023年第二届粤港澳大湾区（黄埔）国际算法算例大赛
 - 状态: 待确认 | AI: other
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-13
+- 截止: 待确认 | 比赛: ? → 2026-12-14
 - 奖金: ￥10,000,000
 - 报名: https://www.heywhale.com/u/heywhale_comp
 
@@ -112,12 +112,6 @@
 - 截止: 待确认 | 比赛: ? → ?
 - 报名: https://tianchi.aliyun.com/specials/promotion/ai2026
 
-## 2W奖金池 | 10小时AI黑客松@muShenzhen
-- 状态: 报名中 | AI: core
-- 形式: 线下 · 深圳
-- 截止: 2026-12-13 | 比赛: 2026-12-13 → 2026-12-13
-- 报名: https://www.huodongxing.com/event/1889594556200
-
 ## AFAC2026金融智能创新大赛
 - 状态: 待确认 | AI: other
 - 形式: 线上
@@ -148,14 +142,14 @@
 ## 中国气象服务协会首届青年AI气象应用创意作品征集与交流主题活动
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-13
+- 截止: 待确认 | 比赛: ? → 2026-12-14
 - 奖金: ￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化
 - 报名: http://activity.chinamsa.org/youthCreate/home
 
 ## 人工智能气象预报大模型示范计划（AIM-FDP）
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-13
+- 截止: 待确认 | 比赛: ? → 2026-12-14
 - 奖金: 国家气象部门合作机会
 - 报名: http://aimfdp.nmc.cn/
 
@@ -179,12 +173,6 @@
 - 截止: 待确认 | 比赛: ? → ?
 - 奖金: 开发者激励金
 - 报名: https://developer.huawei.com/consumer/cn/activity/incentive/ai
-
-## 奥林匹斯青少年AI黑客松活动
-- 状态: 报名中 | AI: core
-- 形式: 线下 · 朝阳
-- 截止: 2026-12-13 | 比赛: 2026-12-13 → 2026-12-13
-- 报名: https://www.huodongxing.com/event/1890916177000
 
 ## 深圳第四届湾区青年戏剧季·AI戏剧共创营·戏剧季黑客松
 - 状态: 报名中 | AI: core
@@ -372,6 +360,12 @@
 - 奖金: 总奖金池 ¥120,000（一等奖 ¥30,000）
 - 报名: https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3
 
+## 2W奖金池 | 10小时AI黑客松@muShenzhen
+- 状态: 已截止 | AI: core
+- 形式: 线下 · 深圳
+- 截止: 2026-12-13 | 比赛: 2026-12-13 → 2026-12-13
+- 报名: https://www.huodongxing.com/event/1889594556200
+
 ## MICCAI2026 Challenge: GAVE2
 - 状态: 已截止 | AI: core
 - 形式: 线上
@@ -384,4 +378,10 @@
 - 形式: 线下
 - 截止: 2026-11-21 | 比赛: 2026-11-21 → 2026-11-22
 - 报名: https://events.waytoagi.com/events/%E5%8D%8E%E7%A1%95-a-%E9%9D%92%E5%B9%B4-creator-lab-e_c2f243437e
+
+## 奥林匹斯青少年AI黑客松活动
+- 状态: 已截止 | AI: core
+- 形式: 线下 · 朝阳
+- 截止: 2026-12-13 | 比赛: 2026-12-13 → 2026-12-13
+- 报名: https://www.huodongxing.com/event/1890916177000
 
