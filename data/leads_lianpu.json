@@ -298,5 +298,15 @@
     "status": "pending",
     "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
     "first_seen": "2026-12-10T08:04:33"
+  },
+  {
+    "title": "百度 AI 互动内容黑客松 · 高校联赛 | 北京",
+    "city": "北京",
+    "url": "https://lianpu.com/event/bai-du-ai-hu-dong-nei-rong-hei-ke-song-gao-xiao-lian-sai-bei",
+    "source": "lianpu",
+    "source_url": "https://lianpu.com/topics/beijing-ai",
+    "status": "pending",
+    "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
+    "first_seen": "2026-12-15T08:01:44"
   }
 ]

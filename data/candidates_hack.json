@@ -370,25 +370,6 @@
     "notes": "DoraHacks API: tags=Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare; ecosystem=Generative AI,Voice AI,Healthcare,Blockchain,AI"
   },
   {
-    "title": "深圳第四届湾区青年戏剧季·AI戏剧共创营·戏剧季黑客松",
-    "organizer": "图灵造物",
-    "mode": "offline",
-    "city": "深圳",
-    "start_date": "2026-11-19",
-    "end_date": "2026-12-29",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI戏剧",
-      "AIGC",
-      "黑客松"
-    ],
-    "url": "https://www.huodongxing.com/event/6887876169600",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI戏剧,AIGC,黑客松; 地址=光明区马术中心·骑士之家; 状态=1"
-  },
-  {
     "title": "奥林匹斯青少年AI黑客松活动",
     "organizer": "早树VC",
     "mode": "offline",
@@ -406,101 +387,6 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,AIGC创客营,科技特长生; 地址=甜水园奥林匹斯发展中心; 状态=4"
-  },
-  {
-    "title": "奥林匹斯青少年AI黑客松训练营",
-    "organizer": "小威鸽",
-    "mode": "offline",
-    "city": "徐汇",
-    "start_date": "2026-11-21",
-    "end_date": "2026-11-21",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "青少年AI",
-      "黑客松",
-      "AIGC创作"
-    ],
-    "url": "https://www.huodongxing.com/event/7887844421000",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI,黑客松,AIGC创作; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
-    "title": "河南青少年AI黑客松实战营",
-    "organizer": "AI黄埔学院",
-    "mode": "offline",
-    "city": "郑州",
-    "start_date": "2026-08-22",
-    "end_date": "2026-08-23",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI黑客松",
-      "青少年编程",
-      "AI实战营"
-    ],
-    "url": "https://www.huodongxing.com/event/9873641087600",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,青少年编程,AI实战营; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
-    "title": "24小时极限开发“AI黑客松助力OPC创业”",
-    "organizer": "粤港澳青年创业协会",
-    "mode": "offline",
-    "city": "深圳",
-    "start_date": "2026-05-09",
-    "end_date": "2026-05-30",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "黑客松",
-      "OpenClaw",
-      "融资路演"
-    ],
-    "url": "https://www.huodongxing.com/event/8855896848300",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=黑客松,OpenClaw,融资路演; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
-    "title": "晋阳星途·青少年AI黑客松",
-    "organizer": "AI黄埔学院",
-    "mode": "offline",
-    "city": "太原",
-    "start_date": "2026-07-11",
-    "end_date": "2026-07-12",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "青少年编程",
-      "黑客松",
-      "AI实战营"
-    ],
-    "url": "https://www.huodongxing.com/event/1866531327000",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=青少年编程,黑客松,AI实战营; 地址=报名后可查看详细地址; 状态=4"
-  },
-  {
-    "title": "太原青少年AI黑客松实战营",
-    "organizer": "AI黄埔学院",
-    "mode": "offline",
-    "city": "太原",
-    "start_date": "2026-08-09",
-    "end_date": "2026-08-10",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "青少年AI教育",
-      "AI黑客松",
-      "编程实战"
-    ],
-    "url": "https://www.huodongxing.com/event/7872142455800",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI教育,AI黑客松,编程实战; 地址=报名后可查看详细地址; 状态=4"
   },
   {
     "title": "2W奖金池 | 10小时AI黑客松@muShenzhen",
@@ -522,42 +408,155 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=Bittensor,子网原型,黑客松; 地址=报名后可查看详细地址; 状态=4"
   },
   {
-    "title": "光年AI黑客松：如何做一个卖货的智能体",
-    "organizer": "光年AI",
+    "title": "奥林匹斯青少年AI黑客松训练营",
+    "organizer": "小威鸽",
     "mode": "offline",
-    "city": "杭州",
-    "start_date": "2026-01-10",
-    "end_date": "2026-01-10",
+    "city": "徐汇",
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-21",
     "deadline": null,
     "prize": null,
     "tracks": [
-      "AI智能体",
-      "电商卖货",
+      "青少年AI",
       "黑客松",
-      "AI增长"
+      "AIGC创作"
     ],
-    "url": "https://www.huodongxing.com/event/5840452724500",
+    "url": "https://www.huodongxing.com/event/7887844421000",
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI智能体,电商卖货,黑客松,AI增长; 地址=具体地址待定(报名成功后客服将加您统一通知); 状态=4"
+    "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI,黑客松,AIGC创作; 地址=报名后可查看详细地址; 状态=4"
   },
   {
-    "title": "光年AI黑客松：如何做一个卖货的智能体（跨境版）",
-    "organizer": "光年AI",
+    "title": "深圳第四届湾区青年戏剧季·AI戏剧共创营·戏剧季黑客松",
+    "organizer": "图灵造物",
     "mode": "offline",
     "city": "深圳",
-    "start_date": "2026-01-17",
-    "end_date": "2026-01-17",
+    "start_date": "2026-11-19",
+    "end_date": "2026-12-29",
     "deadline": null,
     "prize": null,
     "tracks": [
-      "AI智能体",
-      "跨境电商",
-      "增长黑客"
+      "AI戏剧",
+      "AIGC",
+      "黑客松"
     ],
-    "url": "https://www.huodongxing.com/event/2840597803511",
+    "url": "https://www.huodongxing.com/event/6887876169600",
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI智能体,跨境电商,增长黑客; 地址=具体地址待定(报名成功后将统一通知); 状态=4"
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI戏剧,AIGC,黑客松; 地址=光明区马术中心·骑士之家; 状态=1"
+  },
+  {
+    "title": "河南青少年AI黑客松实战营",
+    "organizer": "AI黄埔学院",
+    "mode": "offline",
+    "city": "郑州",
+    "start_date": "2026-08-22",
+    "end_date": "2026-08-23",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "AI黑客松",
+      "青少年编程",
+      "AI实战营"
+    ],
+    "url": "https://www.huodongxing.com/event/9873641087600",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,青少年编程,AI实战营; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "太原青少年AI黑客松实战营",
+    "organizer": "AI黄埔学院",
+    "mode": "offline",
+    "city": "太原",
+    "start_date": "2026-08-09",
+    "end_date": "2026-08-10",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "青少年AI教育",
+      "AI黑客松",
+      "编程实战"
+    ],
+    "url": "https://www.huodongxing.com/event/7872142455800",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI教育,AI黑客松,编程实战; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "晋阳星途·青少年AI黑客松",
+    "organizer": "AI黄埔学院",
+    "mode": "offline",
+    "city": "太原",
+    "start_date": "2026-07-11",
+    "end_date": "2026-07-12",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "青少年编程",
+      "黑客松",
+      "AI实战营"
+    ],
+    "url": "https://www.huodongxing.com/event/1866531327000",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=青少年编程,黑客松,AI实战营; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "AI 黑客松大赛・路演专场｜OPC 圈 AI OPC 项目路演评比・开放交流",
+    "organizer": "企划人",
+    "mode": "offline",
+    "city": "长宁",
+    "start_date": "2026-10-24",
+    "end_date": "2026-10-31",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "OPC",
+      "一人公司",
+      "项目路演"
+    ],
+    "url": "https://www.huodongxing.com/event/3883116889800",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=OPC,一人公司,项目路演; 地址=法华镇路453号; 状态=4"
+  },
+  {
+    "title": "24小时极限开发“AI黑客松助力OPC创业”",
+    "organizer": "粤港澳青年创业协会",
+    "mode": "offline",
+    "city": "深圳",
+    "start_date": "2026-05-09",
+    "end_date": "2026-05-30",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "黑客松",
+      "OpenClaw",
+      "融资路演"
+    ],
+    "url": "https://www.huodongxing.com/event/8855896848300",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=黑客松,OpenClaw,融资路演; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "MoonStone DreamUP AI 黑客松开放日｜ AI 软件、硬件项目现场摆摊 + 路演对决 · 免费围观",
+    "organizer": "北京砾石进化信息技术有限责任公司",
+    "mode": "offline",
+    "city": "浦东",
+    "start_date": "2026-10-25",
+    "end_date": "2026-10-25",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "AI黑客松",
+      "软硬件项目",
+      "路演总决赛"
+    ],
+    "url": "https://www.huodongxing.com/event/4883869451600",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,软硬件项目,路演总决赛; 地址=ai应用商店(张江人工智能创新小镇) - 浦东新区海科路1650号; 状态=4"
   }
 ]

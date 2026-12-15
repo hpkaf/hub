@@ -1,22 +1,5 @@
 [
   {
-    "id": "d58263384dac",
-    "title": "2026 高德空间智能开发者大赛正式开启！",
-    "organizer": null,
-    "mode": null,
-    "city": null,
-    "status": "open",
-    "deadline": "2026-12-27",
-    "ai_level": "other",
-    "tracks": [
-      "应用开发赛"
-    ],
-    "directions": [
-      "other"
-    ],
-    "summary": ""
-  },
-  {
     "id": "c2e042442ff6",
     "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
     "organizer": null,
@@ -32,6 +15,24 @@
     "directions": [
       "llm",
       "multimodal"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "47353facaba3",
+    "title": "魔搭 AI 公开赛2027",
+    "organizer": null,
+    "mode": null,
+    "city": null,
+    "status": "open",
+    "deadline": "2027-01-10",
+    "ai_level": "core",
+    "tracks": [
+      "黑客松"
+    ],
+    "directions": [
+      "llm",
+      "open"
     ],
     "summary": ""
   },
@@ -863,25 +864,6 @@
     "summary": ""
   },
   {
-    "id": "c6d27accef22",
-    "title": "2026 Qoder 高校创造力大赛",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-11-30",
-    "ai_level": "platform",
-    "tracks": [
-      "信息技术",
-      "教育"
-    ],
-    "directions": [
-      "llm",
-      "vertical"
-    ],
-    "summary": ""
-  },
-  {
     "id": "1fe2ff118454",
     "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
     "organizer": "地瓜机器人",
@@ -976,6 +958,25 @@
     "summary": ""
   },
   {
+    "id": "041914cf0696",
+    "title": "AI 黑客松大赛・路演专场｜OPC 圈 AI OPC 项目路演评比・开放交流",
+    "organizer": "企划人",
+    "mode": "offline",
+    "city": "长宁",
+    "status": "closed",
+    "deadline": null,
+    "ai_level": "core",
+    "tracks": [
+      "OPC",
+      "一人公司",
+      "项目路演"
+    ],
+    "directions": [
+      "other"
+    ],
+    "summary": ""
+  },
+  {
     "id": "ea6b6bc9088d",
     "title": "MICCAI2026 Challenge: GAVE2",
     "organizer": null,
@@ -991,6 +992,25 @@
       "other"
     ],
     "summary": "MICCAI2026 Challenge: Generalized Analysis of Vessels in Eye Edition 2 (GAVE2)｜CV"
+  },
+  {
+    "id": "fd3fe1189857",
+    "title": "MoonStone DreamUP AI 黑客松开放日｜ AI 软件、硬件项目现场摆摊 + 路演对决 · 免费围观",
+    "organizer": "北京砾石进化信息技术有限责任公司",
+    "mode": "offline",
+    "city": "浦东",
+    "status": "closed",
+    "deadline": null,
+    "ai_level": "core",
+    "tracks": [
+      "AI黑客松",
+      "软硬件项目",
+      "路演总决赛"
+    ],
+    "directions": [
+      "other"
+    ],
+    "summary": ""
   },
   {
     "id": "ee8e836e4cee",
