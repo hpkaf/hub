@@ -308,5 +308,15 @@
     "status": "pending",
     "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
     "first_seen": "2026-12-15T08:01:44"
+  },
+  {
+    "title": "AI 闹奇想黑客松游戏特别赛",
+    "city": "北京",
+    "url": "https://lianpu.com/event/ai-nao-qixiang-hackathon-game",
+    "source": "lianpu",
+    "source_url": "https://lianpu.com/topics/beijing-ai",
+    "status": "pending",
+    "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
+    "first_seen": "2026-12-16T08:01:37"
   }
 ]

@@ -11,17 +11,6 @@
     ]
   },
   {
-    "name": "支付宝",
-    "slug": "alipay",
-    "cities": [],
-    "website": "https://www.alipay.com",
-    "intro": "支付宝是蚂蚁集团旗下的数字支付与生活服务平台，主办 AI 付 PAYATHON、智能体涌现奖等赛事。",
-    "events": [
-      "0f21cf92282d",
-      "c23a3e9cad51"
-    ]
-  },
-  {
     "name": "Algorand",
     "slug": "algorand",
     "cities": [],
@@ -178,16 +167,6 @@
     ]
   },
   {
-    "name": "魔搭社区（ModelScope）",
-    "slug": "modelscope",
-    "cities": [],
-    "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期，报名截止 2026-12-01。",
-    "events": [
-      "72fe5f5ee153"
-    ]
-  },
-  {
     "name": "中国农业大学",
     "slug": "cau",
     "cities": [],
@@ -210,6 +189,17 @@
     "events": [
       "10fea0fb7e83",
       "9f5f60216c05"
+    ]
+  },
+  {
+    "name": "支付宝",
+    "slug": "alipay",
+    "cities": [],
+    "website": "https://www.alipay.com",
+    "intro": "支付宝是蚂蚁集团旗下的数字支付与生活服务平台，主办 AI 付 PAYATHON、智能体涌现奖等赛事。",
+    "events": [
+      "0f21cf92282d",
+      "c23a3e9cad51"
     ]
   },
   {
@@ -360,6 +350,16 @@
     "intro": "已收录 1 场 AI 赛事（在架 0 / 往届 1），形式：线上；最近一场：Spark-X2.5端侧模型创新挑战赛，报名截止 2026-11-10。",
     "events": [
       "4ada71681515"
+    ]
+  },
+  {
+    "name": "魔搭社区（ModelScope）",
+    "slug": "modelscope",
+    "cities": [],
+    "website": "",
+    "intro": "已收录 1 场 AI 赛事（在架 0 / 往届 1），形式：线上；最近一场：AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期，报名截止 2026-12-01。",
+    "events": [
+      "72fe5f5ee153"
     ]
   }
 ]
