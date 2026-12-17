@@ -1,6 +1,6 @@
 [
   {
-    "id": "e8017757e788",
+    "id": "b5a6db0650eb",
     "title": "魔搭社区 AI 开源上机能力测试",
     "organizer": null,
     "mode": null,
@@ -38,7 +38,7 @@
     "summary": ""
   },
   {
-    "id": "47353facaba3",
+    "id": "336c698e4f45",
     "title": "魔搭 AI 公开赛2027",
     "organizer": null,
     "mode": null,
@@ -325,25 +325,6 @@
     "summary": ""
   },
   {
-    "id": "5dabc3dc90a5",
-    "title": "AlgoBharat Regional Hackathons",
-    "organizer": "Algorand",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "track",
-    "tracks": [
-      "Open Innovation",
-      "Future of Finance ( DeFi & Payments )",
-      "Agentic Commerece ( X402 & Agentic Payme"
-    ],
-    "directions": [
-      "agent"
-    ],
-    "summary": "Empowering Builders Through Algorand-Powered Hackathons AlgoBharat Regional Hackathon Sponsorship Program is designed to enable Web3 communities, colleges, developers and builders across India to..."
-  },
-  {
     "id": "57507797734e",
     "title": "Terminal 3 Build+Scale Agent Micro Grant",
     "organizer": "Terminal 3",
@@ -538,25 +519,6 @@
       "compute"
     ],
     "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测"
-  },
-  {
-    "id": "10fea0fb7e83",
-    "title": "声纹迷雾复杂场景说话人确认挑战赛",
-    "organizer": "声网",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-17",
-    "ai_level": "platform",
-    "tracks": [
-      "语音技术",
-      "算法赛"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm"
-    ],
-    "summary": ""
   },
   {
     "id": "8541cb1e0341",

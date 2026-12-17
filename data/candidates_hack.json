@@ -317,6 +317,23 @@
     "notes": "DoraHacks API: tags=Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK; ecosystem=Stellar,Soroban"
   },
   {
+    "title": "LNMHacks 9.0",
+    "organizer": "LNMHacks",
+    "mode": "offline",
+    "city": "The LNM Institute Of Information Technology  ",
+    "start_date": "2026-12-16",
+    "end_date": "2027-01-24",
+    "deadline": "2027-01-22",
+    "prize": "15000 USD",
+    "tracks": [
+      "Default Track"
+    ],
+    "url": "https://dorahacks.io/hackathon/lnmhacks9",
+    "source": "dorahacks",
+    "source_url": "https://dorahacks.io/hackathon",
+    "notes": "DoraHacks API: tags=Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare; ecosystem=Blockchain,Artificial Intelligence"
+  },
+  {
     "title": "Terminal 3 Build+Scale Agent Micro Grant",
     "organizer": "Terminal 3",
     "mode": "online",
@@ -351,23 +368,6 @@
     "source": "dorahacks",
     "source_url": "https://dorahacks.io/hackathon",
     "notes": "DoraHacks API: tags=Algorand,Web3,Blockchain,Crypto,ai,agentic commerce,x402,payments; ecosystem=Algorand"
-  },
-  {
-    "title": "LNMHacks 9.0",
-    "organizer": "LNMHacks",
-    "mode": "offline",
-    "city": "The LNM Institute Of Information Technology  ",
-    "start_date": "2027-01-22",
-    "end_date": "2027-01-24",
-    "deadline": null,
-    "prize": "15000 USD",
-    "tracks": [
-      "Default Track"
-    ],
-    "url": "https://dorahacks.io/hackathon/lnmhacks9",
-    "source": "dorahacks",
-    "source_url": "https://dorahacks.io/hackathon",
-    "notes": "DoraHacks API: tags=Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare; ecosystem=Generative AI,Voice AI,Healthcare,Blockchain,AI"
   },
   {
     "title": "奥林匹斯青少年AI黑客松活动",
