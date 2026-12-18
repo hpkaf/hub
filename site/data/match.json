@@ -325,6 +325,25 @@
     "summary": ""
   },
   {
+    "id": "5dabc3dc90a5",
+    "title": "AlgoBharat Regional Hackathons",
+    "organizer": "Algorand",
+    "mode": "online",
+    "city": null,
+    "status": "open",
+    "deadline": null,
+    "ai_level": "track",
+    "tracks": [
+      "Open Innovation",
+      "Future of Finance ( DeFi & Payments )",
+      "Agentic Commerece ( X402 & Agentic Payme"
+    ],
+    "directions": [
+      "agent"
+    ],
+    "summary": "Empowering Builders Through Algorand-Powered Hackathons AlgoBharat Regional Hackathon Sponsorship Program is designed to enable Web3 communities, colleges, developers and builders across India to..."
+  },
+  {
     "id": "57507797734e",
     "title": "Terminal 3 Build+Scale Agent Micro Grant",
     "organizer": "Terminal 3",
@@ -519,26 +538,6 @@
       "compute"
     ],
     "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测"
-  },
-  {
-    "id": "8541cb1e0341",
-    "title": "恶劣场景下的车道线检测挑战赛",
-    "organizer": "中国矿业大学",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-18",
-    "ai_level": "platform",
-    "tracks": [
-      "计算机视觉",
-      "算法赛"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm",
-      "autonomous"
-    ],
-    "summary": ""
   },
   {
     "id": "5b1041241f12",

@@ -11,6 +11,16 @@
     ]
   },
   {
+    "name": "Algorand",
+    "slug": "algorand",
+    "cities": [],
+    "website": "",
+    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：AlgoBharat Regional Hackathons。",
+    "events": [
+      "5dabc3dc90a5"
+    ]
+  },
+  {
     "name": "HackQuest",
     "slug": "hackquest",
     "cities": [
@@ -213,16 +223,6 @@
     "intro": "已收录 1 场 AI 赛事（在架 0 / 往届 1），形式：线上；最近一场：SMP 2026 大模型图网络决策挑战赛，报名截止 2026-09-30。",
     "events": [
       "0e5440864541"
-    ]
-  },
-  {
-    "name": "中国矿业大学",
-    "slug": "cumt",
-    "cities": [],
-    "website": "https://www.cumt.edu.cn",
-    "intro": "中国矿业大学是教育部直属高校，组织 AI 与矿业/安全交叉方向赛事。",
-    "events": [
-      "8541cb1e0341"
     ]
   },
   {
