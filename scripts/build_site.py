@@ -20,10 +20,36 @@ import taxonomy  # noqa: E402
 import guides_content  # noqa: E402
 from theme import APP_JS, STYLE  # noqa: E402
 from site_ui import (SITE, SITE_DESC, SITE_NAME, foot, head, render_about,  # noqa: E402
-                     render_detail, render_index, render_submit)
+                     render_detail, render_submit)
 
 RACES_PATH = os.path.join(common.DATA_DIR, "races.json")
 BEIJING = dt.timezone(dt.timedelta(hours=8), "Asia/Shanghai")
+
+
+def render_dotrush_redirect() -> str:
+    """仅替换首页，原域名继续发布数据、日历和赛事详情。"""
+    target = "https://duodot.ai/dotrush/"
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="refresh" content="0;url={target}">
+<link rel="canonical" href="{target}">
+<title>AI 赛事雷达已升级为 DotRush</title>
+<style>html{{background:#070a10;color:#f4f7ff;font:16px/1.7 system-ui,sans-serif}}body{{margin:16vh auto;padding:0 24px;max-width:34rem}}h1{{font-size:1.4rem}}a{{color:#7cc7ff}}</style>
+</head>
+<body>
+<main>
+<h1>AI 赛事雷达已升级为 DotRush</h1>
+<p><a href="{target}">打开 DotRush →</a></p>
+<p>已有的日历订阅会继续更新，无需重新订阅。</p>
+</main>
+</body>
+</html>
+"""
+
 
 # ---------------------------------------------------------------- ICS
 def ics_escape(text: str) -> str:
@@ -586,7 +612,7 @@ def main() -> int:
     with open(os.path.join(SITE, "assets", "explore.js"), "w", encoding="utf-8") as fh:
         fh.write(pages_extra.EXPLORE_JS.strip() + "\n")
     with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(render_index(index_records, hot_picks))
+        fh.write(render_dotrush_redirect())
     with open(os.path.join(SITE, "explore.html"), "w", encoding="utf-8") as fh:
         fh.write(pages_extra.render_explore(records))
     with open(os.path.join(SITE, "organizers.html"), "w", encoding="utf-8") as fh:
@@ -637,7 +663,7 @@ def main() -> int:
     )
 
     print(f"[ok] 站点生成：{SITE}")
-    print(f"     首页 {len(index_records)} 场（在架 + 近 14 天结束）· 详情页/存档 {len(records)} 场"
+    print(f"     首页转至 DotRush · 近期 {len(index_records)} 场（在架 + 近 14 天结束）· 详情页/存档 {len(records)} 场"
           f" · 探索 {len(records)} 场 · 主办方 {len(orgs)} 个 · 指南 {len(guides)} 篇")
     print(f"     index/explore/organizers/match/guides + race/*.html + organizer/*.html"
           f" + guides/*.html + race/*.ics（{ics_count}）")
