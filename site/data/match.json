@@ -38,7 +38,7 @@
     "summary": ""
   },
   {
-    "id": "336c698e4f45",
+    "id": "3cce63d21cc3",
     "title": "魔搭 AI 公开赛2027",
     "organizer": null,
     "mode": null,
@@ -52,6 +52,25 @@
     "directions": [
       "llm",
       "open"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "6337526b7abb",
+    "title": "VisionPsy Hackathon: Build Agents That See",
+    "organizer": "Tether",
+    "mode": "online",
+    "city": null,
+    "status": "open",
+    "deadline": "2027-01-11",
+    "ai_level": "core",
+    "tracks": [
+      "Everyday apps",
+      "Computer use",
+      "Fine-tuning for games"
+    ],
+    "directions": [
+      "agent"
     ],
     "summary": ""
   },
