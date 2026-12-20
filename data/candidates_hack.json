@@ -389,25 +389,6 @@
     "notes": "DoraHacks API: tags=Algorand,Web3,Blockchain,Crypto,ai,agentic commerce,x402,payments; ecosystem=Algorand"
   },
   {
-    "title": "奥林匹斯青少年AI黑客松活动",
-    "organizer": "早树VC",
-    "mode": "offline",
-    "city": "朝阳",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-13",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI黑客松",
-      "AIGC创客营",
-      "科技特长生"
-    ],
-    "url": "https://www.huodongxing.com/event/1890916177000",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,AIGC创客营,科技特长生; 地址=甜水园奥林匹斯发展中心; 状态=4"
-  },
-  {
     "title": "2W奖金池 | 10小时AI黑客松@muShenzhen",
     "organizer": "HackQuest",
     "mode": "offline",
@@ -425,6 +406,25 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=Bittensor,子网原型,黑客松; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "奥林匹斯青少年AI黑客松活动",
+    "organizer": "早树VC",
+    "mode": "offline",
+    "city": "朝阳",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "AI黑客松",
+      "AIGC创客营",
+      "科技特长生"
+    ],
+    "url": "https://www.huodongxing.com/event/1890916177000",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,AIGC创客营,科技特长生; 地址=甜水园奥林匹斯发展中心; 状态=4"
   },
   {
     "title": "奥林匹斯青少年AI黑客松训练营",
@@ -522,25 +522,6 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=青少年编程,黑客松,AI实战营; 地址=报名后可查看详细地址; 状态=4"
   },
   {
-    "title": "AI 黑客松大赛・路演专场｜OPC 圈 AI OPC 项目路演评比・开放交流",
-    "organizer": "企划人",
-    "mode": "offline",
-    "city": "长宁",
-    "start_date": "2026-10-24",
-    "end_date": "2026-10-31",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "OPC",
-      "一人公司",
-      "项目路演"
-    ],
-    "url": "https://www.huodongxing.com/event/3883116889800",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=OPC,一人公司,项目路演; 地址=法华镇路453号; 状态=4"
-  },
-  {
     "title": "24小时极限开发“AI黑客松助力OPC创业”",
     "organizer": "粤港澳青年创业协会",
     "mode": "offline",
@@ -558,6 +539,25 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=黑客松,OpenClaw,融资路演; 地址=报名后可查看详细地址; 状态=4"
+  },
+  {
+    "title": "AI 黑客松大赛・路演专场｜OPC 圈 AI OPC 项目路演评比・开放交流",
+    "organizer": "企划人",
+    "mode": "offline",
+    "city": "长宁",
+    "start_date": "2026-10-24",
+    "end_date": "2026-10-31",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "OPC",
+      "一人公司",
+      "项目路演"
+    ],
+    "url": "https://www.huodongxing.com/event/3883116889800",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=OPC,一人公司,项目路演; 地址=法华镇路453号; 状态=4"
   },
   {
     "title": "MoonStone DreamUP AI 黑客松开放日｜ AI 软件、硬件项目现场摆摊 + 路演对决 · 免费围观",
