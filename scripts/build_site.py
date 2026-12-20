@@ -28,7 +28,7 @@ BEIJING = dt.timezone(dt.timedelta(hours=8), "Asia/Shanghai")
 
 def render_dotrush_redirect() -> str:
     """仅替换首页，原域名继续发布数据、日历和赛事详情。"""
-    target = "https://duodot.ai/dotrush/"
+    target = "https://dotrush.duodot.ai/"
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
