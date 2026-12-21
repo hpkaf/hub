@@ -5,7 +5,7 @@
     <link>https://race.howfun.cn/</link>
     <description>每一场都经过人工核验：官方链接、报名截止、线上 / 线下，点开就能报名。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:05:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:05:44 +0000</lastBuildDate>
     <item>
       <title>知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解</title>
       <link>https://race.howfun.cn/race/c2e042442ff6.html</link>
@@ -168,13 +168,6 @@
       <description>待确认 · 截止待确认 · http://aimfdp.nmc.cn/</description>
     </item>
     <item>
-      <title>余震预测技术国际大赛</title>
-      <link>https://race.howfun.cn/race/f0227a006b6d.html</link>
-      <guid isPermaLink="false">f0227a006b6d</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>报名中 · 截止待确认 · https://tianchi.aliyun.com/competition/entrance/532460</description>
-    </item>
-    <item>
       <title>复杂工业场景异常检测算法挑战赛</title>
       <link>https://race.howfun.cn/race/094f5bca46a6.html</link>
       <guid isPermaLink="false">094f5bca46a6</guid>
@@ -215,13 +208,6 @@
       <guid isPermaLink="false">bcad4c1c92d9</guid>
       <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
       <description>使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测 · 报名中 · 北京百度网讯科技有限公司 · 截止待确认 · https://aistudio.baidu.com/competition/detail/1407/0/introduction</description>
-    </item>
-    <item>
-      <title>基于星评测Agent的养虾Skills横评挑战赛</title>
-      <link>https://race.howfun.cn/race/5b1041241f12.html</link>
-      <guid isPermaLink="false">5b1041241f12</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>已截止 · 科大讯飞股份有限公司 · 截止 2026-09-21 · https://challenge.xfyun.cn/topic/info?type=ShrimpAIBench</description>
     </item>
     <item>
       <title>语音质量修复挑战赛 赛季2</title>
@@ -358,10 +344,10 @@
     </item>
     <item>
       <title>魔搭社区 AI 开源上机能力测试</title>
-      <link>https://race.howfun.cn/race/b5a6db0650eb.html</link>
-      <guid isPermaLink="false">b5a6db0650eb</guid>
-      <pubDate>Thu, 17 Dec 2026 08:06:31 +0800</pubDate>
-      <description>已截止 · 截止 2026-12-19 · https://modelscope.cn/events/455/%E8%B5%9B%E4%BA%8B%E8%AF%A6%E6%83%85?from=list</description>
+      <link>https://race.howfun.cn/race/e8017757e788.html</link>
+      <guid isPermaLink="false">e8017757e788</guid>
+      <pubDate>Mon, 21 Dec 2026 08:05:43 +0800</pubDate>
+      <description>已截止 · 截止 2026-12-19 · https://modelscope.cn/events/458/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list</description>
     </item>
     <item>
       <title>2W奖金池 | 10小时AI黑客松@muShenzhen</title>

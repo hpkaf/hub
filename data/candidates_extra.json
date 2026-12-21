@@ -1,24 +1,24 @@
 [
   {
-    "title": "魔搭社区 AI 开源上机能力测试",
+    "title": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件",
     "organizer": null,
     "mode": null,
     "city": null,
     "start_date": null,
     "end_date": null,
-    "deadline": "2026-12-19",
-    "prize": "魔搭冲锋衣+华硕周边+Notebook GPU时长",
+    "deadline": "2027-01-12",
+    "prize": "¥20,000 Token奖池",
     "tracks": [
-      "LLM算法竞赛"
+      "应用开发赛"
     ],
     "url": "https://modelscope.cn/events/455/%E8%B5%9B%E4%BA%8B%E8%AF%A6%E6%83%85?from=list",
     "source": "modelscope",
     "source_url": "https://modelscope.cn/events",
     "evidence": null,
-    "notes": "魔搭活动页（进行中）：✏️12.19 杭州站测试开启！在线测试提供华硕高性能 PC 和 Notebook GPU 实例，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭魔搭冲锋衣、ROG 周边、记忆颈枕、万能支架等精美周边和 Notebook GPU 时长！",
+    "notes": "魔搭活动页（进行中）：今天，由 ModelScope × QwenPaw × AgentScope Platform 联合发起的 QwenPaw 开发大赛，正式启动。",
     "registration_closed": false,
     "id": "b5a6db0650eb",
-    "status": "closed"
+    "status": "open"
   },
   {
     "title": "魔搭 AI 公开赛2027",
@@ -42,25 +42,25 @@
     "status": "open"
   },
   {
-    "title": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件",
+    "title": "魔搭社区 AI 开源上机能力测试",
     "organizer": null,
     "mode": null,
     "city": null,
     "start_date": null,
     "end_date": null,
-    "deadline": "2027-01-12",
-    "prize": "¥20,000 Token奖池",
+    "deadline": "2026-12-19",
+    "prize": "魔搭冲锋衣+华硕周边+Notebook GPU时长",
     "tracks": [
-      "应用开发赛"
+      "LLM算法竞赛"
     ],
-    "url": "https://modelscope.cn/events/459/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list",
+    "url": "https://modelscope.cn/events/458/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list",
     "source": "modelscope",
     "source_url": "https://modelscope.cn/events",
     "evidence": null,
-    "notes": "魔搭活动页（进行中）：今天，由 ModelScope × QwenPaw × AgentScope Platform 联合发起的 QwenPaw 开发大赛，正式启动。",
+    "notes": "魔搭活动页（进行中）：✏️12.19 杭州站测试开启！在线测试提供华硕高性能 PC 和 Notebook GPU 实例，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭魔搭冲锋衣、ROG 周边、记忆颈枕、万能支架等精美周边和 Notebook GPU 时长！",
     "registration_closed": false,
-    "id": "336c698e4f45",
-    "status": "open"
+    "id": "e8017757e788",
+    "status": "closed"
   },
   {
     "title": "Build on SGLang 线上黑客松",
@@ -184,7 +184,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-21",
     "deadline": null,
     "prize": "￥10,000,000",
     "tracks": [],
@@ -203,7 +203,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-21",
     "deadline": null,
     "prize": "￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化",
     "tracks": [],
@@ -222,7 +222,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-21",
     "deadline": null,
     "prize": "国家气象部门合作机会",
     "tracks": [],

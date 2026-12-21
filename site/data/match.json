@@ -407,25 +407,6 @@
     "summary": ""
   },
   {
-    "id": "f0227a006b6d",
-    "title": "余震预测技术国际大赛",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "地质科学",
-      "地震学",
-      "地球物理学"
-    ],
-    "directions": [
-      "algorithm"
-    ],
-    "summary": ""
-  },
-  {
     "id": "094f5bca46a6",
     "title": "复杂工业场景异常检测算法挑战赛",
     "organizer": "天池（阿里云）+CSIG",
@@ -538,26 +519,6 @@
       "compute"
     ],
     "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测"
-  },
-  {
-    "id": "5b1041241f12",
-    "title": "基于星评测Agent的养虾Skills横评挑战赛",
-    "organizer": "科大讯飞股份有限公司",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-21",
-    "ai_level": "core",
-    "tracks": [
-      "大模型技术",
-      "算法赛"
-    ],
-    "directions": [
-      "agent",
-      "llm",
-      "algorithm"
-    ],
-    "summary": ""
   },
   {
     "id": "9f5f60216c05",
@@ -919,7 +880,7 @@
     "summary": ""
   },
   {
-    "id": "b5a6db0650eb",
+    "id": "e8017757e788",
     "title": "魔搭社区 AI 开源上机能力测试",
     "organizer": null,
     "mode": null,
