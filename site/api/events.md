@@ -1,7 +1,7 @@
 # AI 赛事雷达 · 赛事清单
 
-> 更新：2026-12-21 08:05（构建时间，Asia/Shanghai）
-> 共 55 条（在架 + 近 90 天）；报名/奖金以主办方官方页为准。
+> 更新：2026-12-22 08:05（构建时间，Asia/Shanghai）
+> 共 53 条（在架 + 近 90 天）；报名/奖金以主办方官方页为准。
 > JSON: https://race.howfun.cn/api/events.json · 许可: CC BY 4.0
 
 ## 知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解
@@ -16,7 +16,7 @@
 - 形式: 待确认
 - 截止: 2027-01-10 | 比赛: ? → ?
 - 奖金: 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书
-- 报名: https://modelscope.cn/events/462/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list
+- 报名: https://modelscope.cn/events/466/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list
 
 ## VisionPsy Hackathon: Build Agents That See
 - 状态: 报名中 | AI: core
@@ -62,7 +62,7 @@
 ## 2023年第二届粤港澳大湾区（黄埔）国际算法算例大赛
 - 状态: 待确认 | AI: other
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-21
+- 截止: 待确认 | 比赛: ? → 2026-12-22
 - 奖金: ￥10,000,000
 - 报名: https://www.heywhale.com/u/heywhale_comp
 
@@ -149,14 +149,14 @@
 ## 中国气象服务协会首届青年AI气象应用创意作品征集与交流主题活动
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-21
+- 截止: 待确认 | 比赛: ? → 2026-12-22
 - 奖金: ￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化
 - 报名: http://activity.chinamsa.org/youthCreate/home
 
 ## 人工智能气象预报大模型示范计划（AIM-FDP）
 - 状态: 待确认 | AI: core
 - 形式: 待确认
-- 截止: 待确认 | 比赛: ? → 2026-12-21
+- 截止: 待确认 | 比赛: ? → 2026-12-22
 - 奖金: 国家气象部门合作机会
 - 报名: http://aimfdp.nmc.cn/
 
@@ -262,13 +262,6 @@
 - 奖金: ¥20万元
 - 报名: https://modelscope.cn/events/383/%E5%86%B3%E8%B5%9B%E8%B7%AF%E6%BC%94%E6%8A%A5%E5%90%8D
 
-## Spark-X2.5端侧模型创新挑战赛
-- 状态: 已截止 | AI: platform
-- 形式: 线上
-- 截止: 2026-11-10 | 比赛: 2026-09-11 → 2026-11-10
-- 奖金: 10万元
-- 报名: https://challenge.xfyun.cn/topic/info?type=Spark-X25
-
 ## 支付宝｜智能体涌现奖比赛
 - 状态: 已截止 | AI: core
 - 形式: 线上
@@ -331,13 +324,6 @@
 - 截止: 2026-12-04 | 比赛: 2026-11-05 → 2026-12-19
 - 奖金: 总奖金池 ¥120,000（一等奖 ¥30,000）
 - 报名: https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3
-
-## 魔搭社区 AI 开源上机能力测试
-- 状态: 已截止 | AI: core
-- 形式: 待确认
-- 截止: 2026-12-19 | 比赛: ? → ?
-- 奖金: 魔搭冲锋衣+华硕周边+Notebook GPU时长
-- 报名: https://modelscope.cn/events/458/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list
 
 ## 2W奖金池 | 10小时AI黑客松@muShenzhen
 - 状态: 已截止 | AI: core

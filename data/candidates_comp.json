@@ -168,7 +168,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/550/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 216 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 217 人"
   },
   {
     "title": "野生动物目标检测挑战赛",
@@ -186,7 +186,7 @@
     "url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
     "source": "aistudio",
     "source_url": "https://aistudio.baidu.com/competition",
-    "notes": "飞桨AI Studio · 进行中 · 参赛 429 人"
+    "notes": "飞桨AI Studio · 进行中 · 参赛 431 人"
   },
   {
     "title": "多模态感知融合增强的具身自主抓取任务挑战",
@@ -289,7 +289,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532510",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3757 支队伍"
+    "notes": "天池 · AI大模型赛 · 3779 支队伍"
   },
   {
     "title": "2026CCKS系列赛",
@@ -342,7 +342,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532537",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 614 支队伍"
+    "notes": "天池 · AI大模型赛 · 651 支队伍"
   },
   {
     "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
@@ -359,7 +359,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532538",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 401 支队伍"
+    "notes": "天池 · AI大模型赛 · 425 支队伍"
   },
   {
     "title": "资金流入流出预测-挑战Baseline",
@@ -376,7 +376,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/231573",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 日常学习赛 · 17082 支队伍"
+    "notes": "天池 · 日常学习赛 · 17105 支队伍"
   },
   {
     "title": "【打榜赛】CCL25-Eval 任务2：第三届汉语框架语义解析评测",
@@ -393,7 +393,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532338",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 761 支队伍"
+    "notes": "天池 · AI大模型赛 · 762 支队伍"
   },
   {
     "title": "CCL25-Eval 打榜赛系列赛",
@@ -410,7 +410,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/19",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 3155 支队伍"
+    "notes": "天池 · AI大模型赛 · 3156 支队伍"
   },
   {
     "title": "OpenLET 具身智能挑战赛",
@@ -429,7 +429,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532515",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · 工程开发赛 · 562 支队伍"
+    "notes": "天池 · 工程开发赛 · 572 支队伍"
   },
   {
     "title": "Q力星期四",
@@ -465,7 +465,7 @@
     "url": "https://tianchi.aliyun.com/competition/entrance/532512",
     "source": "tianchi",
     "source_url": "https://tianchi.aliyun.com/competition/gameList/activeList",
-    "notes": "天池 · AI大模型赛 · 696 支队伍"
+    "notes": "天池 · AI大模型赛 · 701 支队伍"
   },
   {
     "title": "高分辨率遥感影像变电站识别挑战赛",
@@ -720,24 +720,6 @@
     "notes": "讯飞AI开发者大赛 · 算法赛 · 参赛团队 326"
   },
   {
-    "title": "Spark-X2.5端侧模型创新挑战赛",
-    "organizer": "词元星火科技有限公司",
-    "mode": null,
-    "city": null,
-    "start_date": "2026-09-11",
-    "end_date": "2026-11-10",
-    "deadline": "2026-11-10",
-    "prize": "10万元",
-    "tracks": [
-      "办公",
-      "应用赛"
-    ],
-    "url": "https://challenge.xfyun.cn/topic/info?type=Spark-X25",
-    "source": "xfyun",
-    "source_url": "https://challenge.xfyun.cn/competition",
-    "notes": "讯飞AI开发者大赛 · 应用赛 · 参赛团队 301"
-  },
-  {
     "title": "自动音频标记练手赛",
     "organizer": "合肥工业大学",
     "mode": null,
@@ -826,5 +808,23 @@
     "source": "xfyun",
     "source_url": "https://challenge.xfyun.cn/competition",
     "notes": "讯飞AI开发者大赛 · 练习赛 · 参赛团队 57"
+  },
+  {
+    "title": "锂离子电池生产参数调控及生产温度预测练手赛",
+    "organizer": "北京科技大学",
+    "mode": null,
+    "city": null,
+    "start_date": "2026-05-15",
+    "end_date": "2027-01-31",
+    "deadline": "2027-01-31",
+    "prize": null,
+    "tracks": [
+      "数据挖掘",
+      "练习赛"
+    ],
+    "url": "https://challenge.xfyun.cn/topic/info?type=Train-lithium-ion-battery",
+    "source": "xfyun",
+    "source_url": "https://challenge.xfyun.cn/competition",
+    "notes": "讯飞AI开发者大赛 · 练习赛 · 参赛团队 9"
   }
 ]
