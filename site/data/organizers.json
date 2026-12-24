@@ -280,16 +280,6 @@
     ]
   },
   {
-    "name": "声网",
-    "slug": "agora",
-    "cities": [],
-    "website": "https://www.shengwang.cn",
-    "intro": "声网（Agora）是实时音视频云服务商，主办 RTE/AI 相关开发赛事。",
-    "events": [
-      "9f5f60216c05"
-    ]
-  },
-  {
     "name": "天猫",
     "slug": "org-65b866db",
     "cities": [],

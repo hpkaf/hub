@@ -336,6 +336,23 @@
     "notes": "DoraHacks API: tags=AI, computer vision, agents, computer use,fine-tuning,LoRA; ecosystem=QVAC, VisionPsy2"
   },
   {
+    "title": "Solieum - Solana Layer2 Testnet Builder Bounty",
+    "organizer": "Solieum",
+    "mode": "online",
+    "city": null,
+    "start_date": "2026-12-23",
+    "end_date": "2027-01-25",
+    "deadline": "2027-01-05",
+    "prize": "300 USD",
+    "tracks": [
+      "Default Track"
+    ],
+    "url": "https://dorahacks.io/hackathon/solieum-testnet-bounty",
+    "source": "dorahacks",
+    "source_url": "https://dorahacks.io/hackathon",
+    "notes": "DoraHacks API: tags=Blockchain,Layer 2,Developer Tools,Testnet,Solana; ecosystem=Solana,Solieum"
+  },
+  {
     "title": "LNMHacks 9.0",
     "organizer": "LNMHacks",
     "mode": "offline",
