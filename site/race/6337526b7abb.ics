@@ -7,19 +7,19 @@ X-WR-CALNAME:AI 赛事雷达
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:6337526b7abb@ai-race-radar
-DTSTAMP:20261224T000550Z
+DTSTAMP:20261225T000525Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270118
 SUMMARY:VisionPsy Hackathon: Build Agents That See
 DESCRIPTION:主办方：Tether；报名截止：2027-01-11；奖金：275
  0 USD；报名：https://dorahacks.io/hackathon/visionpsy；收录：AI 
- 赛事雷达（2026-12-24T08:05:49 核验）
+ 赛事雷达（2026-12-25T08:05:25 核验）
 URL:https://dorahacks.io/hackathon/visionpsy
 LOCATION:线上
 END:VEVENT
 BEGIN:VEVENT
 UID:6337526b7abb-deadline@ai-race-radar
-DTSTAMP:20261224T000550Z
+DTSTAMP:20261225T000525Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:⏰ 报名截止：VisionPsy Hackathon: Build Agents That See

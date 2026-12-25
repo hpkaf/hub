@@ -6,10 +6,10 @@
     "mode": "online",
     "city": null,
     "deadline": "2026-12-31",
-    "days": 7,
-    "when": "7 天后截止",
+    "days": 6,
+    "when": "6 天后截止",
     "prize": "20,000元",
-    "reason": "7 天后截止 · 20,000元 · 主办方待确认",
+    "reason": "6 天后截止 · 20,000元 · 主办方待确认",
     "url": "https://tianchi.aliyun.com/competition/entrance/532510"
   },
   {
@@ -19,10 +19,10 @@
     "mode": null,
     "city": null,
     "deadline": "2027-01-10",
-    "days": 17,
-    "when": "17 天后截止",
+    "days": 16,
+    "when": "16 天后截止",
     "prize": "现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书",
-    "reason": "17 天后截止 · 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书 · 主办方待确认",
+    "reason": "16 天后截止 · 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书 · 主办方待确认",
     "url": "https://modelscope.cn/events/468/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list"
   },
   {
@@ -32,10 +32,10 @@
     "mode": "online",
     "city": null,
     "deadline": "2027-01-11",
-    "days": 18,
-    "when": "18 天后截止",
+    "days": 17,
+    "when": "17 天后截止",
     "prize": "2750 USD",
-    "reason": "18 天后截止 · 2750 USD · Tether",
+    "reason": "17 天后截止 · 2750 USD · Tether",
     "url": "https://dorahacks.io/hackathon/visionpsy"
   }
 ]

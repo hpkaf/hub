@@ -370,23 +370,6 @@
     "notes": "DoraHacks API: tags=Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare; ecosystem=Blockchain,Artificial Intelligence"
   },
   {
-    "title": "Terminal 3 Build+Scale Agent Micro Grant",
-    "organizer": "Terminal 3",
-    "mode": "online",
-    "city": null,
-    "start_date": "2026-11-10",
-    "end_date": "2026-12-24",
-    "deadline": null,
-    "prize": "1800 USD",
-    "tracks": [
-      "T3N integrated agent with the most traction"
-    ],
-    "url": "https://dorahacks.io/hackathon/t3-build-scale-grant",
-    "source": "dorahacks",
-    "source_url": "https://dorahacks.io/hackathon",
-    "notes": "DoraHacks API: tags=ai,governance,trust,security,privacy,enterprise,agent,agentic; ecosystem=Rust,WASM,Javascript"
-  },
-  {
     "title": "AlgoBharat Regional Hackathons",
     "organizer": "Algorand",
     "mode": "online",
