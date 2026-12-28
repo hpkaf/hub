@@ -370,6 +370,23 @@
     "notes": "DoraHacks API: tags=Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare; ecosystem=Blockchain,Artificial Intelligence"
   },
   {
+    "title": "Cybersecurity & AI Global Challenge 2.0 (2027)",
+    "organizer": "M/s SS HACKER TEAM",
+    "mode": "online",
+    "city": null,
+    "start_date": "2026-12-25",
+    "end_date": "2027-05-10",
+    "deadline": "2027-03-26",
+    "prize": null,
+    "tracks": [
+      "Default Track"
+    ],
+    "url": "https://dorahacks.io/hackathon/sshackerteam",
+    "source": "dorahacks",
+    "source_url": "https://dorahacks.io/hackathon",
+    "notes": "DoraHacks API: tags=Cybersecurity,AI,Machine Learning,Ethical Hacking,Phishing Detection,LLM Security,FinTech,Cloud Security; ecosystem=Python,OpenAI,n8n,Azure,Linux"
+  },
+  {
     "title": "AlgoBharat Regional Hackathons",
     "organizer": "Algorand",
     "mode": "online",

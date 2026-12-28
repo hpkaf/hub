@@ -21,15 +21,13 @@
     ]
   },
   {
-    "name": "HackQuest",
-    "slug": "hackquest",
-    "cities": [
-      "深圳"
-    ],
+    "name": "M/s SS HACKER TEAM",
+    "slug": "m-s-ss-hacker-team",
+    "cities": [],
     "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线下；最近一场：2W奖金池 | 10小时AI黑客松@muShenzhen。",
+    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线上；最近一场：Cybersecurity & AI Global Challenge 2.0 (2027)，报名截止 2027-03-26。",
     "events": [
-      "a03cf4b9cd2f"
+      "9f2000e5676b"
     ]
   },
   {
@@ -105,18 +103,6 @@
     ]
   },
   {
-    "name": "早树VC",
-    "slug": "org-960e473f",
-    "cities": [
-      "朝阳"
-    ],
-    "website": "",
-    "intro": "已收录 1 场 AI 赛事（在架 1 / 往届 0），形式：线下；最近一场：奥林匹斯青少年AI黑客松活动。",
-    "events": [
-      "b35ca2ba7b8e"
-    ]
-  },
-  {
     "name": "火山引擎",
     "slug": "org-45549b51",
     "cities": [],
@@ -157,20 +143,6 @@
     ]
   },
   {
-    "name": "中国农业大学",
-    "slug": "cau",
-    "cities": [],
-    "website": "https://www.cau.edu.cn",
-    "intro": "中国农业大学是教育部直属高校，组织农业与 AI 交叉方向的赛事。",
-    "events": [
-      "c60e42bd1ffe",
-      "21454fa7efac",
-      "1712b226ef79",
-      "69ae8f54528a",
-      "babe69fb0ddb"
-    ]
-  },
-  {
     "name": "支付宝",
     "slug": "alipay",
     "cities": [],
@@ -191,6 +163,18 @@
     "intro": "AI Hacker House 与 Hi3D 联合组织的 AI 黑客松与社区活动。",
     "events": [
       "3d0e7fb3cd2f"
+    ]
+  },
+  {
+    "name": "HackQuest",
+    "slug": "hackquest",
+    "cities": [
+      "深圳"
+    ],
+    "website": "",
+    "intro": "已收录 1 场 AI 赛事（在架 0 / 往届 1），形式：线下；最近一场：2W奖金池 | 10小时AI黑客松@muShenzhen。",
+    "events": [
+      "a03cf4b9cd2f"
     ]
   },
   {
@@ -277,6 +261,18 @@
     "intro": "已收录 1 场 AI 赛事（在架 0 / 往届 1），形式：线上；最近一场：天猫 AI 黑客松·高校挑战赛，报名截止 2026-11-07。",
     "events": [
       "312063dc7ec9"
+    ]
+  },
+  {
+    "name": "早树VC",
+    "slug": "org-960e473f",
+    "cities": [
+      "朝阳"
+    ],
+    "website": "",
+    "intro": "已收录 1 场 AI 赛事（在架 0 / 往届 1），形式：线下；最近一场：奥林匹斯青少年AI黑客松活动。",
+    "events": [
+      "b35ca2ba7b8e"
     ]
   },
   {

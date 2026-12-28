@@ -15,7 +15,7 @@
     "source": "modelscope",
     "source_url": "https://modelscope.cn/events",
     "evidence": null,
-    "notes": "魔搭活动页（进行中）：魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、他山科学智能社区、vLLM 等一线开源社区与实验室，推出 8 大方向、26 道真实课题。 你可以独立参赛，也可以组成 2–3 人小队。在两个月里，你将与开源项目维护者和课题负责人一起拆解问题、实现方案、验证结果。作品须可运行、可复现，并在魔搭社区和 GitHub 同步开源、互附链接。 选手报名截至 2027 年 1 月 10 日 18:00（北京时间）。如需寻找队友，可前往「参赛队伍」。",
+    "notes": "魔搭活动页（进行中）：魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、他山科学智能社区、vLLM 等一线开源社区与实验室，推出 8 大方向、27 道真实课题。 你可以独立参赛，也可以组成 2–3 人小队。在两个月里，你将与开源项目维护者和课题负责人一起拆解问题、实现方案、验证结果。作品须可运行、可复现，并在魔搭社区和 GitHub 同步开源、互附链接。 选手报名截至 2027 年 1 月 10 日 18:00（北京时间）。如需寻找队友，可前往「参赛队伍」。",
     "registration_closed": false,
     "id": "e5e3c131e6f2",
     "status": "open"
@@ -60,7 +60,7 @@
     "notes": "魔搭活动页（进行中）：Build on SGLang 线上黑客松",
     "registration_closed": false,
     "id": "3cce63d21cc3",
-    "status": "open"
+    "status": "closing"
   },
   {
     "title": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件",
@@ -205,7 +205,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-27",
+    "end_date": "2026-12-28",
     "deadline": null,
     "prize": "￥10,000,000",
     "tracks": [],
@@ -224,7 +224,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-27",
+    "end_date": "2026-12-28",
     "deadline": null,
     "prize": "￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化",
     "tracks": [],
@@ -243,7 +243,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-27",
+    "end_date": "2026-12-28",
     "deadline": null,
     "prize": "国家气象部门合作机会",
     "tracks": [],

@@ -5,7 +5,7 @@
     <link>https://race.howfun.cn/</link>
     <description>每一场都经过人工核验：官方链接、报名截止、线上 / 线下，点开就能报名。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:05:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:05:31 +0000</lastBuildDate>
     <item>
       <title>知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解</title>
       <link>https://race.howfun.cn/race/c2e042442ff6.html</link>
@@ -47,6 +47,13 @@
       <guid isPermaLink="false">1811bbe1bd7d</guid>
       <pubDate>Tue, 01 Dec 2026 08:05:44 +0800</pubDate>
       <description>报名中 · 截止 2027-02-15 · https://tianchi.aliyun.com/competition/entrance/532537</description>
+    </item>
+    <item>
+      <title>Cybersecurity &amp; AI Global Challenge 2.0 (2027)</title>
+      <link>https://race.howfun.cn/race/9f2000e5676b.html</link>
+      <guid isPermaLink="false">9f2000e5676b</guid>
+      <pubDate>Mon, 28 Dec 2026 08:05:31 +0800</pubDate>
+      <description>报名中 · M/s SS HACKER TEAM · 截止 2027-03-26 · https://dorahacks.io/hackathon/sshackerteam</description>
     </item>
     <item>
       <title>OpenLET 具身智能挑战赛</title>
@@ -201,41 +208,6 @@
       <guid isPermaLink="false">bcad4c1c92d9</guid>
       <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
       <description>使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测 · 报名中 · 北京百度网讯科技有限公司 · 截止待确认 · https://aistudio.baidu.com/competition/detail/1407/0/introduction</description>
-    </item>
-    <item>
-      <title>基于无人机的玉米苗检测挑战赛</title>
-      <link>https://race.howfun.cn/race/c60e42bd1ffe.html</link>
-      <guid isPermaLink="false">c60e42bd1ffe</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>已截止 · 中国农业大学 · 截止 2026-09-28 · https://challenge.xfyun.cn/topic/info?type=UAVCornDet</description>
-    </item>
-    <item>
-      <title>基于智能眼镜的第一视角阳光玫瑰劳作动作识别挑战赛</title>
-      <link>https://race.howfun.cn/race/21454fa7efac.html</link>
-      <guid isPermaLink="false">21454fa7efac</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>已截止 · 中国农业大学 · 截止 2026-09-28 · https://challenge.xfyun.cn/topic/info?type=FPVSMAC</description>
-    </item>
-    <item>
-      <title>果粒着色阶段智能分级挑战赛</title>
-      <link>https://race.howfun.cn/race/1712b226ef79.html</link>
-      <guid isPermaLink="false">1712b226ef79</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>已截止 · 中国农业大学 · 截止 2026-09-28 · https://challenge.xfyun.cn/topic/info?type=BerryColorGrade</description>
-    </item>
-    <item>
-      <title>玉米出苗期杂草目标检测挑战赛</title>
-      <link>https://race.howfun.cn/race/69ae8f54528a.html</link>
-      <guid isPermaLink="false">69ae8f54528a</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>已截止 · 中国农业大学 · 截止 2026-09-28 · https://challenge.xfyun.cn/topic/info?type=CornWeedDet</description>
-    </item>
-    <item>
-      <title>阳光玫瑰葡萄花穗完整性判断与分割挑战赛</title>
-      <link>https://race.howfun.cn/race/babe69fb0ddb.html</link>
-      <guid isPermaLink="false">babe69fb0ddb</guid>
-      <pubDate>Fri, 06 Nov 2026 15:50:27 +0800</pubDate>
-      <description>已截止 · 中国农业大学 · 截止 2026-09-28 · https://challenge.xfyun.cn/topic/info?type=GrapeFlowerSeg</description>
     </item>
     <item>
       <title>SMP 2026 大模型图网络决策挑战赛</title>

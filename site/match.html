@@ -23,7 +23,7 @@
 <link rel="alternate" type="text/calendar" title="AI 赛事雷达 · 赛事日历" href="calendar.ics">
 <link rel="alternate" type="application/rss+xml" title="AI 赛事雷达 · 赛事 RSS" href="feed.xml">
 <link rel="alternate" type="text/plain" title="AI 赛事雷达 · llms.txt" href="llms.txt">
-<link rel="stylesheet" href="assets/style.css?v=20261227080521">
+<link rel="stylesheet" href="assets/style.css?v=20261228080531">
 </head>
 <body>
 <header class="site"><div class="wrap hrow">
@@ -43,7 +43,7 @@
       <label for="mq">项目方向 / 技能 / 关键词</label>
       <input id="mq" placeholder="例如：智能体、RAG、Python、前端、具身">
     </div>
-    <div class="match-field"><label for="mdir">方向</label><select id="mdir"><option value="all">全部方向</option><option value="agent">智能体</option><option value="llm">大模型</option><option value="embodied">具身/机器人</option><option value="aigc">AIGC/生成式</option><option value="multimodal">多模态/视觉</option><option value="algorithm">算法/数据</option><option value="compute">算力/芯片</option><option value="autonomous">自动驾驶/遥感</option><option value="vertical">行业应用</option><option value="open">开源/开放数据</option><option value="other">其他</option></select></div>
+    <div class="match-field"><label for="mdir">方向</label><select id="mdir"><option value="all">全部方向</option><option value="agent">智能体</option><option value="llm">大模型</option><option value="embodied">具身/机器人</option><option value="aigc">AIGC/生成式</option><option value="multimodal">多模态/视觉</option><option value="algorithm">算法/数据</option><option value="compute">算力/芯片</option><option value="vertical">行业应用</option><option value="open">开源/开放数据</option><option value="other">其他</option></select></div>
     <div class="match-field"><label for="mmode">形式</label>
       <select id="mmode"><option value="all">全部</option><option value="online">线上</option><option value="offline">线下</option><option value="hybrid">混合</option></select></div>
     <div class="match-field"><label for="mcity">城市</label><select id="mcity"><option value="all">全部城市</option></select></div>
@@ -61,7 +61,7 @@
   if (!form) return;
   var results = document.getElementById('mresults');
   var data = null;
-  var dirLabels = {"agent": "智能体", "llm": "大模型", "embodied": "具身/机器人", "aigc": "AIGC/生成式", "multimodal": "多模态/视觉", "algorithm": "算法/数据", "compute": "算力/芯片", "autonomous": "自动驾驶/遥感", "vertical": "行业应用", "open": "开源/开放数据", "other": "其他"};
+  var dirLabels = {"agent": "智能体", "llm": "大模型", "embodied": "具身/机器人", "aigc": "AIGC/生成式", "multimodal": "多模态/视觉", "algorithm": "算法/数据", "compute": "算力/芯片", "vertical": "行业应用", "open": "开源/开放数据", "other": "其他"};
 
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
@@ -148,7 +148,7 @@
     <div class="fcol">
       <div class="fmark">AI 赛事雷达 / AI RACE RADAR</div>
       <p>中国 AI 赛事与黑客松的核验清单。只在官方链接能打开、日期对得上时才收录；每天 08:00 重跑一次。</p>
-      <p class="fmeta">DATA UPDATED · 2026-12-27 08:05</p>
+      <p class="fmeta">DATA UPDATED · 2026-12-28 08:05</p>
     </div>
     <div class="fcol"><div class="fhead">EXPLORE</div>
       <a href="explore.html">探索全部</a>
@@ -177,5 +177,5 @@
     <span>CC BY 4.0</span>
   </div>
 </div></footer>
-<script src="assets/app.js?v=20261227080521"></script>
+<script src="assets/app.js?v=20261228080531"></script>
 </body></html>

@@ -109,6 +109,23 @@
     "summary": ""
   },
   {
+    "id": "9f2000e5676b",
+    "title": "Cybersecurity & AI Global Challenge 2.0 (2027)",
+    "organizer": "M/s SS HACKER TEAM",
+    "mode": "online",
+    "city": null,
+    "status": "open",
+    "deadline": "2027-03-26",
+    "ai_level": "core",
+    "tracks": [
+      "Default Track"
+    ],
+    "directions": [
+      "llm"
+    ],
+    "summary": ""
+  },
+  {
     "id": "cf5b09f6b87b",
     "title": "OpenLET 具身智能挑战赛",
     "organizer": "开放原子开源基金会丨OpenLET 具身智能开源数据集社区",
@@ -502,102 +519,6 @@
       "compute"
     ],
     "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测"
-  },
-  {
-    "id": "c60e42bd1ffe",
-    "title": "基于无人机的玉米苗检测挑战赛",
-    "organizer": "中国农业大学",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-28",
-    "ai_level": "platform",
-    "tracks": [
-      "计算机视觉",
-      "算法赛"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm",
-      "autonomous"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "21454fa7efac",
-    "title": "基于智能眼镜的第一视角阳光玫瑰劳作动作识别挑战赛",
-    "organizer": "中国农业大学",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-28",
-    "ai_level": "platform",
-    "tracks": [
-      "计算机视觉",
-      "算法赛"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "1712b226ef79",
-    "title": "果粒着色阶段智能分级挑战赛",
-    "organizer": "中国农业大学",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-28",
-    "ai_level": "platform",
-    "tracks": [
-      "计算机视觉",
-      "算法赛"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "69ae8f54528a",
-    "title": "玉米出苗期杂草目标检测挑战赛",
-    "organizer": "中国农业大学",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-28",
-    "ai_level": "platform",
-    "tracks": [
-      "计算机视觉",
-      "算法赛"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "babe69fb0ddb",
-    "title": "阳光玫瑰葡萄花穗完整性判断与分割挑战赛",
-    "organizer": "中国农业大学",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-28",
-    "ai_level": "platform",
-    "tracks": [
-      "计算机视觉",
-      "算法赛"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm"
-    ],
-    "summary": ""
   },
   {
     "id": "0e5440864541",
