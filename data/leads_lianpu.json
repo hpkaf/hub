@@ -328,5 +328,25 @@
     "status": "pending",
     "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
     "first_seen": "2026-12-23T08:04:57"
+  },
+  {
+    "title": "AI Memory Mini Hackathon 烂摊子接力赛 | 上海",
+    "city": "上海",
+    "url": "https://lianpu.com/event/ai-memory-mini-hackathon-lan-tan-zi-jie-li-sai-shang-hai",
+    "source": "lianpu",
+    "source_url": "https://lianpu.com/topics/shanghai-ai",
+    "status": "pending",
+    "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
+    "first_seen": "2026-12-29T08:04:27"
+  },
+  {
+    "title": "ATOX APAC Challenge 2027 亚太青年 AI × 数字创新挑战赛",
+    "city": "深圳",
+    "url": "https://lianpu.com/event/atox-apac-challenge-2027",
+    "source": "lianpu",
+    "source_url": "https://lianpu.com/topics/shenzhen-ai",
+    "status": "pending",
+    "status_note": "联谱聚合页；需找到主办方官方报名页后再决定是否收录",
+    "first_seen": "2026-12-29T08:04:34"
   }
 ]
