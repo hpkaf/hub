@@ -444,25 +444,6 @@
     "summary": "天工计划·鸿蒙智能体开发者激励（下称“计划”或“天工计划”）是由华为发起的开发者支持项目，旨在鼓励开发者参与AI生态创新，推动鸿蒙AI生态的建设和繁荣发展。"
   },
   {
-    "id": "7461baf67a94",
-    "title": "深圳第四届湾区青年戏剧季·AI戏剧共创营·戏剧季黑客松",
-    "organizer": "图灵造物",
-    "mode": "offline",
-    "city": "深圳",
-    "status": "open",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "AI戏剧",
-      "AIGC",
-      "黑客松"
-    ],
-    "directions": [
-      "aigc"
-    ],
-    "summary": ""
-  },
-  {
     "id": "bfd3aecdcbab",
     "title": "火山杯 Agent 创新大赛",
     "organizer": "火山引擎",
@@ -519,26 +500,6 @@
       "compute"
     ],
     "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测"
-  },
-  {
-    "id": "0e5440864541",
-    "title": "SMP 2026 大模型图网络决策挑战赛",
-    "organizer": "中国中文信息学会社会媒体处理专委会（中国传媒大学、北京邮电大学承办）",
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": "2026-09-30",
-    "ai_level": "core",
-    "tracks": [
-      "大模型+多智能体",
-      "图网络决策",
-      "casevo 框架"
-    ],
-    "directions": [
-      "agent",
-      "llm"
-    ],
-    "summary": "SMP 2026 大模型图网络决策挑战赛 一、赛事简介 第十四届全国社会媒体处理大会（SMP 2026）将于 2026 年 11 月 12 日至 15 日在北京召开。本届大会的主题是“大模型驱动人机共生”"
   },
   {
     "id": "3d0e7fb3cd2f",

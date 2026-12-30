@@ -305,7 +305,7 @@
     "mode": "online",
     "city": null,
     "start_date": "2026-12-10",
-    "end_date": "2026-12-29",
+    "end_date": "2027-01-01",
     "deadline": "2026-12-14",
     "prize": "10000 USD",
     "tracks": [
@@ -463,25 +463,6 @@
     "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI,黑客松,AIGC创作; 地址=报名后可查看详细地址; 状态=4"
   },
   {
-    "title": "深圳第四届湾区青年戏剧季·AI戏剧共创营·戏剧季黑客松",
-    "organizer": "图灵造物",
-    "mode": "offline",
-    "city": "深圳",
-    "start_date": "2026-11-19",
-    "end_date": "2026-12-29",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "AI戏剧",
-      "AIGC",
-      "黑客松"
-    ],
-    "url": "https://www.huodongxing.com/event/6887876169600",
-    "source": "huodongxing",
-    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
-    "notes": "活动行详情内嵌 ativityJson; 标签=AI戏剧,AIGC,黑客松; 地址=光明区马术中心·骑士之家; 状态=1"
-  },
-  {
     "title": "河南青少年AI黑客松实战营",
     "organizer": "AI黄埔学院",
     "mode": "offline",
@@ -594,5 +575,24 @@
     "source": "huodongxing",
     "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
     "notes": "活动行详情内嵌 ativityJson; 标签=AI黑客松,软硬件项目,路演总决赛; 地址=ai应用商店(张江人工智能创新小镇) - 浦东新区海科路1650号; 状态=4"
+  },
+  {
+    "title": "西安青少年·AI黑客松·一日实战营（2日2场）",
+    "organizer": "AI黄埔学院",
+    "mode": "offline",
+    "city": "西安",
+    "start_date": "2026-07-25",
+    "end_date": "2026-07-26",
+    "deadline": null,
+    "prize": null,
+    "tracks": [
+      "青少年AI教育",
+      "AI黑客松",
+      "编程实战"
+    ],
+    "url": "https://www.huodongxing.com/event/9869867388500",
+    "source": "huodongxing",
+    "source_url": "https://www.huodongxing.com/search?qs=AI%E9%BB%91%E5%AE%A2%E6%9D%BE",
+    "notes": "活动行详情内嵌 ativityJson; 标签=青少年AI教育,AI黑客松,编程实战; 地址=报名后可查看详细地址; 状态=4"
   }
 ]
