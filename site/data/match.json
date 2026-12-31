@@ -19,7 +19,7 @@
     "summary": ""
   },
   {
-    "id": "e5e3c131e6f2",
+    "id": "88f3bccce94a",
     "title": "魔搭 AI 公开赛2027",
     "organizer": null,
     "mode": null,
@@ -744,23 +744,6 @@
       "other"
     ],
     "summary": ""
-  },
-  {
-    "id": "ea6b6bc9088d",
-    "title": "MICCAI2026 Challenge: GAVE2",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "closed",
-    "deadline": null,
-    "ai_level": "core",
-    "tracks": [
-      "CV"
-    ],
-    "directions": [
-      "other"
-    ],
-    "summary": "MICCAI2026 Challenge: Generalized Analysis of Vessels in Eye Edition 2 (GAVE2)｜CV"
   },
   {
     "id": "fd3fe1189857",

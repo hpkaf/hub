@@ -678,8 +678,8 @@
     
     var payNeedApplyTicketsJson = [];
     var quantityText = '50';
-    var regWebTokenName = "wt_d2edf2722ec1f0c";
-    var regWebTokenValue = "12DAFB4B5F34DB692D6F5D9E48FAD4283E940D83752727DC16F1744E9A4891741C9A156668E08F1210";
+    var regWebTokenName = "wt_a94fb6c40ee58ee";
+    var regWebTokenValue = "12ACD8CCF42C7FB711764258F39E12672EB010DCA8B3A82173932140BFFF7B121D7DA61EB6B3119B82";
     var ViewBag = {
         widget: false,
         reqpt: "False",
@@ -739,7 +739,7 @@
   var url = "https://hdxu.cn/fC3CI";
 
   var relevanceList = null;
-  var recommendActs = [];
+  var recommendActs = [{"Id":5879942858300,"Type":0,"Featureds":[9,28],"Title":"把握 OPC 产业新机遇，个人转型 AI 服务创业，项目闭门深度交流【太原】","Logo":"202609/5879942858300/866110714527403.jpg","LogoV2":"202609/5879942858300/906110714525584_v2.jpg","LogoV2Small":"202609/5879942858300/906110714525584_v2small.jpg","Start":"\/Date(1798696800000)\/","End":"\/Date(1798711200000)\/","StartShort":"12/31 14:00","EndShort":"12/31 18:00","City":"太原","Address":"小店区南中环街529号A座11层晋商行","Location":null,"Category":11,"Tag":"企业AI服务,AI创业,城市合伙人","MaxInstance":500,"InstanceNumber":24,"Status":1,"IsPrivate":false,"Organizers":[581329729987],"ActivityTickets":[{"SN":1,"Status":0,"Price":0,"Currency":null,"Title":"免费票","Logo":null,"Description":"","DescriptionEn":"","Desc":"","SysCouponDesc":"","SysCouponDescEn":"","Quantity":0,"SoldNumber":0,"BookNumber":0,"BookStart":null,"BookEnd":null,"QuantityUnit":1,"MinOrder":1,"MaxOrder":1,"NeedApply":true,"AutoApply":0,"EffectiveDate":null,"ExpiredDate":null,"WeekDayRepeat":null,"Group":null,"CouponId":0,"IsHide":false,"MembersType":0,"Enabled":false,"BookPeriodStr":null,"EffectPeriodStr":null,"StatusStr":null,"OrderNums":null,"IsSeriesTicket":false,"DisPrice":0,"PriceStr":"免费","SrcPriceStr":null,"Discount":null,"Token":null}],"Setting":{"IsAdmin":false,"IsPrivate":false,"ShowRegisterStatus":false,"RemindNotes":null,"Summary":"可复制","Layout":null,"RequireParticipant":false,"ShowMembers":true,"Province":"山西","HdxTags":"AI,创业","RefundType":"0","RefundContact":null,"RefundPrinciple":null,"ApplyReject":0,"IsOnlyWeixin":false,"ReqCoupon":null,"RWMsg":null,"AdBlock":true,"RequireContact":2,"TicketValidRule":null,"RankRemark":null,"CourseAssistantWechat":null,"PlaybackMemberSN":null,"PromoteCopywriting":"添加审核","PromoteQrCode":"/logo/202609/5879942858300/496177952909403.jpg","PrivacyAgreement":null,"PrivacyAgreementUrl":null,"ContactOrg":true,"ContactOrgPhone":"13709054197","ContactOrgEmail":"1075139635@qq.com","ContactOrgQrCode":"/logo/202609/5879942858300/316177952701906.jpg","ContactOrgDescription":"添加审核","ShowAddressAfterRegister":true,"OrgInvoicing":0,"BrandLogo":null,"PcBanner":null,"MobileBanner":null,"ThemeColor":null,"BgColor":null,"AgentInvoiceRate":0,"RealnameRegistration":false,"RealnameRegistrationInstanceNumber":0,"ChannelCodeEnabled":false,"AcceleratedReview":false,"AllowModifySignupInfo":false,"ValidatePreHours":0},"IsFree":true,"Follows":88,"StaticMode":false,"VisitNumber":3314,"Token":null,"CreateDate":"\/Date(1790240886000)\/","UpdateDate":"\/Date(1798647113000)\/","Mode":"","AddrRemark":null,"ActivityGuests":null,"AcquiringMode":-1,"IsOwnerMchReady":false,"ExConfig":null,"IsHomeH5":false,"IsTicketH5":false}];
 
   var HasCoupons = {
 		HasCoupon: false,
@@ -747,13 +747,13 @@
 		couponMsg: ""
 	}
   var liveRoomId = 0;
-  var webTokenValue1 = '12AF857C617D2EF1041F8F82CED82EF5EEE5267FD1F1DCA8D69D1107C6EA10E503761C9296BA38C5B17E71AD62E680880CA2A24B6819395C04'
-  var webTokenValue = "126A21F72305B8483D340E7ACCF88C8AC5C9D01EA737223C5F1BBA98466D17D6BE3CC3C8C43467F1E9"
-  var webTokenValue3 = "12A7B509300A032E3E9C23E4F23E3ADA021837E2FC0B94A03626FD9E17352A8B6F7F29EB440E7D8C62"
+  var webTokenValue1 = '12D24162F78C6F58DC502EF9D3476E9EC1DFF68EC72E70516B3AC81D49A970A6FC17975335EA1B23FDF4775163B70E54D525D656EE83B24DDB'
+  var webTokenValue = "12F3FB87FD78623959219F654D8B08A799953B4E29A5C7B6A572CEC0E57B6D7789869E17A41DCBEBB0"
+  var webTokenValue3 = "122853287766F4EEBF6C355965FF6BC1C7CD13E6F8E832EC248EAEF55ED70B4C4504CA258E066B8237"
   var addressContent = `山西太原报名后可查看详细地址`
   var addressContentEn = `报名后可查看详细地址 , TaiYuan,ShanXi`
   let ativityTimeEn = "Sun, 09 Aug 2026 09:00:00 GMT ～ Mon, 10 Aug 2026 18:00:00 GMT"
-  var dateFrom = "2026-11-30 08:01:12"
+  var dateFrom = "2026-12-01 08:01:13"
   dateFrom = ""
 </script>
 <style>
@@ -1314,7 +1314,7 @@
 		$.ajax({
 			url: '/comment/publish',
 			type: "POST",
-			data: { "type": 0, "target": 7872142455800, "comment": textval, "replyId": replyId, "webTokenValue":"126A21F72305B8483D64C440D55112C725E0E51C0F4E873BD7C10628A9ABC52CB13B8CE0A74C380F2A" },
+			data: { "type": 0, "target": 7872142455800, "comment": textval, "replyId": replyId, "webTokenValue":"12F3FB87FD78623959296207B029173971D3CB390134098FFA4F759FD16B9A51568A64281503976AB6" },
 			success: function (data) {
                 if(data.result){
                   if(isReply){
@@ -2155,7 +2155,7 @@
 		        $.ajax({
 		            url: '/suggest',
 		            type: "POST",
-		            data: { "contact": sContactVal, "content": sContentVal, "token":"12A7B509300A032E3EE1E2066CC192EFB52D2CAB37FA7F20A966F0AA5A2CC7CCEA25401E718596E80C" },
+		            data: { "contact": sContactVal, "content": sContentVal, "token":"122853287766F4EEBF455180B94A32F402DD951543A334BAAD7AF2BC6E0A93671600ADF1D7DDC94156" },
 		            success: function (data) {
 		                window.alert("我们已收到您反馈的意见，感谢对我们的支持。");
 		                $("#home_feedback_layer").modal("hide");
@@ -2224,6 +2224,6 @@
         <noscript><img src="https://d5nxst8fruw4z.cloudfront.net/atrk.gif?account=GgKTe1aoiI00WL" style="display:none" height="1" width="1" alt="" /></noscript>
         <!-- End Alexa Certify Javascript -->
 
-        <input type="hidden" value="exweb01"/>
+        <input type="hidden" value="web02"/>
 	</body>
 </html>

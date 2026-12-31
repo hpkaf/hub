@@ -2,9 +2,9 @@
   "site": "AI 赛事雷达",
   "homepage": "https://race.howfun.cn/",
   "description": "每一场都经过人工核验：官方链接、报名截止、线上 / 线下，点开就能报名。 含近 90 天已结束赛事（status=closed），供检索与存档。",
-  "updated": "2026-12-30T00:05:34Z",
+  "updated": "2026-12-31T00:05:37Z",
   "cadence": "daily 08:00 Asia/Shanghai",
-  "count": 45,
+  "count": 44,
   "license": "CC BY 4.0 (attribution: AI 赛事雷达)",
   "attribution": "数据来自 AI 赛事雷达，报名与奖金以主办方官方页面为准",
   "fields": {
@@ -57,13 +57,13 @@
       ],
       "status": "closing",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
-      "id": "e5e3c131e6f2",
+      "id": "88f3bccce94a",
       "title": "魔搭 AI 公开赛2027",
       "organizer": null,
       "mode": null,
@@ -80,17 +80,17 @@
         "llm",
         "open"
       ],
-      "url": "https://modelscope.cn/events/468/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+      "url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list",
       "source": "modelscope",
       "sources": [
         "modelscope"
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
-      "first_seen": "2026-12-23T08:05:55",
-      "last_seen": "2026-12-30T08:05:34"
+      "first_seen": "2026-12-31T08:05:36",
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "6337526b7abb",
@@ -118,10 +118,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-12-19T08:05:49",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "acdd6a7080e1",
@@ -149,10 +149,10 @@
       ],
       "status": "open",
       "ai_level": "track",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:39:23",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "dff3692c8b13",
@@ -178,10 +178,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-12-01T08:05:44",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "1811bbe1bd7d",
@@ -207,10 +207,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-12-01T08:05:44",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "9f2000e5676b",
@@ -236,10 +236,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-12-28T08:05:31",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "cf5b09f6b87b",
@@ -268,10 +268,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "844cce87824f",
@@ -301,10 +301,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-10T08:05:51",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "95ebc2bd22c1",
@@ -313,7 +313,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-30",
+      "end_date": "2026-12-31",
       "deadline": null,
       "prize": "￥10,000,000",
       "tracks": [],
@@ -328,10 +328,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "cbca4a1eae45",
@@ -356,10 +356,10 @@
       ],
       "status": "open",
       "ai_level": "other",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "c8e2acd7a03e",
@@ -384,10 +384,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "f1a5e296d879",
@@ -415,10 +415,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "51f61f4f129e",
@@ -446,10 +446,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "e7dffd72a861",
@@ -475,10 +475,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "04ea79cafa53",
@@ -502,10 +502,10 @@
       ],
       "status": "open",
       "ai_level": "other",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "db0d1dfbf7f0",
@@ -533,10 +533,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "fe67b063dfb9",
@@ -564,10 +564,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "459842ff0003",
@@ -596,10 +596,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "5dabc3dc90a5",
@@ -627,10 +627,10 @@
       ],
       "status": "open",
       "ai_level": "track",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "262785fdd6f9",
@@ -654,10 +654,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "05ce2b5f7d65",
@@ -666,7 +666,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-30",
+      "end_date": "2026-12-31",
       "deadline": null,
       "prize": "￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化",
       "tracks": [],
@@ -681,10 +681,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "5602055a7732",
@@ -693,7 +693,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-30",
+      "end_date": "2026-12-31",
       "deadline": null,
       "prize": "国家气象部门合作机会",
       "tracks": [],
@@ -709,10 +709,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "094f5bca46a6",
@@ -740,10 +740,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "384ec6224bd6",
@@ -770,10 +770,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "bfd3aecdcbab",
@@ -800,10 +800,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "1f4f5ff53ed4",
@@ -832,10 +832,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "bcad4c1c92d9",
@@ -864,10 +864,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "3d0e7fb3cd2f",
@@ -893,10 +893,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T18:34:04",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "312063dc7ec9",
@@ -923,10 +923,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "0f21cf92282d",
@@ -953,10 +953,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "18d9e2649373",
@@ -985,10 +985,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "9d1e77a417ba",
@@ -1016,10 +1016,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "625b5a71ebac",
@@ -1048,10 +1048,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "3770f5a44e8f",
@@ -1079,10 +1079,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "1fe2ff118454",
@@ -1110,10 +1110,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "72fe5f5ee153",
@@ -1141,10 +1141,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "c23a3e9cad51",
@@ -1171,10 +1171,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "54230fde8632",
@@ -1202,10 +1202,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:04:00",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "a03cf4b9cd2f",
@@ -1233,10 +1233,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-12-02T08:05:41",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "041914cf0696",
@@ -1264,39 +1264,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-12-15T08:02:40",
-      "last_seen": "2026-12-30T08:05:34"
-    },
-    {
-      "id": "ea6b6bc9088d",
-      "title": "MICCAI2026 Challenge: GAVE2",
-      "organizer": null,
-      "mode": "online",
-      "city": null,
-      "start_date": "2026-05-20",
-      "end_date": "2026-10-01",
-      "deadline": null,
-      "prize": "1000 USD",
-      "tracks": [
-        "CV"
-      ],
-      "summary": "MICCAI2026 Challenge: Generalized Analysis of Vessels in Eye Edition 2 (GAVE2)｜CV",
-      "directions": [
-        "other"
-      ],
-      "url": "https://aistudio.baidu.com/competition/detail/1463/0/introduction",
-      "source": "aistudio",
-      "sources": [
-        "aistudio"
-      ],
-      "status": "closed",
-      "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
-      "verify_code": 200,
-      "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "fd3fe1189857",
@@ -1324,10 +1295,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-12-15T08:02:40",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "ee8e836e4cee",
@@ -1355,10 +1326,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     },
     {
       "id": "b35ca2ba7b8e",
@@ -1386,10 +1357,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-30T08:05:34",
+      "verified_at": "2026-12-31T08:05:36",
       "verify_code": 200,
       "first_seen": "2026-12-11T08:06:36",
-      "last_seen": "2026-12-30T08:05:34"
+      "last_seen": "2026-12-31T08:05:36"
     }
   ]
 }

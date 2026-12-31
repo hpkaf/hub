@@ -11,35 +11,14 @@
     "tracks": [
       "黑客松"
     ],
-    "url": "https://modelscope.cn/events/468/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list",
     "source": "modelscope",
     "source_url": "https://modelscope.cn/events",
     "evidence": null,
     "notes": "魔搭活动页（进行中）：魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、他山科学智能社区、vLLM 等一线开源社区与实验室，推出 8 大方向、27 道真实课题。 你可以独立参赛，也可以组成 2–3 人小队。在两个月里，你将与开源项目维护者和课题负责人一起拆解问题、实现方案、验证结果。作品须可运行、可复现，并在魔搭社区和 GitHub 同步开源、互附链接。 选手报名截至 2027 年 1 月 10 日 18:00（北京时间）。如需寻找队友，可前往「参赛队伍」。",
     "registration_closed": false,
-    "id": "e5e3c131e6f2",
-    "status": "open"
-  },
-  {
-    "title": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
-    "organizer": null,
-    "mode": null,
-    "city": null,
-    "start_date": null,
-    "end_date": null,
-    "deadline": "2027-01-01",
-    "prize": "0",
-    "tracks": [
-      "应用开发赛"
-    ],
-    "url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list",
-    "source": "modelscope",
-    "source_url": "https://modelscope.cn/events",
-    "evidence": null,
-    "notes": "魔搭活动页（进行中）：2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
-    "registration_closed": false,
     "id": "88f3bccce94a",
-    "status": "closing"
+    "status": "open"
   },
   {
     "title": "Build on SGLang 线上黑客松",
@@ -53,13 +32,13 @@
     "tracks": [
       "黑客松"
     ],
-    "url": "https://modelscope.cn/events/462/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list",
+    "url": "https://modelscope.cn/events/468/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list",
     "source": "modelscope",
     "source_url": "https://modelscope.cn/events",
     "evidence": null,
     "notes": "魔搭活动页（进行中）：Build on SGLang 线上黑客松",
     "registration_closed": false,
-    "id": "3cce63d21cc3",
+    "id": "391729f6604f",
     "status": "closing"
   },
   {
@@ -95,13 +74,13 @@
     "tracks": [
       "应用开发赛"
     ],
-    "url": "https://modelscope.cn/events",
+    "url": "https://modelscope.cn/events/452/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list",
     "source": "modelscope",
     "source_url": "https://modelscope.cn/events",
     "evidence": null,
     "notes": "魔搭活动页（进行中）：VentureD黑客松2027上海站正式开启招募！",
     "registration_closed": false,
-    "id": "8738669c012d",
+    "id": "5cd74071064d",
     "status": "open"
   },
   {
@@ -121,25 +100,6 @@
     "notes": null,
     "registration_closed": false,
     "id": "04ea79cafa53",
-    "status": "open"
-  },
-  {
-    "title": "自主数据科学系统生态共建计划",
-    "organizer": null,
-    "mode": null,
-    "city": null,
-    "start_date": "2026-02-04",
-    "end_date": "2026-12-30",
-    "deadline": null,
-    "prize": "论文联合署名+清华大学深造机会+深度合作邀约+电子证书",
-    "tracks": [],
-    "url": "https://www.heywhale.com/mw/competition/6982fd2fe782130e4c6fbd6a",
-    "source": "heywhale",
-    "source_url": "https://www.heywhale.com/home/competition",
-    "evidence": null,
-    "notes": null,
-    "registration_closed": false,
-    "id": "9277ec46e573",
     "status": "open"
   },
   {
@@ -205,7 +165,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-30",
+    "end_date": "2026-12-31",
     "deadline": null,
     "prize": "￥10,000,000",
     "tracks": [],
@@ -224,7 +184,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-30",
+    "end_date": "2026-12-31",
     "deadline": null,
     "prize": "￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化",
     "tracks": [],
@@ -243,7 +203,7 @@
     "mode": null,
     "city": null,
     "start_date": null,
-    "end_date": "2026-12-30",
+    "end_date": "2026-12-31",
     "deadline": null,
     "prize": "国家气象部门合作机会",
     "tracks": [],
