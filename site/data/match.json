@@ -1,24 +1,5 @@
 [
   {
-    "id": "c2e042442ff6",
-    "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "closing",
-    "deadline": "2026-12-31",
-    "ai_level": "core",
-    "tracks": [
-      "自然语言处理",
-      "大语言模型"
-    ],
-    "directions": [
-      "llm",
-      "multimodal"
-    ],
-    "summary": ""
-  },
-  {
     "id": "88f3bccce94a",
     "title": "魔搭 AI 公开赛2027",
     "organizer": null,
@@ -233,42 +214,6 @@
     "summary": ""
   },
   {
-    "id": "51f61f4f129e",
-    "title": "2026CCKS系列赛",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "自然语言处理",
-      "大语言模型",
-      "学术顶会论文发表"
-    ],
-    "directions": [
-      "llm"
-    ],
-    "summary": ""
-  },
-  {
-    "id": "e7dffd72a861",
-    "title": "2026CCL系列赛",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "学术顶会论文发表"
-    ],
-    "directions": [
-      "llm"
-    ],
-    "summary": ""
-  },
-  {
     "id": "04ea79cafa53",
     "title": "2026全国大数据与计算智能挑战赛",
     "organizer": null,
@@ -340,25 +285,6 @@
       "vertical"
     ],
     "summary": ""
-  },
-  {
-    "id": "5dabc3dc90a5",
-    "title": "AlgoBharat Regional Hackathons",
-    "organizer": "Algorand",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "track",
-    "tracks": [
-      "Open Innovation",
-      "Future of Finance ( DeFi & Payments )",
-      "Agentic Commerece ( X402 & Agentic Payme"
-    ],
-    "directions": [
-      "agent"
-    ],
-    "summary": "Empowering Builders Through Algorand-Powered Hackathons AlgoBharat Regional Hackathon Sponsorship Program is designed to enable Web3 communities, colleges, developers and builders across India to..."
   },
   {
     "id": "262785fdd6f9",
@@ -460,46 +386,6 @@
       "agent"
     ],
     "summary": ""
-  },
-  {
-    "id": "1f4f5ff53ed4",
-    "title": "第四届开放原子大赛",
-    "organizer": "开放原子开源基金会",
-    "mode": "hybrid",
-    "city": null,
-    "status": "unknown",
-    "deadline": null,
-    "ai_level": "other",
-    "tracks": [
-      "开源操作系统",
-      "开源数据库",
-      "开源行业解决方案",
-      "开源智能硬件"
-    ],
-    "directions": [
-      "open"
-    ],
-    "summary": "开放原子大赛旨在联合开源组织、企事业单位、高等院校、科研院所、行业组织、投融资机构等多方资源，充分发挥产业链生态上下游的协同能力，基于开源共享、共建共治的原则共同举办。我们将搭建面向全球开源领域的前沿技术竞争、优秀人才选拔创新成果展示、商业转化引导和对接交流合作平台，广泛传播开源文化、普及开源知识、推广开源项目、提升开源技能，为推进全球开源生态繁荣和可持续发展提供动力。"
-  },
-  {
-    "id": "bcad4c1c92d9",
-    "title": "野生动物目标检测挑战赛",
-    "organizer": "北京百度网讯科技有限公司",
-    "mode": "online",
-    "city": null,
-    "status": "open",
-    "deadline": null,
-    "ai_level": "platform",
-    "tracks": [
-      "CV",
-      "目标检测"
-    ],
-    "directions": [
-      "multimodal",
-      "algorithm",
-      "compute"
-    ],
-    "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测"
   },
   {
     "id": "3d0e7fb3cd2f",
@@ -801,5 +687,45 @@
       "aigc"
     ],
     "summary": ""
+  },
+  {
+    "id": "1f4f5ff53ed4",
+    "title": "第四届开放原子大赛",
+    "organizer": "开放原子开源基金会",
+    "mode": "hybrid",
+    "city": null,
+    "status": "closed",
+    "deadline": null,
+    "ai_level": "other",
+    "tracks": [
+      "开源操作系统",
+      "开源数据库",
+      "开源行业解决方案",
+      "开源智能硬件"
+    ],
+    "directions": [
+      "open"
+    ],
+    "summary": "开放原子大赛旨在联合开源组织、企事业单位、高等院校、科研院所、行业组织、投融资机构等多方资源，充分发挥产业链生态上下游的协同能力，基于开源共享、共建共治的原则共同举办。我们将搭建面向全球开源领域的前沿技术竞争、优秀人才选拔创新成果展示、商业转化引导和对接交流合作平台，广泛传播开源文化、普及开源知识、推广开源项目、提升开源技能，为推进全球开源生态繁荣和可持续发展提供动力。"
+  },
+  {
+    "id": "bcad4c1c92d9",
+    "title": "野生动物目标检测挑战赛",
+    "organizer": "北京百度网讯科技有限公司",
+    "mode": "online",
+    "city": null,
+    "status": "closed",
+    "deadline": null,
+    "ai_level": "platform",
+    "tracks": [
+      "CV",
+      "目标检测"
+    ],
+    "directions": [
+      "multimodal",
+      "algorithm",
+      "compute"
+    ],
+    "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测"
   }
 ]

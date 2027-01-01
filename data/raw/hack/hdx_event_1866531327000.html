@@ -678,8 +678,8 @@
     
     var payNeedApplyTicketsJson = [];
     var quantityText = '40';
-    var regWebTokenName = "wt_6fcfbc9bcacea16";
-    var regWebTokenValue = "12ACD8CCF42C7FB71178D883DA5CE0ACAB6E5BD6C77418F10176E760544F7A3FA0945C787E3EDB2A72";
+    var regWebTokenName = "wt_16d6bf75a8f370b";
+    var regWebTokenValue = "12ACD8CCF42C7FB7110FC1F6C742B3FD32C843632509D778D3CEFA1836D2A79372F03C8D5436C24B18";
     var ViewBag = {
         widget: false,
         reqpt: "False",
@@ -739,7 +739,7 @@
   var url = "https://hdxu.cn/1K1lA";
 
   var relevanceList = null;
-  var recommendActs = [{"Id":5879942858300,"Type":0,"Featureds":[9,28],"Title":"把握 OPC 产业新机遇，个人转型 AI 服务创业，项目闭门深度交流【太原】","Logo":"202609/5879942858300/866110714527403.jpg","LogoV2":"202609/5879942858300/906110714525584_v2.jpg","LogoV2Small":"202609/5879942858300/906110714525584_v2small.jpg","Start":"\/Date(1798696800000)\/","End":"\/Date(1798711200000)\/","StartShort":"12/31 14:00","EndShort":"12/31 18:00","City":"太原","Address":"小店区南中环街529号A座11层晋商行","Location":null,"Category":11,"Tag":"企业AI服务,AI创业,城市合伙人","MaxInstance":500,"InstanceNumber":24,"Status":1,"IsPrivate":false,"Organizers":[581329729987],"ActivityTickets":[{"SN":1,"Status":0,"Price":0,"Currency":null,"Title":"免费票","Logo":null,"Description":"","DescriptionEn":"","Desc":"","SysCouponDesc":"","SysCouponDescEn":"","Quantity":0,"SoldNumber":0,"BookNumber":0,"BookStart":null,"BookEnd":null,"QuantityUnit":1,"MinOrder":1,"MaxOrder":1,"NeedApply":true,"AutoApply":0,"EffectiveDate":null,"ExpiredDate":null,"WeekDayRepeat":null,"Group":null,"CouponId":0,"IsHide":false,"MembersType":0,"Enabled":false,"BookPeriodStr":null,"EffectPeriodStr":null,"StatusStr":null,"OrderNums":null,"IsSeriesTicket":false,"DisPrice":0,"PriceStr":"免费","SrcPriceStr":null,"Discount":null,"Token":null}],"Setting":{"IsAdmin":false,"IsPrivate":false,"ShowRegisterStatus":false,"RemindNotes":null,"Summary":"可复制","Layout":null,"RequireParticipant":false,"ShowMembers":true,"Province":"山西","HdxTags":"AI,创业","RefundType":"0","RefundContact":null,"RefundPrinciple":null,"ApplyReject":0,"IsOnlyWeixin":false,"ReqCoupon":null,"RWMsg":null,"AdBlock":true,"RequireContact":2,"TicketValidRule":null,"RankRemark":null,"CourseAssistantWechat":null,"PlaybackMemberSN":null,"PromoteCopywriting":"添加审核","PromoteQrCode":"/logo/202609/5879942858300/496177952909403.jpg","PrivacyAgreement":null,"PrivacyAgreementUrl":null,"ContactOrg":true,"ContactOrgPhone":"13709054197","ContactOrgEmail":"1075139635@qq.com","ContactOrgQrCode":"/logo/202609/5879942858300/316177952701906.jpg","ContactOrgDescription":"添加审核","ShowAddressAfterRegister":true,"OrgInvoicing":0,"BrandLogo":null,"PcBanner":null,"MobileBanner":null,"ThemeColor":null,"BgColor":null,"AgentInvoiceRate":0,"RealnameRegistration":false,"RealnameRegistrationInstanceNumber":0,"ChannelCodeEnabled":false,"AcceleratedReview":false,"AllowModifySignupInfo":false,"ValidatePreHours":0},"IsFree":true,"Follows":88,"StaticMode":false,"VisitNumber":3314,"Token":null,"CreateDate":"\/Date(1790240886000)\/","UpdateDate":"\/Date(1798647113000)\/","Mode":"","AddrRemark":null,"ActivityGuests":null,"AcquiringMode":-1,"IsOwnerMchReady":false,"ExConfig":null,"IsHomeH5":false,"IsTicketH5":false}];
+  var recommendActs = [];
 
   var HasCoupons = {
 		HasCoupon: false,
@@ -747,13 +747,13 @@
 		couponMsg: ""
 	}
   var liveRoomId = 0;
-  var webTokenValue1 = '12D24162F78C6F58DC9141B7DAD04EFED2C79926182D997934829F99B0D28C2C58F0336E0C4D69A0ADAB8B12F6F55E71AF632EDE90D2024DEE'
-  var webTokenValue = "12F3FB87FD7862395952847AFFBA728E4EE064C7E683B61813555B3E7D8D8B76B783114D67877D5967"
-  var webTokenValue3 = "122853287766F4EEBF1AC4947500BE741F6B396FB31C1CB3FB41452E47CEC1CEA1F51983724DC1096C"
+  var webTokenValue1 = '12D24162F78C6F58DC14F1A3D9288E0EB3A639B6800672EFBFDB4456181BB16ACC5E413F6E1D7BEE754D5346A01C850656F41102A277C373CA'
+  var webTokenValue = "12F3FB87FD7862395906529BEA5F7C03B6EF839CE2A48F0BC06DD3053B1FFF9F1574499B84A467350F"
+  var webTokenValue3 = "122853287766F4EEBF77B14A191EC1F2805138FE13DCAA2D7B53B3C07DF619C21899F692FA2680A186"
   var addressContent = `山西太原报名后可查看详细地址`
   var addressContentEn = `报名后可查看详细地址 , TaiYuan,ShanXi`
   let ativityTimeEn = "Sat, 11 Jul 2026 09:00:00 GMT ～ Sun, 12 Jul 2026 18:00:00 GMT"
-  var dateFrom = "2026-12-01 08:01:14"
+  var dateFrom = "2026-12-02 08:01:09"
   dateFrom = ""
 </script>
 <style>
@@ -1258,7 +1258,7 @@
 		$.ajax({
 			url: '/comment/publish',
 			type: "POST",
-			data: { "type": 0, "target": 1866531327000, "comment": textval, "replyId": replyId, "webTokenValue":"12F3FB87FD786239595753D121E14C6E2BA2D406AD73C901FF5A15DAC7D9DC7266E9CB77246C45A545" },
+			data: { "type": 0, "target": 1866531327000, "comment": textval, "replyId": replyId, "webTokenValue":"12F3FB87FD7862395945768C2A715FEE1DA5C4095A7A81CBA56F75E0CD58CDA7869C284306B03447D7" },
 			success: function (data) {
                 if(data.result){
                   if(isReply){
@@ -1809,7 +1809,7 @@
             <span class="line-border"></span>
             <a class="footer-link footer-link-right" href="https://cdn.huodongxing.com/html/ycz.html" target="_blank">营业性演出许可证</a>
           </p>
-          <p class="copyright flex copyright-box"><span data-i18n-text="Copyright">版权所有</span>：北京艾科创意信息技术有限公司<span class="line-border"></span>©2012-2026 Huodongxing.com All Right Reserved </p>
+          <p class="copyright flex copyright-box"><span data-i18n-text="Copyright">版权所有</span>：北京艾科创意信息技术有限公司<span class="line-border"></span>©2012-2027 Huodongxing.com All Right Reserved </p>
           
         </div></div>
       </div>
@@ -2099,7 +2099,7 @@
 		        $.ajax({
 		            url: '/suggest',
 		            type: "POST",
-		            data: { "contact": sContactVal, "content": sContentVal, "token":"122853287766F4EEBFEE8CA2B9546EF0DA5F70E2802B8195BAE94D5ACBD157FD99FFE9538BCA2B24B8" },
+		            data: { "contact": sContactVal, "content": sContentVal, "token":"122853287766F4EEBFCECEBF817DCCAD84D4D4CBA54F56E31C20BC39CE293B1FB71EB0CB37AA56AC1A" },
 		            success: function (data) {
 		                window.alert("我们已收到您反馈的意见，感谢对我们的支持。");
 		                $("#home_feedback_layer").modal("hide");

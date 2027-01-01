@@ -1,28 +1,15 @@
 [
   {
-    "id": "c2e042442ff6",
-    "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
-    "organizer": null,
-    "mode": "online",
-    "city": null,
-    "deadline": "2026-12-31",
-    "days": 0,
-    "when": "今天截止",
-    "prize": "20,000元",
-    "reason": "今天截止 · 20,000元 · 主办方待确认",
-    "url": "https://tianchi.aliyun.com/competition/entrance/532510"
-  },
-  {
     "id": "88f3bccce94a",
     "title": "魔搭 AI 公开赛2027",
     "organizer": null,
     "mode": null,
     "city": null,
     "deadline": "2027-01-10",
-    "days": 10,
-    "when": "10 天后截止",
+    "days": 9,
+    "when": "9 天后截止",
     "prize": "现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书",
-    "reason": "10 天后截止 · 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书 · 主办方待确认",
+    "reason": "9 天后截止 · 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书 · 主办方待确认",
     "url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list"
   },
   {
@@ -32,10 +19,23 @@
     "mode": "online",
     "city": null,
     "deadline": "2027-01-11",
-    "days": 11,
-    "when": "11 天后截止",
+    "days": 10,
+    "when": "10 天后截止",
     "prize": "2750 USD",
-    "reason": "11 天后截止 · 2750 USD · Tether",
+    "reason": "10 天后截止 · 2750 USD · Tether",
     "url": "https://dorahacks.io/hackathon/visionpsy"
+  },
+  {
+    "id": "acdd6a7080e1",
+    "title": "Spatial Joy 2026 Rokid 全球开发大赛",
+    "organizer": "Rokid 乐奇（灵伴科技）",
+    "mode": "hybrid",
+    "city": null,
+    "deadline": "2027-01-28",
+    "days": 27,
+    "when": "27 天后截止",
+    "prize": "主奖项金奖 ¥100,000×3 / 银奖 ¥80,000×6 / 铜奖 ¥50,000×9；AR 游戏赛道金奖 ¥200,000；行业命题赛道金奖 ¥200,000×3；另有专项奖与 Token 支持（税前）",
+    "reason": "27 天后截止 · 主奖项金奖 ¥100,000×3 / 银奖 ¥80,000×6 / 铜奖 ¥50,000×9；AR 游戏赛道金奖 ¥200,000；行业命题赛道金奖 ¥200,000×3；另有专项奖与 Token 支持（税前） · Rokid 乐奇（灵伴科技）",
+    "url": "https://spatialjoy.rokid.com/2026"
   }
 ]

@@ -387,25 +387,6 @@
     "notes": "DoraHacks API: tags=Cybersecurity,AI,Machine Learning,Ethical Hacking,Phishing Detection,LLM Security,FinTech,Cloud Security; ecosystem=Python,OpenAI,n8n,Azure,Linux"
   },
   {
-    "title": "AlgoBharat Regional Hackathons",
-    "organizer": "Algorand",
-    "mode": "online",
-    "city": null,
-    "start_date": "2026-03-19",
-    "end_date": "2026-12-31",
-    "deadline": null,
-    "prize": null,
-    "tracks": [
-      "Open Innovation",
-      "Future of Finance ( DeFi & Payments )",
-      "Agentic Commerece ( X402 & Agentic Payments )"
-    ],
-    "url": "https://dorahacks.io/hackathon/algobharat-regional-hack",
-    "source": "dorahacks",
-    "source_url": "https://dorahacks.io/hackathon",
-    "notes": "DoraHacks API: tags=Algorand,Web3,Blockchain,Crypto,ai,agentic commerce,x402,payments; ecosystem=Algorand"
-  },
-  {
     "title": "奥林匹斯青少年AI黑客松活动",
     "organizer": "早树VC",
     "mode": "offline",

@@ -2,9 +2,9 @@
   "site": "AI 赛事雷达",
   "homepage": "https://race.howfun.cn/",
   "description": "每一场都经过人工核验：官方链接、报名截止、线上 / 线下，点开就能报名。 含近 90 天已结束赛事（status=closed），供检索与存档。",
-  "updated": "2026-12-31T00:05:37Z",
+  "updated": "2027-01-01T00:05:23Z",
   "cadence": "daily 08:00 Asia/Shanghai",
-  "count": 44,
+  "count": 40,
   "license": "CC BY 4.0 (attribution: AI 赛事雷达)",
   "attribution": "数据来自 AI 赛事雷达，报名与奖金以主办方官方页面为准",
   "fields": {
@@ -32,37 +32,6 @@
   },
   "events": [
     {
-      "id": "c2e042442ff6",
-      "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
-      "organizer": null,
-      "mode": "online",
-      "city": null,
-      "start_date": "2026-08-07",
-      "end_date": "2026-12-31",
-      "deadline": "2026-12-31",
-      "prize": "20,000元",
-      "tracks": [
-        "自然语言处理",
-        "大语言模型"
-      ],
-      "summary": "",
-      "directions": [
-        "llm",
-        "multimodal"
-      ],
-      "url": "https://tianchi.aliyun.com/competition/entrance/532510",
-      "source": "tianchi",
-      "sources": [
-        "tianchi"
-      ],
-      "status": "closing",
-      "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
-      "verify_code": 200,
-      "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
-    },
-    {
       "id": "88f3bccce94a",
       "title": "魔搭 AI 公开赛2027",
       "organizer": null,
@@ -87,10 +56,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-31T08:05:36",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "6337526b7abb",
@@ -118,10 +87,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-19T08:05:49",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "acdd6a7080e1",
@@ -149,10 +118,10 @@
       ],
       "status": "open",
       "ai_level": "track",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:39:23",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "dff3692c8b13",
@@ -178,10 +147,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-01T08:05:44",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "1811bbe1bd7d",
@@ -207,10 +176,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-01T08:05:44",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "9f2000e5676b",
@@ -236,10 +205,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-28T08:05:31",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "cf5b09f6b87b",
@@ -268,10 +237,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "844cce87824f",
@@ -301,10 +270,10 @@
       ],
       "status": "open",
       "ai_level": "platform",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-10T08:05:51",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "95ebc2bd22c1",
@@ -313,7 +282,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-31",
+      "end_date": "2027-01-01",
       "deadline": null,
       "prize": "￥10,000,000",
       "tracks": [],
@@ -328,10 +297,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "cbca4a1eae45",
@@ -356,10 +325,10 @@
       ],
       "status": "open",
       "ai_level": "other",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "c8e2acd7a03e",
@@ -384,10 +353,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "f1a5e296d879",
@@ -415,70 +384,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
-    },
-    {
-      "id": "51f61f4f129e",
-      "title": "2026CCKS系列赛",
-      "organizer": null,
-      "mode": "online",
-      "city": null,
-      "start_date": "2026-05-01",
-      "end_date": "2026-12-31",
-      "deadline": null,
-      "prize": null,
-      "tracks": [
-        "自然语言处理",
-        "大语言模型",
-        "学术顶会论文发表"
-      ],
-      "summary": "",
-      "directions": [
-        "llm"
-      ],
-      "url": "https://tianchi.aliyun.com/competition/entrance/35",
-      "source": "tianchi",
-      "sources": [
-        "tianchi"
-      ],
-      "status": "open",
-      "ai_level": "platform",
-      "verified_at": "2026-12-31T08:05:36",
-      "verify_code": 200,
-      "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
-    },
-    {
-      "id": "e7dffd72a861",
-      "title": "2026CCL系列赛",
-      "organizer": null,
-      "mode": "online",
-      "city": null,
-      "start_date": "2026-05-15",
-      "end_date": "2026-12-31",
-      "deadline": null,
-      "prize": "40,000元",
-      "tracks": [
-        "学术顶会论文发表"
-      ],
-      "summary": "",
-      "directions": [
-        "llm"
-      ],
-      "url": "https://tianchi.aliyun.com/competition/entrance/36",
-      "source": "tianchi",
-      "sources": [
-        "tianchi"
-      ],
-      "status": "open",
-      "ai_level": "platform",
-      "verified_at": "2026-12-31T08:05:36",
-      "verify_code": 200,
-      "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "04ea79cafa53",
@@ -502,10 +411,10 @@
       ],
       "status": "open",
       "ai_level": "other",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "db0d1dfbf7f0",
@@ -533,10 +442,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "fe67b063dfb9",
@@ -564,10 +473,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "459842ff0003",
@@ -596,41 +505,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
-    },
-    {
-      "id": "5dabc3dc90a5",
-      "title": "AlgoBharat Regional Hackathons",
-      "organizer": "Algorand",
-      "mode": "online",
-      "city": null,
-      "start_date": "2026-03-19",
-      "end_date": "2026-12-31",
-      "deadline": null,
-      "prize": null,
-      "tracks": [
-        "Open Innovation",
-        "Future of Finance ( DeFi & Payments )",
-        "Agentic Commerece ( X402 & Agentic Payme"
-      ],
-      "summary": "Empowering Builders Through Algorand-Powered Hackathons AlgoBharat Regional Hackathon Sponsorship Program is designed to enable Web3 communities, colleges, developers and builders across India to...",
-      "directions": [
-        "agent"
-      ],
-      "url": "https://dorahacks.io/hackathon/algobharat-regional-hack",
-      "source": "dorahacks",
-      "sources": [
-        "dorahacks"
-      ],
-      "status": "open",
-      "ai_level": "track",
-      "verified_at": "2026-12-31T08:05:36",
-      "verify_code": 200,
-      "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "262785fdd6f9",
@@ -654,10 +532,10 @@
       ],
       "status": "open",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "05ce2b5f7d65",
@@ -666,7 +544,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-31",
+      "end_date": "2027-01-01",
       "deadline": null,
       "prize": "￥2,000,000+国家级平台项目+名企和事业单位实习及入职机会+创意后续转化",
       "tracks": [],
@@ -681,10 +559,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "5602055a7732",
@@ -693,7 +571,7 @@
       "mode": null,
       "city": null,
       "start_date": null,
-      "end_date": "2026-12-31",
+      "end_date": "2027-01-01",
       "deadline": null,
       "prize": "国家气象部门合作机会",
       "tracks": [],
@@ -709,10 +587,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:53:05",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "094f5bca46a6",
@@ -740,10 +618,10 @@
       ],
       "status": "unknown",
       "ai_level": "other",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "384ec6224bd6",
@@ -770,10 +648,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "bfd3aecdcbab",
@@ -800,74 +678,10 @@
       ],
       "status": "unknown",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
-    },
-    {
-      "id": "1f4f5ff53ed4",
-      "title": "第四届开放原子大赛",
-      "organizer": "开放原子开源基金会",
-      "mode": "hybrid",
-      "city": null,
-      "start_date": null,
-      "end_date": "2026-12-31",
-      "deadline": null,
-      "prize": null,
-      "tracks": [
-        "开源操作系统",
-        "开源数据库",
-        "开源行业解决方案",
-        "开源智能硬件"
-      ],
-      "summary": "开放原子大赛旨在联合开源组织、企事业单位、高等院校、科研院所、行业组织、投融资机构等多方资源，充分发挥产业链生态上下游的协同能力，基于开源共享、共建共治的原则共同举办。我们将搭建面向全球开源领域的前沿技术竞争、优秀人才选拔创新成果展示、商业转化引导和对接交流合作平台，广泛传播开源文化、普及开源知识、推广开源项目、提升开源技能，为推进全球开源生态繁荣和可持续发展提供动力。",
-      "directions": [
-        "open"
-      ],
-      "url": "https://competition.openatom.tech/",
-      "source": "curated",
-      "sources": [
-        "curated"
-      ],
-      "status": "unknown",
-      "ai_level": "other",
-      "verified_at": "2026-12-31T08:05:36",
-      "verify_code": 200,
-      "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
-    },
-    {
-      "id": "bcad4c1c92d9",
-      "title": "野生动物目标检测挑战赛",
-      "organizer": "北京百度网讯科技有限公司",
-      "mode": "online",
-      "city": null,
-      "start_date": "2025-10-14",
-      "end_date": "2026-12-31",
-      "deadline": null,
-      "prize": "神秘礼品",
-      "tracks": [
-        "CV",
-        "目标检测"
-      ],
-      "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测",
-      "directions": [
-        "multimodal",
-        "algorithm",
-        "compute"
-      ],
-      "url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
-      "source": "aistudio",
-      "sources": [
-        "aistudio"
-      ],
-      "status": "open",
-      "ai_level": "platform",
-      "verified_at": "2026-12-31T08:05:36",
-      "verify_code": 200,
-      "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "3d0e7fb3cd2f",
@@ -893,10 +707,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T18:34:04",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "312063dc7ec9",
@@ -923,10 +737,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "0f21cf92282d",
@@ -953,10 +767,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "18d9e2649373",
@@ -985,10 +799,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "9d1e77a417ba",
@@ -1016,10 +830,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "625b5a71ebac",
@@ -1048,10 +862,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "3770f5a44e8f",
@@ -1079,10 +893,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "1fe2ff118454",
@@ -1110,10 +924,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "72fe5f5ee153",
@@ -1141,10 +955,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "c23a3e9cad51",
@@ -1171,10 +985,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "54230fde8632",
@@ -1202,10 +1016,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T17:04:00",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "a03cf4b9cd2f",
@@ -1233,10 +1047,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-02T08:05:41",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "041914cf0696",
@@ -1264,10 +1078,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-15T08:02:40",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "fd3fe1189857",
@@ -1295,10 +1109,10 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-15T08:02:40",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "ee8e836e4cee",
@@ -1326,10 +1140,10 @@
       ],
       "status": "closed",
       "ai_level": "track",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-11-06T15:50:27",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
     },
     {
       "id": "b35ca2ba7b8e",
@@ -1357,10 +1171,74 @@
       ],
       "status": "closed",
       "ai_level": "core",
-      "verified_at": "2026-12-31T08:05:36",
+      "verified_at": "2027-01-01T08:05:22",
       "verify_code": 200,
       "first_seen": "2026-12-11T08:06:36",
-      "last_seen": "2026-12-31T08:05:36"
+      "last_seen": "2027-01-01T08:05:22"
+    },
+    {
+      "id": "1f4f5ff53ed4",
+      "title": "第四届开放原子大赛",
+      "organizer": "开放原子开源基金会",
+      "mode": "hybrid",
+      "city": null,
+      "start_date": null,
+      "end_date": "2026-12-31",
+      "deadline": null,
+      "prize": null,
+      "tracks": [
+        "开源操作系统",
+        "开源数据库",
+        "开源行业解决方案",
+        "开源智能硬件"
+      ],
+      "summary": "开放原子大赛旨在联合开源组织、企事业单位、高等院校、科研院所、行业组织、投融资机构等多方资源，充分发挥产业链生态上下游的协同能力，基于开源共享、共建共治的原则共同举办。我们将搭建面向全球开源领域的前沿技术竞争、优秀人才选拔创新成果展示、商业转化引导和对接交流合作平台，广泛传播开源文化、普及开源知识、推广开源项目、提升开源技能，为推进全球开源生态繁荣和可持续发展提供动力。",
+      "directions": [
+        "open"
+      ],
+      "url": "https://competition.openatom.tech/",
+      "source": "curated",
+      "sources": [
+        "curated"
+      ],
+      "status": "closed",
+      "ai_level": "other",
+      "verified_at": "2027-01-01T08:05:22",
+      "verify_code": 200,
+      "first_seen": "2026-11-06T15:50:27",
+      "last_seen": "2027-01-01T08:05:22"
+    },
+    {
+      "id": "bcad4c1c92d9",
+      "title": "野生动物目标检测挑战赛",
+      "organizer": "北京百度网讯科技有限公司",
+      "mode": "online",
+      "city": null,
+      "start_date": "2025-10-14",
+      "end_date": "2026-12-31",
+      "deadline": null,
+      "prize": "神秘礼品",
+      "tracks": [
+        "CV",
+        "目标检测"
+      ],
+      "summary": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。｜CV、目标检测",
+      "directions": [
+        "multimodal",
+        "algorithm",
+        "compute"
+      ],
+      "url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
+      "source": "aistudio",
+      "sources": [
+        "aistudio"
+      ],
+      "status": "closed",
+      "ai_level": "platform",
+      "verified_at": "2027-01-01T08:05:22",
+      "verify_code": 200,
+      "first_seen": "2026-11-06T15:50:27",
+      "last_seen": "2027-01-01T08:05:22"
     }
   ]
 }
