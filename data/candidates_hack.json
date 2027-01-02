@@ -300,23 +300,6 @@
     "notes": "入口=mobile-ua；搜狗文章跳转链未能还原真实 mp.weixin 地址（no-article-url，反爬）；url 为搜索页链接；微信文章发布日=2023-05-08；摘要：原帖地址:https://twitter.com/FinanceYF5/status/1655283124237131776【 旧金山最大规模AI黑客松LabL"
   },
   {
-    "title": "Stellar Hacks: Full Orbit",
-    "organizer": "Stellar Development Foundation",
-    "mode": "online",
-    "city": null,
-    "start_date": "2026-12-10",
-    "end_date": "2027-01-01",
-    "deadline": "2026-12-14",
-    "prize": "10000 USD",
-    "tracks": [
-      "Default Track"
-    ],
-    "url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit",
-    "source": "dorahacks",
-    "source_url": "https://dorahacks.io/hackathon",
-    "notes": "DoraHacks API: tags=Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK; ecosystem=Stellar,Soroban"
-  },
-  {
     "title": "VisionPsy Hackathon: Build Agents That See",
     "organizer": "Tether",
     "mode": "online",
